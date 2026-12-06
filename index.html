@@ -7,10 +7,14 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="임용 트래커">
+<meta name="apple-mobile-web-app-title" content="합격 루틴">
 <meta name="format-detection" content="telephone=no">
 <meta name="theme-color" content="#ffffff" id="metaTheme">
-<title>임용 학습 트래커</title>
+<title>합격 루틴</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <style>
   :root {
     color-scheme: light;
@@ -57,10 +61,7 @@
   .top {background:var(--paper);border-bottom:1px solid var(--line);padding-top:var(--safe-t);position:sticky;top:0;z-index:20}
   .top .wrap {min-height:74px;display:flex;justify-content:space-between;align-items:center;gap:14px;padding-block:12px}
   .brand {display:flex;align-items:center;gap:11px;font-size:1.03rem;font-weight:800;white-space:nowrap;letter-spacing:-.04em}
-  .brand-icon {width:36px;height:36px;display:grid;place-items:center;border-radius:10px;background:var(--accent-strong);flex:none}
-  .book {position:relative;display:block;width:16px;height:18px;border:1.8px solid white;border-radius:3px}
-  .book::before,.book::after {content:"";position:absolute;left:4px;height:1.5px;width:6px;background:white;border-radius:2px}
-  .book::before {top:4px} .book::after {top:8px}
+  .brand-logo {width:36px;height:36px;border-radius:9px;flex:none;display:block}
   .actions {display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:flex-end}
   .backup-info {font-size:.8125rem;color:var(--muted);font-weight:650;white-space:nowrap;margin-right:4px}
   .backup-info .warn {color:var(--amber);background:var(--amber-soft);border-radius:6px;padding:2px 7px;margin-left:4px;font-weight:750}
@@ -497,7 +498,7 @@
 <body>
 <header class="top">
   <div class="wrap">
-    <div class="brand"><span class="brand-icon" aria-hidden="true"><i class="book"></i></span>임용 학습 트래커</div>
+    <div class="brand"><svg class="brand-logo" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"> <defs> <linearGradient id="brandBg" x1="0" y1="0" x2="1" y2="1"> <stop offset="0" stop-color="#3b6df0"/> <stop offset="1" stop-color="#1a3a92"/> </linearGradient> </defs> <rect width="1024" height="1024" fill="url(#brandBg)"/> <g transform="translate(500 470)"> <path d="M -330 -205 C -225 -250 -95 -240 -12 -172 L -12 262 C -95 196 -225 190 -330 232 Z" fill="#ffffff"/> <path d="M 330 -205 C 225 -250 95 -240 12 -172 L 12 262 C 95 196 225 190 330 232 Z" fill="#dfe8ff"/> <g stroke="#9db4f2" stroke-width="18" stroke-linecap="round" fill="none"> <path d="M -262 -128 C -195 -150 -125 -146 -72 -112"/> <path d="M -262 -48 C -195 -70 -125 -66 -72 -32"/> <path d="M -262 32 C -195 10 -125 14 -72 48"/> <path d="M 262 -128 C 195 -150 125 -146 72 -112"/> <path d="M 262 -48 C 195 -70 125 -66 72 -32"/> </g> </g> <circle cx="748" cy="742" r="158" fill="#12b3a0" stroke="#1d4bb8" stroke-width="30"/> <path d="M 672 744 L 728 800 L 830 690" stroke="#ffffff" stroke-width="44" fill="none" stroke-linecap="round" stroke-linejoin="round"/> </svg> <span class="brand-name">합격 루틴</span></div>
     <div class="seg ws-switch" id="wsSeg" role="group" aria-label="워크스페이스 전환 (오늘 완료/오늘 권장)"></div>
     <div class="actions">
       <button class="btn" type="button" data-act="open-history">학습 달력</button>
@@ -511,7 +512,6 @@
   <div id="banner"></div>
   <div class="intro">
     <div><p>중등임용 · 정보·컴퓨터</p><h1 id="dashTitle">학습 대시보드</h1></div>
-    <div class="demo" id="demo" hidden></div>
   </div>
   <div class="dashboard">
     <section class="deadline" aria-labelledby="deadline-title">
@@ -928,9 +928,7 @@ function renderBanner(){
   if(storageBlocked) parts.push(`<p class="storage-alert error" role="alert">${esc(storageBlocked)}</p>`);
   if(storageNote) parts.push(`<p class="storage-alert" role="alert"><span>${esc(storageNote)}</span><button class="link-btn" type="button" data-act="dismiss-note">닫기</button></p>`);
   $('#banner').innerHTML=parts.join('');
-  const sids=sampleIds();const demo=$('#demo');
-  demo.hidden=!sids.length;
-  demo.innerHTML=sids.length?`<span class="demo-mark" aria-hidden="true"></span>샘플 데이터 ${sids.length}장 사용 중 <button type="button" data-act="delete-samples">샘플 삭제</button>`:'';
+  // 메인 화면에는 샘플 안내·삭제 버튼을 두지 않음(샘플 삭제는 설정 → 데이터·백업)
 }
 function renderDash(){
   const s=computeStats();let dday,ddDetail,amt,amtDetail;
@@ -1715,7 +1713,7 @@ function openBackup(){
     onMount(m){const L=m.layer;
       const make=()=>{const at=new Date().toISOString();return {at,text:JSON.stringify(buildBackup(at),null,1)};};
       if(canShareFiles)$('#bkShare',L).onclick=async()=>{const {at,text}=make();const file=new File([text],fileName,{type:'application/json'});
-        try{await navigator.share({files:[file],title:'임용 트래커 백업'});markBackup(at);toast('공유 시트로 내보냈습니다. 파일 앱에서 저장 위치를 확인하세요.');}
+        try{await navigator.share({files:[file],title:'합격 루틴 백업'});markBackup(at);toast('공유 시트로 내보냈습니다. 파일 앱에서 저장 위치를 확인하세요.');}
         catch(e){if(e&&e.name==='AbortError')toast('내보내기를 취소했습니다.');else{toast('공유 실패: 파일 다운로드를 이용하세요.','error');}}};
       $('#bkDl',L).onclick=()=>{const {at,text}=make();try{downloadText(fileName,text);markBackup(at);toast('백업 파일을 내보냈습니다. 다운로드 폴더를 확인하세요.');}catch(e){toast('다운로드 실패: '+e.message,'error');}};
       $('#bkCopy',L).onclick=async()=>{const {at,text}=make();try{await navigator.clipboard.writeText(text);markBackup(at);toast('백업 JSON을 복사했습니다. 메모·파일 앱에 붙여넣어 보관하세요.');}catch(e){toast('클립보드 접근이 막혀 있습니다. 다운로드를 이용하세요.','error');}};
@@ -2074,11 +2072,7 @@ const mq=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):nul
 function applyTheme(){const t=state.settings.theme;const dark=t==='dark'||(t==='system'&&mq&&mq.matches);
   document.documentElement.dataset.theme=dark?'dark':'light';$('#metaTheme').setAttribute('content',dark?'#172237':'#ffffff');}
 if(mq&&mq.addEventListener)mq.addEventListener('change',()=>{if(state.settings.theme==='system')applyTheme();});
-function makeIcon(){try{const c=document.createElement('canvas');c.width=c.height=180;const x=c.getContext('2d');
-  x.fillStyle='#2149b0';x.fillRect(0,0,180,180);x.fillStyle='#f8fafc';x.font='bold 84px -apple-system,"Apple SD Gothic Neo",sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText('임',90,84);
-  x.font='bold 26px -apple-system,sans-serif';x.fillStyle='#facc15';x.fillText('정보·컴퓨터',90,146);
-  const l=document.createElement('link');l.rel='apple-touch-icon';l.href=c.toDataURL('image/png');document.head.appendChild(l);
-  const f=document.createElement('link');f.rel='icon';f.href=l.href;document.head.appendChild(f);}catch(e){}}
+// 홈 화면·Dock 아이콘과 이름은 <head>의 manifest.webmanifest · apple-touch-icon.png로 통일
 
 /* ================= 이벤트 ================= */
 document.addEventListener('click',e=>{
@@ -2134,7 +2128,6 @@ window.addEventListener('storage',e=>{if(e.key===STORAGE_KEY&&e.newValue){try{st
 /* ================= 시작 ================= */
 state=loadState();
 loadUiPref();
-makeIcon();
 renderAll();
 scheduleMidnight();
 if(ghReady()){if(gh.dirty)setGhStatus('dirty');ghPull('startup');}
