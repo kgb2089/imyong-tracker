@@ -108,6 +108,100 @@
   .sync-btn[data-state="syncing"] .sync-ic {display:inline-block;animation:spin 1s linear infinite}
   @keyframes spin {to {transform:rotate(360deg)}}
   .rec-sort {margin-left:auto}
+  .rec-tabs button {min-height:34px;padding:0 10px}
+  .rt-n {display:inline-block;min-width:18px;margin-left:3px;padding:0 6px;border-radius:9px;font-size:.6875rem;line-height:1.5;background:var(--accent);color:#fff}
+  .rt-n.zero {background:var(--line);color:var(--muted)}
+  .rv-help {color:var(--muted);font-size:.8125rem;margin:0 0 10px;line-height:1.55}
+  .rv-list {list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .rv-item {display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;border:1px solid var(--line);border-radius:10px;padding:8px 10px 8px 4px;background:var(--paper)}
+  .rv-main {flex:1 1 260px;min-width:0;text-align:left;border:0;background:transparent;border-radius:8px;padding:4px 8px;display:grid;gap:3px;color:inherit}
+  .rv-main:hover {background:var(--soft)}
+  .rv-main .crumb b {color:var(--accent)}
+  .rv-main .t {font-weight:800;font-size:.9375rem;letter-spacing:-.02em}
+  .rv-chips {display:flex;flex-wrap:wrap;gap:5px;margin-top:3px}
+  .rv-chips .badge, .rv-up .badge, .last .rv-badge {font-size:.75rem;padding:2px 7px}
+  .rv-late {background:var(--red-soft);color:var(--red)} .rv-today {background:var(--amber-soft);color:var(--amber)}
+  .rv-next {background:var(--tint);color:var(--accent);border:0} .rv-meta {background:var(--soft);color:var(--muted);font-weight:650}
+  .rv-rate {display:flex;align-items:center;gap:6px} .rv-rate > span {font-size:.75rem;color:var(--muted)}
+  .rv-rate .mini {min-width:44px;min-height:44px}
+  .rv-clear {margin:0;padding:18px;border-radius:10px;background:var(--green-soft);color:var(--green);font-weight:750;text-align:center}
+  .rv-done {margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:.8125rem}
+  .rv-done > b {color:var(--green)} .rv-done ul {list-style:none;margin:6px 0 0;padding:0;display:grid;gap:4px}
+  .rv-done li {display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+  .rv-up {margin:12px 0 0;font-size:.8125rem;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+  .rv-up b {color:var(--text)} .rv-up button.badge {cursor:pointer}
+  .last .rv-badge {margin-left:6px}
+  .plv {max-width:var(--maxw,1180px);margin:0 auto;padding:18px 16px 40px;display:grid;gap:16px}
+  .plv .panel {margin:0}
+  .pl-set-grid {display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,2fr);gap:20px;margin:6px 0 10px}
+  @media(max-width:760px){.pl-set-grid{grid-template-columns:1fr}}
+  .pl-lab {font-weight:800;margin:0 0 8px}
+  .pl-step {display:flex;align-items:center;gap:10px} .pl-step b {min-width:76px;text-align:center;font-size:1.375rem;color:var(--accent)}
+  .pl-step .btn {min-width:44px;min-height:44px;font-size:1.25rem}
+  .pl-ordhead {display:flex;flex-wrap:wrap;align-items:center;gap:8px} .pl-ordhead .pl-lab {margin:0} .pl-ordhead .btn {margin-left:auto}
+  .pl-subs {list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .pl-sub {display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px 0 6px;border-radius:10px;border:2px solid transparent;background:var(--soft);color:var(--text);font-size:.8125rem;cursor:grab;touch-action:manipulation}
+  .pl-sub .no {min-width:22px;height:22px;border-radius:11px;display:inline-grid;place-items:center;background:var(--accent);color:#fff;font-size:.75rem;font-weight:800}
+  .pl-sub .n {color:var(--muted);font-size:.75rem} .pl-sub .grip {color:var(--muted);font-size:.75rem;letter-spacing:-2px}
+  .pl-sub.picked {background:#c2410c;border-color:#c2410c;color:#fff} .pl-sub.picked .no {background:#fff;color:#c2410c} .pl-sub.picked .n,.pl-sub.picked .grip {color:#fff}
+  .pl-sub.target {background:var(--paper);border:2px dashed var(--line)} .pl-sub.over {background:var(--amber-soft);border:2px dashed #c2410c} .pl-sub.dragging {opacity:.45}
+  .pl-pickbar {margin-top:8px}
+  .pl-par {margin:10px 0 0;padding:9px 12px;border-radius:10px;background:var(--tint);font-size:.8125rem}
+  .danger-text {color:var(--red)}
+  .pl-tl {position:relative;margin:8px 0}
+  .pl-row {display:flex;gap:3px} .pl-row + .pl-row {margin-top:5px}
+  .pl-ph {min-width:0;box-sizing:border-box;padding:7px 6px;border-radius:8px;overflow:hidden;white-space:nowrap}
+  .pl-ph b,.pl-ph span {display:block;overflow:hidden;text-overflow:ellipsis} .pl-ph b {font-size:.8125rem} .pl-ph span {font-size:.6875rem;opacity:.9}
+  .pl-ph.r0 {background:#244fc0;color:#fff} .pl-ph.r1 {background:#3a62cc;color:#fff} .pl-ph.r2 {background:#5b7fd6;color:#fff} .pl-ph.r3 {background:#7393de;color:#fff} .pl-ph.r4 {background:#8aa6e6;color:#14233b}
+  .pl-ph.gichul {background:#c3d3f4;color:#14233b} .pl-ph.mock {background:#dbe4f7;color:#14233b} .pl-ph.final {background:#ffd9a8;color:#14233b}
+  .pl-seg {display:flex;gap:1px;min-width:0}
+  .pl-blk {min-width:0;box-sizing:border-box;overflow:hidden;white-space:nowrap;font-size:.625rem;font-weight:800;padding:4px 0;border-radius:4px;text-align:center;background:var(--tint);color:var(--accent)}
+  .pl-blk.cur {background:#c2410c;color:#fff}
+  .pl-mark {position:absolute;top:-6px;bottom:-4px;width:2px;background:#c2410c;border-radius:1px}
+  .pl-cols {display:grid;grid-template-columns:minmax(0,2fr) minmax(280px,1fr);gap:16px;align-items:start}
+  @media(max-width:900px){.pl-cols{grid-template-columns:1fr}}
+  .pl-side {display:grid;gap:16px} .pl-h {margin:0 0 6px;font-size:1rem}
+  .pl-tw {overflow-x:auto} .pl-t {width:100%;min-width:540px;border-collapse:collapse;font-size:.8125rem}
+  .pl-t th {text-align:left;color:var(--muted);font-size:.75rem;font-weight:700;padding:7px 6px;border-bottom:1px solid var(--line)}
+  .pl-t td {padding:7px 6px;border-bottom:1px solid var(--soft)} .pl-t .num {text-align:right;white-space:nowrap} .pl-t .nw {white-space:nowrap;color:var(--muted)}
+  .pl-t tr.cur {background:var(--amber-soft)} .pl-t tr.par {background:var(--soft)} .pl-t td:nth-child(3) {width:32%}
+  .pl-bar {position:relative;height:12px;border-radius:6px;background:var(--soft)} .pl-bar i {position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:var(--accent)} .pl-bar i.late {background:#d9707f}
+  .pl-bar b {position:absolute;top:-3px;bottom:-3px;width:2px;border-radius:1px;background:#c2410c}
+  .pl-chip {font-size:.75rem;white-space:nowrap} .pl-on {background:var(--tint);color:var(--accent)} .pl-ok {background:var(--green-soft);color:var(--green)} .pl-late {background:var(--red-soft);color:var(--red)} .pl-wait {background:var(--soft);color:var(--muted)}
+  span.pl-late {padding:0 4px;border-radius:4px}
+  .pl-note {margin:0 0 10px;padding:10px 12px;border-radius:10px;background:var(--amber-soft);font-size:.8125rem;line-height:1.55}
+  .pl-g {display:grid;gap:10px;margin-bottom:10px} .pl-gi {border:1px solid var(--line);border-radius:10px;padding:10px 12px} .pl-gi .row {justify-content:space-between;margin-bottom:6px}
+  .pl-now {font-size:1.25rem;font-weight:800;margin:0}
+  .pl-tiles {display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:8px;margin:10px 0}
+  .pl-tile {background:var(--soft);border-radius:10px;padding:10px} .pl-tile span {display:block;font-size:.75rem;color:var(--muted);font-weight:700} .pl-tile b {font-size:1.5rem}
+  .pl-tile.main {background:var(--tint)} .pl-tile.main span,.pl-tile.main b {color:var(--accent)}
+  .pl-week {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+  .pl-day {text-align:center;border-radius:8px;padding:7px 2px;background:var(--tint)} .pl-day span {display:block;font-size:.6875rem} .pl-day b {display:block;font-size:.75rem} .pl-day em {display:block;font-style:normal;font-weight:800;font-size:.8125rem;margin-top:3px}
+  .pl-day.today {background:var(--accent);color:#fff} .pl-day.past {background:var(--soft);color:var(--muted)}
+  .linkish {border:0;background:none;padding:0;color:var(--accent);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
+  .rc-toggle {min-height:44px}
+  .rv-sug {border-width:2px;box-shadow:0 0 0 3px var(--tint)}
+  .rv-sug.grade-low {background:var(--red-soft);border-color:var(--red)} .rv-sug.grade-mid {background:var(--amber-soft);border-color:var(--amber)} .rv-sug.grade-high {background:var(--green-soft);border-color:var(--green)}
+  .rc-inline {flex:1 1 100%;padding:4px 4px 2px 8px}
+  .rc-list {list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .rc-q {display:flex;gap:10px;align-items:flex-start;background:var(--soft);border-radius:10px;padding:10px 12px}
+  .rc-no {flex:none;width:24px;height:24px;border-radius:12px;background:var(--accent);color:#fff;font-size:.75rem;font-weight:800;display:grid;place-items:center}
+  .rc-body {flex:1;min-width:0}
+  .rc-text {margin:0;font-weight:750;line-height:1.5}
+  .rc-show {margin-top:8px}
+  .rc-keys {display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+  .rc-key {background:var(--green-soft);color:var(--green);font-size:.8125rem}
+  .rc-where {margin:6px 0 0;font-size:.75rem;color:var(--muted)}
+  .rc-marks {display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .rc-m {min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--paper);font-weight:750;font-size:.8125rem}
+  .rc-ok {color:var(--green)} .rc-part {color:var(--amber)} .rc-miss {color:var(--red)}
+  .rc-ok[aria-pressed="true"] {background:var(--green-soft);border-color:var(--green)} .rc-part[aria-pressed="true"] {background:var(--amber-soft);border-color:var(--amber)} .rc-miss[aria-pressed="true"] {background:var(--red-soft);border-color:var(--red)}
+  .rc-status {margin:8px 0 0;font-size:.8125rem;color:var(--muted)}
+  .rc-foot {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+  .rc-foot .rc-status {margin:0}
+  .rv-set {border:1px solid var(--line);border-radius:10px;padding:10px 12px 4px;margin:0 0 12px}
+  .rv-set legend {font-weight:800;font-size:.875rem;padding:0 4px}
+  .rv-set .check {display:flex;gap:6px;align-items:center;font-size:.8125rem;margin:2px 0 6px}
   .rec-sort button {min-height:30px;font-size:.75rem;padding:0 10px}
   .why-new {background:var(--tint);color:var(--accent)} .why-low {background:var(--red-soft);color:var(--red)} .why-etc {background:var(--soft);color:var(--muted)}
   .rt-item {border:1px solid var(--line);border-radius:10px;background:var(--paper);overflow:hidden}
@@ -305,6 +399,18 @@
   .study {font-size:.875rem;margin-bottom:9px;color:var(--text);font-weight:650}
   .topic {font-size:.8125rem;color:var(--muted);margin-bottom:8px}
   .tags {display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+  button.badge.ex-link {cursor:pointer;border:1px solid var(--accent);color:var(--accent);background:var(--tint);font:inherit;font-size:.75rem;font-weight:700}
+  button.badge.ex-link:hover {background:var(--accent);color:#fff}
+  .ex-n {margin-left:6px;padding:0 5px;border-radius:6px;background:var(--paper);color:var(--accent);font-size:.6875rem}
+  .units-heading .list-mode {margin-left:auto}
+  .kice-subj,.kice-area,.kice-item {grid-column:1/-1;margin:0}
+  .kice-subj {margin-top:10px;font-size:1.0625rem}
+  .kice-subj span {font-size:.8125rem;font-weight:600;color:var(--muted);margin-left:8px}
+  .kice-area {margin-top:6px;font-size:.9375rem;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:4px}
+  .kice-item {display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:6px 10px;background:var(--soft);border-radius:8px}
+  .kice-item.none {opacity:.7}
+  .kice-name {font-weight:700}
+  .kice-n,.kice-also {font-size:.8125rem;color:var(--muted)}
   .tag {background:var(--soft);color:var(--muted);font-weight:650}
   .track {border-top:1px solid var(--line);margin-top:13px;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap}
   .track-group {display:flex;align-items:center;gap:6px;font-size:.8125rem;color:var(--muted);font-weight:700}
@@ -333,6 +439,77 @@
   .tool-btn[aria-expanded="true"] {background:var(--tint);border-color:transparent;color:var(--accent)}
   .tool-btn[aria-expanded="true"] b {background:var(--accent-strong);color:#fff}
   .card-tools .last {margin-left:auto;font-size:.75rem;color:var(--muted);white-space:nowrap}
+  .tool-btn.practice {color:var(--accent);border-color:var(--accent)}
+  .pr-modes {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .pr-mode {text-align:left;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:10px 12px;display:grid;gap:3px;min-height:0}
+  .pr-mode b {font-size:.9rem} .pr-mode span {font-size:.8125rem;color:var(--text);line-height:1.45} .pr-mode em {font-style:normal;font-size:.75rem;color:var(--muted)}
+  .pr-req {margin-top:4px} .pr-req pre {white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.8125rem;line-height:1.55;margin:6px 0;max-height:260px;overflow:auto;font-family:inherit}
+  .pr-req summary {font-size:.8125rem;color:var(--muted);min-height:32px}
+  .pr-err {display:block;color:var(--red);font-size:.8125rem;font-weight:700}
+  .pr-row {border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;display:grid;gap:6px}
+  .pr-row-h {display:grid;gap:2px} .pr-row .select select {min-height:38px;font-size:16px}
+  .pr-memo {width:100%;min-height:40px;font-size:16px}
+  .pr-hint.warn {background:var(--amber-soft);color:var(--amber)} .pr-hint.ok {background:var(--green-soft);color:var(--green)}
+  .pr-grades button[aria-pressed="true"].r-맞음 {background:var(--green-soft);border-color:var(--green);color:var(--green)}
+  .pr-grades button[aria-pressed="true"].r-부분 {background:var(--amber-soft);border-color:var(--amber);color:var(--amber)}
+  .pr-grades button[aria-pressed="true"].r-틀림 {background:var(--red-soft);border-color:var(--red);color:var(--red)}
+  .pr-mode[aria-pressed="true"] {border-color:var(--accent);background:var(--tint)}
+  .pr-mode:disabled {opacity:.45;cursor:not-allowed}
+  .pr-step {font-size:.875rem;font-weight:800;margin:16px 0 8px;display:flex;align-items:center;gap:8px}
+  .pr-step i {font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--accent-strong);color:#fff;display:inline-grid;place-items:center;font-size:.75rem}
+  .pr-card {background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.8125rem;color:var(--muted)}
+  .pr-card b {color:var(--text)}
+  textarea.pr-prompt {font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;min-height:200px;line-height:1.5}
+  .pr-grades {display:flex;flex-wrap:wrap;gap:6px}
+  .pr-grades button {min-height:38px;border:1px solid var(--line);border-radius:999px;background:var(--paper);padding:0 12px;font-size:.8125rem;font-weight:750}
+  .pr-grades button[aria-pressed="true"].g-run,.pr-grades button[aria-pressed="true"].g-cross,.pr-grades button[aria-pressed="true"].g-book {background:var(--green-soft);border-color:var(--green);color:var(--green)}
+  .pr-grades button[aria-pressed="true"].g-unsure {background:var(--amber-soft);border-color:var(--amber);color:var(--amber)}
+  .pr-grades button[aria-pressed="true"].r-ok {background:var(--green-soft);border-color:var(--green);color:var(--green)}
+  .pr-grades button[aria-pressed="true"].r-part {background:var(--amber-soft);border-color:var(--amber);color:var(--amber)}
+  .pr-grades button[aria-pressed="true"].r-bad {background:var(--red-soft);border-color:var(--red);color:var(--red)}
+  .pr-hint {font-size:.8125rem;margin-top:8px;border-radius:8px;padding:8px 10px;background:var(--soft);color:var(--text)}
+  .pr-log {list-style:none;margin:0;padding:0;display:grid;gap:5px}
+  .pr-log li {font-size:.8125rem;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 9px;white-space:pre-wrap}
+  @media(max-width:665px){.pr-modes {grid-template-columns:1fr}}
+  .pb-list {list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .pb-item {width:100%;text-align:left;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:9px 12px;display:grid;gap:3px}
+  .pb-item:hover {background:var(--soft)}
+  .pb-row {display:flex;gap:4px;align-items:center}
+  .pb-row .pb-item {flex:1 1 auto;min-width:0}
+  .pb-del {flex:none;min-height:36px;padding:0 8px}
+  .link-btn.danger {color:var(--red)}
+  .pb-tags {display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .kind-past {background:var(--tint);color:var(--accent)} .kind-variant {background:var(--purple-soft);color:var(--purple)} .kind-concept {background:var(--teal-soft);color:var(--teal)}
+  .pb-warn {background:var(--amber-soft);color:var(--amber)} .pb-ok {background:var(--green-soft);color:var(--green)}
+  .res {font-weight:800} .res-맞음 {color:var(--green)} .res-부분 {color:var(--amber)} .res-틀림 {color:var(--red)}
+  .pb-solve h3 {font-size:1.1rem;margin:6px 0 8px}
+  pre.pb-q {white-space:pre-wrap;font-family:inherit;font-size:.9375rem;line-height:1.6;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:4px 0 8px}
+  .pb-ans {margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+  .pb-grade {display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:.8125rem}
+  .pb-prev {margin:6px 0 0;padding-left:18px;font-size:.875rem}
+  .flabel {font-size:.875rem;font-weight:700}
+  .pick {display:inline-flex;align-items:center;gap:6px;font-size:.8125rem;font-weight:700;color:var(--muted);min-height:34px;padding:0 4px}
+  .pick-bar {position:fixed;z-index:30;left:50%;transform:translateX(-50%);bottom:calc(16px + var(--safe-b));width:min(760px,calc(100% - 24px));display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;background:var(--paper);border:1.5px solid var(--accent);border-radius:14px;padding:10px 14px;box-shadow:0 10px 30px #101a3833}
+  .pk-n {font-size:.875rem;font-weight:800;white-space:nowrap} .pk-names {flex:1 1 200px;min-width:0;font-size:.8125rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .pk-chips {display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+  .gen-opts {display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px 16px;align-items:start}
+  .gen-opts .seg {flex-wrap:wrap}
+  .gen-run {border-top:1px solid var(--line);margin-top:6px;padding-top:12px}
+  .gen-list {list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px} .gen-list label {display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:.875rem}
+  .gen-list details summary {font-size:.8125rem;color:var(--muted);margin-left:26px}
+  .pv-tiles {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+  .pv-tile {background:var(--soft);border-radius:10px;padding:10px 12px;display:grid;gap:2px}
+  .pv-tile span {font-size:.75rem;font-weight:750;color:var(--muted)} .pv-tile b {font-size:1.5rem;letter-spacing:-.04em;font-variant-numeric:tabular-nums} .pv-tile em {font-style:normal;font-size:.75rem;color:var(--muted)}
+  .pv-table {margin-top:12px} .pv-table td.num {text-align:right;font-variant-numeric:tabular-nums}
+  .acc-bar {display:inline-block;width:70px;height:6px;border-radius:6px;background:var(--soft);vertical-align:middle;overflow:hidden} .acc-bar i {display:block;height:100%;background:var(--ring)}
+  .pv-filters {margin-top:12px}
+  .cp-grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px}
+  .cp {display:flex;gap:8px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:.875rem;min-height:44px}
+  .cp span {display:grid;gap:2px}
+  .ex-ways {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .ex-way {border:1px solid var(--line);border-radius:10px;padding:10px 12px} .ex-way h3 {font-size:.9375rem;margin-bottom:8px} .ex-way ol {margin:0 0 8px;padding-left:18px}
+  .ex-prev {border:1px solid var(--line);border-radius:10px;padding:8px 10px;display:grid;gap:3px;font-size:.875rem}
+  @media(max-width:665px){.pv-tiles {grid-template-columns:repeat(2,minmax(0,1fr))} .ex-ways {grid-template-columns:1fr}}
   .hist {margin-top:10px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px}
   .hist-list {list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
   .hist-chip {min-height:32px;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;background:var(--paper);padding:0 11px 0 4px;font-size:.8125rem;font-weight:650;color:var(--text);font-variant-numeric:tabular-nums}
@@ -493,6 +670,7 @@
     .btn,.deadline .btn {min-height:44px}
   }
   @media(prefers-reduced-motion:reduce) {* {transition:none!important;animation:none!important}}
+textarea.drop-on{outline:2px dashed var(--accent,#3b82f6);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -501,6 +679,8 @@
     <div class="brand"><svg class="brand-logo" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"> <defs> <linearGradient id="brandBg" x1="0" y1="0" x2="1" y2="1"> <stop offset="0" stop-color="#3b6df0"/> <stop offset="1" stop-color="#1a3a92"/> </linearGradient> </defs> <rect width="1024" height="1024" fill="url(#brandBg)"/> <g transform="translate(500 470)"> <path d="M -330 -205 C -225 -250 -95 -240 -12 -172 L -12 262 C -95 196 -225 190 -330 232 Z" fill="#ffffff"/> <path d="M 330 -205 C 225 -250 95 -240 12 -172 L 12 262 C 95 196 225 190 330 232 Z" fill="#dfe8ff"/> <g stroke="#9db4f2" stroke-width="18" stroke-linecap="round" fill="none"> <path d="M -262 -128 C -195 -150 -125 -146 -72 -112"/> <path d="M -262 -48 C -195 -70 -125 -66 -72 -32"/> <path d="M -262 32 C -195 10 -125 14 -72 48"/> <path d="M 262 -128 C 195 -150 125 -146 72 -112"/> <path d="M 262 -48 C 195 -70 125 -66 72 -32"/> </g> </g> <circle cx="748" cy="742" r="158" fill="#12b3a0" stroke="#1d4bb8" stroke-width="30"/> <path d="M 672 744 L 728 800 L 830 690" stroke="#ffffff" stroke-width="44" fill="none" stroke-linecap="round" stroke-linejoin="round"/> </svg> <span class="brand-name">합격 루틴</span></div>
     <div class="seg ws-switch" id="wsSeg" role="group" aria-label="워크스페이스 전환 (오늘 완료/오늘 권장)"></div>
     <div class="actions">
+      <button class="btn" type="button" data-act="toggle-view" id="viewBtn" aria-pressed="false">문제</button>
+      <button class="btn" type="button" data-act="toggle-plan" id="planBtn" aria-pressed="false">계획</button>
       <button class="btn" type="button" data-act="open-history">학습 달력</button>
       <button class="btn sync-btn" type="button" id="syncBtn" data-act="sync-now" hidden></button>
       <button class="btn icon" type="button" data-act="cycle-theme" id="themeBtn">◐</button>
@@ -536,23 +716,25 @@
       <p class="cal-hint">전공·교육학 합산 기록입니다. 날짜를 누르면 그날의 루틴·한 줄 성과·공부한 단원·메모를 볼 수 있습니다.</p>
     </section>
     <section class="panel" aria-labelledby="recTitle">
-      <div class="panel-head"><h2 id="recTitle">오늘 볼 추천 단원</h2><div class="seg rec-sort" id="recSort" role="group" aria-label="추천 정렬 기준"></div><span class="panel-sub" id="recSub"></span></div>
+      <div class="panel-head"><h2 id="recTitle">오늘 볼 추천 단원</h2><div class="seg rec-tabs" id="recTabs" role="group" aria-label="추천 종류"></div><div class="seg rec-sort" id="recSort" role="group" aria-label="추천 정렬 기준"></div><span class="panel-sub" id="recSub"></span></div>
       <div id="recommend"></div>
     </section>
   </div>
   <section class="units" aria-labelledby="units-title">
-    <div class="units-heading"><h2 id="units-title">학습 단원</h2><span class="unit-count" id="listCount" aria-live="polite"></span></div>
+    <div class="units-heading"><h2 id="units-title">학습 단원</h2><span class="unit-count" id="listCount" aria-live="polite"></span><div class="seg list-mode" id="listMode" role="group" aria-label="목록 보기 방식"></div></div>
     <nav class="tabs" id="tabs" aria-label="과목 선택"></nav>
     <div class="filters">
       <label class="search"><input id="q" type="search" placeholder="장·절·기출·평가요소 검색" aria-label="장·절·기출·평가요소 검색" autocomplete="off" enterkeyhint="search"></label>
       <label class="select"><select id="fPriority" aria-label="판정"><option value="">판정 전체</option><option>필독</option><option>발췌</option></select></label>
-      <label class="select"><select id="fStatus" aria-label="학습 상태"><option value="">상태 전체</option><option>미학습</option><option>미평가</option><option>하</option><option>중</option><option>상</option></select></label>
+      <label class="select"><select id="fStatus" aria-label="학습 상태"><option value="">상태 전체</option><option>미학습</option><option>미평가</option><option>하</option><option>중</option><option>상</option><option value="복습">복습할 때 됨</option></select></label>
       <label class="check"><input id="fPast" type="checkbox">기출 있음</label>
       <label class="check"><input id="fExt" type="checkbox">외부 보충 전용</label>
       <button class="link-btn" type="button" data-act="reset-filters">필터 초기화</button>
     </div>
     <div class="cards" id="cardList"></div>
   </section>
+  <section id="pbView" class="pv" hidden aria-label="문제"></section>
+  <section id="planView" class="plv" hidden aria-label="전체 계획"></section>
 </main>
 <div id="modalRoot"></div>
 <div class="toast-wrap" id="toasts" aria-live="polite" role="status"></div>
@@ -560,14 +742,18 @@
 <script>
 'use strict';
 /* ================= 상수 ================= */
-const APP_VERSION = '3.0';
+const APP_VERSION = '3.1';
 const STORAGE_KEY = 'imyongInfoTracker';
-const STATE_VERSION = 3;
+const STATE_VERSION = 4;
 const BACKUP_FORMAT = 'imyong-info-tracker-backup';
 const FIELDS = ['id','subject','chapter','section','priority','priorityReason','pages','focusScope','skipPages','kiceTopic','pastExams','studyPoint'];
 const EDITABLE = FIELDS.slice(1);
+// 선택 필드(r50): 없어도 되는 키. recall = 인출 질문 [{q, keys:[...], where}]
+const OPT_FIELDS = ['recall'];
+const CARD_KEYS = [...FIELDS, ...OPT_FIELDS];
+const RECALL_MAX = 6, RECALL_KEYS_MAX = 8;
 const FIELD_LABEL = {id:'ID',subject:'과목',chapter:'장',section:'절',priority:'판정',priorityReason:'판정 이유',pages:'쪽수',
-  focusScope:'핵심 범위',skipPages:'스킵',kiceTopic:'평가요소',pastExams:'기출',studyPoint:'학습 포인트'};
+  focusScope:'핵심 범위',skipPages:'스킵',kiceTopic:'평가요소',pastExams:'기출',studyPoint:'학습 포인트',recall:'인출 질문'};
 // 선수 학습 흐름 순서: DL → CA → OS → PL → DM → DS → AL → DB → NW → SE → AI → ED (+ EDU)
 const SUBJECTS = [['DL','디지털 논리회로'],['CA','컴퓨터 구조'],['OS','운영체제'],['PL','프로그래밍(C·파이썬)'],['DM','이산수학'],['DS','자료구조'],
   ['AL','알고리즘'],['DB','데이터베이스'],['NW','데이터통신·네트워크'],['SE','소프트웨어공학'],['AI','인공지능'],['ED','정보교육론'],['EDU','교육학']];
@@ -586,6 +772,17 @@ const ID_RE = /^([A-Z]{2,3})-(?:(\d{2})-(\d{2})|SUP-(\d{2}))$/;
 const PRIORITIES = ['필독','발췌'];
 const LEVELS = ['하','중','상'];
 const STATUSES = ['미학습','미평가','하','중','상'];
+// 복습 일정(r49): 마지막 회독 날 + 이해도별 간격. 새 기록 필드 없이 reads·level로 계산
+const REVIEW_DEFAULT = {low:2,mid:7,high:21,grow:true};
+const REVIEW_MAX_GAP = 60, REVIEW_EXAM_LEAD = 14, REVIEW_DAILY_MAX = 15;
+// 틀린 문제 다시 풀기: 맞힐 때마다 1→3→7→21일, 4번 연속 맞히면 졸업. attempts로 계산
+const WRONG_STEPS = [1,3,7,21], WRONG_GRADUATE = 4;
+const REC_TABS = [['review','복습'],['new','새로 읽기'],['wrong','틀린 문제']];
+// 전체 계획(r51): 단계 = 1회독 → 기출 집중 → 2..N회독 → 실전 모의 → 마무리. 정보교육론(ED)·교육학은 회독 기간 내내 매일
+const PLAN_W = [1,0.55,0.4,0.3,0.25], PLAN_FIX = {gichul:46,mock:33,final:14}, PLAN_MAXN = 5;
+const PLAN_KIND = {read:'회독',gichul:'기출 집중',mock:'실전 모의',final:'마무리'};
+const PLAN_BASE = ['DL','CA','OS','PL','DS','AL','DM','DB','NW','SE','AI'];
+const PLAN_DEFAULT_W = {DL:30,CA:40,OS:40,PL:20,DS:25,AL:25,DM:10,DB:30,NW:35,SE:10,AI:15}; // 카드가 아직 없는 과목의 기간 비율
 // v2까지의 고정 루틴(지난 기록 표시용 이름)
 const LEGACY_ROUTINE_LABEL = {edu:'교육학 인출',std:'2022 성취기준 10분 암기',code:'손코딩 1문항'};
 const ROUTINE_PRESETS = [
@@ -649,7 +846,7 @@ function isPlainObj(v){return v!==null&&typeof v==='object'&&!Array.isArray(v);}
 function normName(s){return String(s).replace(/[\s·・.,()（）\[\]\/\-_]/g,'').toLowerCase();}
 function detectCode(subject){const n=normName(subject);for(const [code,kws] of SUBJECT_KEYWORDS){if(kws.some(k=>n.includes(k)))return code;}return null;}
 function valEq(a,b){return JSON.stringify(a)===JSON.stringify(b);}
-function fmtVal(v){if(Array.isArray(v))return v.length?v.join(' / '):'(없음 [])';return String(v);}
+function fmtVal(v){if(v===undefined)return '(없음)';if(Array.isArray(v))return v.length?v.map(x=>isPlainObj(x)?(x.q||''):x).join(' / '):'(없음 [])';return String(v);}
 function idCode(id){return id.split('-')[0];}
 
 /* ================= 상태 ================= */
@@ -657,11 +854,11 @@ let state = null;
 let storageBlocked = '';   // 저장 금지 사유(미지원 버전 등)
 let storageNote = '';
 let currentDay = todayStr();
-const ui = {area:'major',recSort:'flow',eduTab:'ALL',tab:'ALL',priority:'',status:'',hasPast:false,extOnly:false,q:'',openMemos:new Set(),openHist:new Set(),editNotes:new Set(),cal:{mode:'week',anchor:null}};
+const ui = {area:'major',planPick:null,planDrag:null,recTab:null,reviewDone:[],rc:{open:new Set(),shown:new Set(),mark:new Map()},recSort:'flow',listMode:'card',eduTab:'ALL',tab:'ALL',priority:'',status:'',hasPast:false,extOnly:false,q:'',openMemos:new Set(),openHist:new Set(),editNotes:new Set(),cal:{mode:'week',anchor:null}};
 
 function emptyState(){
-  return {version:STATE_VERSION,app:APP_VERSION,settings:{examDate:'',goal:2,goalEdu:2,theme:'system',routines:clone(DEFAULT_ROUTINES)},
-    cards:{},records:{},routine:{},sample:{dismissed:false},lastBackup:null,updatedAt:null};
+  return {version:STATE_VERSION,app:APP_VERSION,settings:{examDate:'',goal:2,goalEdu:2,theme:'system',routines:clone(DEFAULT_ROUTINES),review:clone(REVIEW_DEFAULT),plan:null},
+    cards:{},records:{},routine:{},sample:{dismissed:false},lastBackup:null,updatedAt:null,problems:[],exams:[]};
 }
 function seededState(){
   const s=emptyState();const now=new Date().toISOString();const t=todayStr();
@@ -677,6 +874,8 @@ function normalizeLoaded(s){
   s.settings=Object.assign(base.settings,inSet);
   if(!Number.isInteger(s.settings.goal)||s.settings.goal<1)s.settings.goal=2;
   if(!Number.isInteger(inSet.goalEdu)||inSet.goalEdu<1)s.settings.goalEdu=s.settings.goal; // goal 1개뿐인 예전 데이터: 교육학 목표 = 전공 목표
+  s.settings.review=normReview(inSet.review); // r49 이전 데이터는 기본 간격
+  s.settings.plan=normPlan(inSet.plan); // r51 이전 데이터는 계획 없음
   for(const k of ['cards','records','routine']) if(!isPlainObj(s[k])) s[k]={};
   if(!isPlainObj(s.sample)) s.sample={dismissed:false};
   if(s.lastBackup===undefined) s.lastBackup=null;
@@ -692,8 +891,40 @@ function normalizeLoaded(s){
     for(const [k,e] of Object.entries(v)){if(typeof e==='boolean'){v[k]={done:e,note:'',label:LEGACY_ROUTINE_LABEL[k]||k};continue;}
       if(!isPlainObj(e)){delete v[k];continue;}e.done=!!e.done;e.note=typeof e.note==='string'?e.note:'';if(typeof e.label!=='string')delete e.label;}}
   if(s.updatedAt===undefined)s.updatedAt=null;
+  delete s.bank;s.exams=normExams(s.exams);s.problems=normProblems(s.problems);
   return s;
 }
+const str0=v=>typeof v==='string'?v:'';
+/** 기출 보관함 정리: 형식이 깨진 항목은 버리고 빈 칸은 기본값 */
+function normExams(a){if(!Array.isArray(a))return [];const seen=new Set(),out=[];
+  for(const x of a){if(!isPlainObj(x)||typeof x.eid!=='string'||!x.eid||seen.has(x.eid))continue;
+    const year=Number(x.year),no=Number(x.no);if(!Number.isInteger(year)||!Number.isInteger(no)||!EX_SESSIONS.includes(x.session))continue;seen.add(x.eid);
+    const y=Object.assign({},x,{year,no,round:x.round==='추가시험'?'추가시험':'본시험',points:Number(x.points)||0,type:str0(x.type),subject:str0(x.subject),
+      cards:Array.isArray(x.cards)?x.cards.filter(c=>typeof c==='string'):[],title:str0(x.title),text:str0(x.text),figure:str0(x.figure),check:str0(x.check)});
+    if(x.areas!==undefined)y.areas=Array.isArray(x.areas)?x.areas.filter(n=>typeof n==='string'||Number.isInteger(n)):[];
+    out.push(y);}
+  return out;}
+/** 문제 정리: pid가 없거나 겹치면 버림, 풀이 기록은 날짜·결과가 맞는 것만 */
+function normProblems(a){if(!Array.isArray(a))return [];const seen=new Set(),out=[];
+  for(const q of a){if(!isPlainObj(q)||typeof q.pid!=='string'||!q.pid||seen.has(q.pid))continue;seen.add(q.pid);
+    const y=Object.assign({},q,{cards:Array.isArray(q.cards)?q.cards.filter(c=>typeof c==='string'):[],format:str0(q.format)||'imyong',
+      title:str0(q.title),question:str0(q.question),answer:str0(q.answer),explain:str0(q.explain),grade:str0(q.grade),source:str0(q.source),createdAt:str0(q.createdAt),
+      attempts:Array.isArray(q.attempts)?q.attempts.filter(t=>isPlainObj(t)&&isDateStr(t.date)&&PB_RESULTS.includes(t.result)).map(t=>({date:t.date,result:t.result})):[]});
+    if(q.exam!==undefined&&typeof q.exam!=='string')delete y.exam;
+    out.push(y);}
+  return out;}
+function normPlan(v){if(!isPlainObj(v)||!Array.isArray(v.phases)||!v.phases.length)return null;
+  const order=(Array.isArray(v.order)?v.order:[]).filter((c,i,a)=>PLAN_BASE.includes(c)&&a.indexOf(c)===i);
+  PLAN_BASE.forEach(c=>{if(!order.includes(c))order.push(c);});
+  const phases=[];
+  for(const x of v.phases){if(!isPlainObj(x)||!PLAN_KIND[x.kind]||!isDateStr(x.s)||!isDateStr(x.e)||x.e<x.s)return null;
+    const k=x.kind==='read'?(Number.isInteger(x.k)&&x.k>=1&&x.k<=PLAN_MAXN?x.k:null):0;if(k===null)return null;
+    const blocks=x.kind==='read'&&Array.isArray(x.blocks)?x.blocks.filter(b=>isPlainObj(b)&&PLAN_BASE.includes(b.code)&&isDateStr(b.s)&&isDateStr(b.e)&&b.e>=b.s).map(b=>({code:b.code,s:b.s,e:b.e})):[];
+    phases.push({kind:x.kind,k,s:x.s,e:x.e,blocks});}
+  return {order,phases,built:isDateStr(v.built)?v.built:phases[0].s};}
+function normReview(v){const o=clone(REVIEW_DEFAULT);if(isPlainObj(v)){
+  for(const k of ['low','mid','high'])if(Number.isInteger(v[k])&&v[k]>=1&&v[k]<=REVIEW_MAX_GAP)o[k]=v[k];
+  if(typeof v.grow==='boolean')o.grow=v.grow;}return o;}
 function validRoutines(a){if(!Array.isArray(a)||a.length<1||a.length>12)return false;const ids=new Set();
   for(const r of a){if(!isPlainObj(r)||typeof r.id!=='string'||!r.id||r.id.length>60||ids.has(r.id)||typeof r.label!=='string'||!r.label.trim()||(r.placeholder!==undefined&&typeof r.placeholder!=='string'))return false;ids.add(r.id);}
   return true;}
@@ -719,16 +950,19 @@ function migrateV1toV2(s){
     delete r.memo;r.notes=notes;}
   s.version=2;return s;
 }
+/** v3 → v4: 문제(problems)·기출(exams)을 정식 필드로. 시험판에서 이미 쓰던 배열은 그대로 두고, 없으면 빈 배열 */
+function migrateV3toV4(s){delete s.bank;if(!Array.isArray(s.problems))s.problems=[];if(!Array.isArray(s.exams))s.exams=[];s.version=4;return s;}
 function migrate(s){
   if(s.version===1) migrateV1toV2(s);
   if(s.version===2) migrateV2toV3(s);
+  if(s.version===3) migrateV3toV4(s);
   if(s.version===STATE_VERSION) return s;
   throw new Error(`지원하지 않는 데이터 버전 v${s.version}`);
 }
 function loadState(){
   let raw=null;
   try{raw=localStorage.getItem(STORAGE_KEY);}catch(e){storageNote='이 브라우저에서 저장소를 사용할 수 없습니다. 변경 내용이 저장되지 않습니다.';return seededState();}
-  if(raw==null){const s=seededState();try{localStorage.setItem(STORAGE_KEY,JSON.stringify(s));}catch(e){}return s;}
+  if(raw==null){const s=seededState();bank.source='fresh';try{bank.expect=JSON.stringify(s);localStorage.setItem(STORAGE_KEY,bank.expect);}catch(e){}return s;}
   let parsed;
   try{parsed=JSON.parse(raw);}catch(e){
     try{localStorage.setItem(STORAGE_KEY+'-corrupt-'+Date.now(),raw);}catch(_){}
@@ -737,10 +971,47 @@ function loadState(){
   }
   if(!isPlainObj(parsed)||typeof parsed.version!=='number'){storageBlocked='저장 데이터 형식을 알 수 없어 덮어쓰지 않도록 저장을 멈췄습니다.';return normalizeLoaded(emptyState());}
   if(parsed.version>STATE_VERSION){storageBlocked=`이 기기에 더 새로운 버전(v${parsed.version})의 데이터가 있습니다. 덮어쓰지 않도록 저장을 멈췄습니다. 최신 HTML로 여세요.`;return normalizeLoaded(emptyState());}
-  try{const from=parsed.version;const s=normalizeLoaded(migrate(parsed));
-    if(from<STATE_VERSION){try{localStorage.setItem(STORAGE_KEY+'-v'+from+'-backup',raw);localStorage.setItem(STORAGE_KEY,JSON.stringify(s));}catch(_){}storageNote=`데이터를 새 형식으로 옮겼습니다(v${from} → v${STATE_VERSION}: 날짜별 메모·커스텀 루틴). 이전 데이터 사본은 기기에 따로 보관했습니다.`;}
+  try{const from=parsed.version;bank.source=parsed.bank==='idb'?'idb':'inline';bank.expect=raw;const s=normalizeLoaded(migrate(parsed));
+    if(from<STATE_VERSION){
+      // 예전 사본은 작을 때만 따로 보관(큰 데이터를 두 벌 저장하면 사파리 저장 한도를 넘음). 본체는 bankInit이 문제·기출을 옮긴 뒤 다시 씀
+      const small=raw.length<300000;
+      try{if(small)localStorage.setItem(STORAGE_KEY+'-v'+from+'-backup',raw);bank.expect=JSON.stringify(s);localStorage.setItem(STORAGE_KEY,bank.expect);}catch(_){}
+      storageNote=`데이터를 새 형식으로 옮겼습니다(v${from} → v${STATE_VERSION}).${small?' 이전 데이터 사본은 기기에 따로 보관했습니다.':' 데이터가 커서 이전 사본은 따로 두지 않았습니다. 설정 → 데이터·백업에서 전체 백업을 한 번 받아 두세요.'}`;}
     return s;}catch(e){storageBlocked=e.message+' — 저장을 멈췄습니다.';return normalizeLoaded(emptyState());}
 }
+/* ================= 문제·기출 저장소 (정식본 v4) =================
+ * 문제(problems)·기출(exams)은 크기가 커서(기출 308문항 + 풀이 729개 ≈ 250만 자) localStorage(사파리 약 5MB, 한글은 2바이트) 대신 IndexedDB에 둔다.
+ * localStorage 본체에는 bank:'idb' 표시만 남기고, 화면은 메모리의 state.problems·state.exams를 그대로 쓴다.
+ * IndexedDB를 쓸 수 없는 브라우저는 예전처럼 본체에 함께 저장(mode 'ls'). */
+const BANK_DB='imyongInfoTracker-db',BANK_STORE='kv',BANK_KEY='bank',BANK_EMPTY='{"problems":[],"exams":[]}';
+const bank={mode:'pending',ready:false,json:null,source:'fresh',chain:Promise.resolve(),failed:'',note:'',expect:null};
+function bankJsonOf(x){return JSON.stringify({problems:Array.isArray(x.problems)?x.problems:[],exams:Array.isArray(x.exams)?x.exams:[]});}
+function mainJsonOf(x){if(bank.mode!=='idb')return JSON.stringify(x);const m=Object.assign({},x);delete m.problems;delete m.exams;m.bank='idb';return JSON.stringify(m);}
+function idbOpen(){return new Promise((res,rej)=>{let r;try{r=indexedDB.open(BANK_DB,1);}catch(e){rej(e);return;}
+  r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains(BANK_STORE))r.result.createObjectStore(BANK_STORE);};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);r.onblocked=()=>rej(new Error('IndexedDB blocked'));});}
+async function idbGet(){const db=await idbOpen();return new Promise((res,rej)=>{const q=db.transaction(BANK_STORE,'readonly').objectStore(BANK_STORE).get(BANK_KEY);q.onsuccess=()=>{db.close();res(q.result);};q.onerror=()=>{db.close();rej(q.error);};});}
+async function idbPut(v){const db=await idbOpen();return new Promise((res,rej)=>{const tx=db.transaction(BANK_STORE,'readwrite');tx.objectStore(BANK_STORE).put(v,BANK_KEY);
+  tx.oncomplete=()=>{db.close();res();};tx.onerror=tx.onabort=()=>{db.close();rej(tx.error||new Error('IndexedDB 쓰기 실패'));};});}
+function bankWrite(json){bank.json=json;bank.chain=bank.chain.then(()=>idbPut(json)).then(()=>{if(bank.failed){bank.failed='';renderBanner();}})
+  .catch(e=>{console.error(e);bank.failed='문제·기출을 기기에 저장하지 못했습니다. 지금 전체 백업을 받아 두세요.';toast(bank.failed,'error');renderBanner();});return bank.chain;}
+/** 시작할 때 한 번: IndexedDB에서 문제·기출을 읽거나, 본체에 들어 있던 것(v3·시험판)을 옮김 */
+async function bankInit(){
+  if(typeof indexedDB==='undefined'){bank.mode='ls';bank.ready=true;bank.json=bankJsonOf(state);return;}
+  try{
+    if(bank.source==='idb'){const v=await idbGet();bank.mode='idb';
+      if(typeof v==='string'){const o=JSON.parse(v);state.problems=normProblems(o.problems);state.exams=normExams(o.exams);bank.json=bankJsonOf(state);}
+      else{state.problems=[];state.exams=[];bank.json=BANK_EMPTY;bank.note='기기에서 문제·기출 데이터를 찾지 못했습니다. 백업이나 GitHub 원격 데이터로 복원하세요.';}
+      bank.ready=true;renderAll();return;}
+    // 본체에 들어 있던 문제·기출(또는 새로 시작) → IndexedDB로 옮긴 뒤 본체를 가볍게
+    const json=bankJsonOf(state);await idbPut(json);bank.mode='idb';bank.json=json;bank.ready=true;
+    // 그 사이 다른 탭(또는 이 탭의 저장)이 본체를 바꿨으면 덮어쓰지 않음: 다음 저장 때 가벼운 본체로 바뀜
+    if(!storageBlocked){try{const cur=localStorage.getItem(STORAGE_KEY);if(cur===bank.expect)localStorage.setItem(STORAGE_KEY,mainJsonOf(state));}catch(e){console.error(e);}}
+    renderAll();
+  }catch(e){console.error(e);
+    if(bank.source==='idb'){bank.ready=false;bank.mode='idb';bank.note='문제·기출 데이터를 읽지 못했습니다(브라우저 저장소 오류). 문제 기능은 다시 열 때까지 바꿀 수 없습니다.';renderAll();return;}
+    bank.mode='ls';bank.ready=true;bank.json=bankJsonOf(state);}}
+function bankUsage(){let main=0;try{main=(localStorage.getItem(STORAGE_KEY)||'').length;}catch(_){}
+  return {main,bank:bank.json?bank.json.length:0,mode:bank.mode};}
 /** 모든 변경은 사본에서 수행 → 저장 성공 후에만 반영(실패 시 이전 상태 보존) */
 function commit(mutator,opts={}){
   if(storageBlocked){toast('저장이 중지된 상태라 변경할 수 없습니다: '+storageBlocked,'error');return false;}
@@ -748,8 +1019,11 @@ function commit(mutator,opts={}){
   try{mutator(draft);}catch(e){console.error(e);toast('변경 실패: '+e.message+' (이전 상태 유지)','error');return false;}
   draft.version=STATE_VERSION;draft.app=APP_VERSION;
   if(!opts.fromRemote)draft.updatedAt=new Date().toISOString();
-  try{localStorage.setItem(STORAGE_KEY,JSON.stringify(draft));}
+  const bj=bankJsonOf(draft);
+  if(!bank.ready&&bj!==bankJsonOf(state)){toast(bank.note||'문제·기출 데이터를 불러오는 중입니다. 잠시 뒤 다시 하세요.','error');return false;}
+  try{localStorage.setItem(STORAGE_KEY,mainJsonOf(draft));}
   catch(e){console.error(e);toast('저장 실패: 기기 저장 공간 또는 개인정보 보호 설정을 확인하세요. 변경을 적용하지 않았습니다.','error');return false;}
+  if(bank.mode==='idb'&&bank.ready&&bj!==bank.json)bankWrite(bj);else if(bank.mode==='ls')bank.json=bj;
   state=draft;
   if(!opts.fromRemote) ghOnLocalChange();   // GitHub 연동 시 2.5초 뒤 자동 업로드
   if(opts.render!==false) renderAll();
@@ -787,10 +1061,10 @@ function eduChapters(){const order=[];const cnt={};
   for(const id of areaIds('edu')){const ch=chapterKey(id);if(!(ch in cnt)){cnt[ch]=0;order.push(ch);}cnt[ch]++;}
   order.sort((x,y)=>(SUP_CHAPTERS.includes(x)?1:0)-(SUP_CHAPTERS.includes(y)?1:0));
   return order.map(ch=>({ch,n:cnt[ch]}));}
-function saveUiPref(){try{localStorage.setItem(UI_KEY,JSON.stringify({area:ui.area,recSort:ui.recSort}));}catch(_){}}
+function saveUiPref(){try{localStorage.setItem(UI_KEY,JSON.stringify({area:ui.area,recSort:ui.recSort,listMode:ui.listMode}));}catch(_){}}
 function loadUiPref(){try{const v=JSON.parse(localStorage.getItem(UI_KEY)||'{}');
   ui.area=v.area==='edu'?'edu':'major'; // 예전 '전체(all)' 선택은 전공으로
-  ui.recSort=v.recSort==='past'?'past':'flow';}catch(_){}}
+  ui.recSort=v.recSort==='past'?'past':'flow';ui.listMode=v.listMode==='kice'?'kice':'card';}catch(_){}}
 function goalText(area){return `${area==='edu'?state.settings.goalEdu:state.settings.goal}회독`;}
 
 /* ================= 계산(필터와 독립, 워크스페이스별) ================= */
@@ -804,7 +1078,9 @@ function computeStats(area=ui.area){
     const key=area==='edu'?chapterKey(id):idCode(id);const b=bySub[key]||(bySub[key]={N:0,C:0,T:0});b.N++;b.C+=c;b.T+=G;
     todayDone+=rec(id).reads.filter(d=>d===today).length;}
   const R=T-C;const pct=T>0?Math.round(100*C/T):0;
-  return {area,N:ids.length,T,C,R,pct,mode:ex.mode,D:ex.D,amount:amountFor(R,ex),todayDone,bySub,today,goalLabel:goalText(area)};
+  let amount=amountFor(R,ex),plan=null;const pt=planToday();
+  if(pt&&pt.phase.kind==='read'){plan=pt;amount=area==='edu'?pt.edu:pt.major+pt.ed;}
+  return {area,N:ids.length,T,C,R,pct,mode:ex.mode,D:ex.D,amount,plan,todayDone,bySub,today,goalLabel:goalText(area)};
 }
 /**
  * 추천 정렬
@@ -813,14 +1089,15 @@ function computeStats(area=ui.area){
  */
 function recommendations(area,amount,mode=ui.recSort){
   if(amount==null||amount<=0)return [];
-  const cands=[];
-  for(const id of areaIds(area)){const r=rec(id);const n=r.reads.length;const G=goalFor(id);if(n>=G)continue;const e=eff(id);const P=e.pastExams.length;
+  const cands=[];const ctx=planRecCtx(area);
+  for(const id of areaIds(area)){const r=rec(id);const n=r.reads.length;const G=ctx?Math.min(goalFor(id),ctx.k):goalFor(id);if(n>=G)continue;const e=eff(id);const P=e.pastExams.length;
     let rank,sub=0;
     if(mode==='past'){rank=n>=1&&r.level==='하'?1:n===0&&e.priority==='필독'?2:3;}
     else{if(n===0&&e.priority==='필독')rank=1;else if(n>=1&&r.level==='하')rank=2;else{rank=3;sub=n===0?0:!r.level?1:2;}}
-    cands.push({id,rank,sub,n,G,P,last:lastDate(id),e,r,mode});}
+    cands.push({id,rank,sub,n,G,P,last:lastDate(id),e,r,mode,pr:planRank(ctx,id)});}
   const byId=(a,b)=>cmpId(a.id,b.id),older=(a,b)=>a.last<b.last?-1:a.last>b.last?1:0,morePast=(a,b)=>b.P-a.P;
   cands.sort((a,b)=>{
+    if(a.pr!==b.pr)return a.pr-b.pr;
     if(a.rank!==b.rank)return a.rank-b.rank;
     if(mode==='past'){
       if(a.rank===1)return morePast(a,b)||older(a,b)||byId(a,b);
@@ -845,6 +1122,115 @@ function recReason(c){
   if(c.sub===1)return {cls:'etc',txt:'③ 미평가 · 오래된 순'};
   return {cls:'etc',txt:`③ 이해도 ${c.r.level} · 기출 ${c.P}건`};
 }
+
+/* ================= 복습 일정 (r49) ================= */
+function reviewCfg(){return state.settings.review||REVIEW_DEFAULT;}
+/** 간격(일): 이해도 하·중·상(미평가는 중) × 회독 배수(3회독 1.5배, 4회독부터 2배), 1~60일 */
+function reviewGap(level,n){const c=reviewCfg();let g=level==='하'?c.low:level==='상'?c.high:c.mid;
+  if(c.grow){if(n>=4)g*=2;else if(n===3)g=Math.round(g*1.5);}
+  return Math.min(REVIEW_MAX_GAP,Math.max(1,g));}
+/** 다음 복습일(YYYY-MM-DD). 회독 기록이 없으면 ''. 시험일이 있으면 시험 14일 전(그 뒤 회독이면 시험 전날)을 넘기지 않음 */
+function reviewDue(id){const r=rec(id);if(!r.reads.length)return '';
+  const last=r.reads[r.reads.length-1];let due=addDays(last,reviewGap(r.level,r.reads.length));
+  const ex=state.settings.examDate;
+  if(isDateStr(ex)){const cap=addDays(ex,-REVIEW_EXAM_LEAD),fin=addDays(ex,-1);
+    if(last<cap){if(due>cap)due=cap;}else if(last<fin&&due>fin)due=fin;}
+  return due;}
+function reviewInfo(id){const due=reviewDue(id);if(!due)return null;return {due,over:dayNum(todayStr())-dayNum(due)};}
+function isReviewDue(id){const i=reviewInfo(id);return !!i&&i.over>=0;}
+/** 복습할 때가 된 카드: 오래 밀린 순 → 이해도 하 먼저 → 카드 순 */
+function reviewQueue(area){const lv={'하':0,'':1,'중':1,'상':2};const out=[];
+  for(const id of areaIds(area)){const i=reviewInfo(id);if(i&&i.over>=0)out.push(Object.assign({id},i));}
+  out.sort((a,b)=>b.over-a.over||lv[rec(a.id).level]-lv[rec(b.id).level]||cmpId(a.id,b.id));return out;}
+function reviewUpcoming(area,max=5){const out=[];
+  for(const id of areaIds(area)){const i=reviewInfo(id);if(i&&i.over<0)out.push(Object.assign({id},i));}
+  out.sort((a,b)=>a.due<b.due?-1:a.due>b.due?1:cmpId(a.id,b.id));return out.slice(0,max);}
+/** 틀린 문제 일정: 마지막으로 틀린(또는 부분) 뒤 연속 맞힘 수로 간격을 정함. 한 번도 안 틀렸거나 4번 연속 맞혔으면 null */
+function wrongInfo(q){const at=(q.attempts||[]).filter(a=>a&&isDateStr(a.date));if(!at.length)return null;
+  let miss=-1;for(let i=at.length-1;i>=0;i--){if(at[i].result!=='맞음'){miss=i;break;}}
+  if(miss<0)return null;const streak=at.length-1-miss;if(streak>=WRONG_GRADUATE)return null;
+  const last=at[at.length-1].date;const due=addDays(last,WRONG_STEPS[streak]);
+  return {due,over:dayNum(todayStr())-dayNum(due),streak,last};}
+function wrongQueue(area){const out=[];
+  for(const q of pbAll()){if(!pbInArea(q,area))continue;const w=wrongInfo(q);if(w)out.push(Object.assign({q},w));}
+  const due=out.filter(w=>w.over>=0).sort((a,b)=>b.over-a.over||a.streak-b.streak);
+  const later=out.filter(w=>w.over<0).sort((a,b)=>a.due<b.due?-1:a.due>b.due?1:0);
+  return {due,later};}
+function reviewBadge(id){const i=reviewInfo(id);if(!i)return '';
+  if(i.over>0)return `<span class="badge rv-badge rv-late">복습 ${i.over}일 지남</span>`;
+  if(i.over===0)return '<span class="badge rv-badge rv-today">오늘 복습</span>';
+  return `<span class="badge rv-badge rv-next" title="이 날 복습 목록에 올라옵니다">다음 복습 ${fmtShort(i.due)}</span>`;}
+
+/* ================= 전체 계획 (r51) ================= */
+function planObj(){return state.settings.plan||null;}
+function planN(){return Math.max(1,Math.min(PLAN_MAXN,state.settings.goal||1));}
+function planSeq(N){const q=[{kind:'read',k:1},{kind:'gichul',k:0}];for(let k=2;k<=N;k++)q.push({kind:'read',k});q.push({kind:'mock',k:0},{kind:'final',k:0});return q;}
+function planCodeIds(code){return Object.keys(state.cards).filter(id=>!isEdu(id)&&idCode(id)===code);}
+function planWeight(code){const n=planCodeIds(code).length;return n||PLAN_DEFAULT_W[code]||10;}
+/** 오늘부터 계획 다시 짜기. 이미 끝난 단계·블록은 그대로 두고, 진행 중인 단계는 시작일을 유지 */
+function planBuild(today,examDate,N,order,old){
+  const T=dayNum(today),E=dayNum(examDate)-1;const S=n=>addDays(today,n-T);
+  const seq=planSeq(N);const keep=[];let cur=null,from=T;
+  if(old&&old.phases&&old.phases.length&&dayNum(old.phases[0].s)<T){
+    for(const p of old.phases){const q=seq[keep.length];if(dayNum(p.e)<T&&q&&q.kind===p.kind&&q.k===p.k)keep.push(p);else break;}
+    const nx=old.phases[keep.length],q=seq[keep.length];
+    if(nx&&q&&dayNum(nx.s)<=T&&q.kind===nx.kind&&q.k===nx.k){cur=nx;from=dayNum(nx.s);}
+    else from=keep.length?Math.max(T,dayNum(keep[keep.length-1].e)+1):T;}
+  const rest=seq.slice(keep.length);if(!rest.length||E<from)return null;
+  let fixed=0;rest.forEach(x=>{if(x.kind!=='read')fixed+=PLAN_FIX[x.kind];});
+  const reads=rest.filter(x=>x.kind==='read');let avail=E-from+1-fixed;
+  let scale=1;const need=reads.length*7;if(avail<need&&fixed>0){scale=Math.max(0,(E-from+1-need)/fixed);avail=E-from+1-Math.round(fixed*scale);}
+  let sw=0;reads.forEach(x=>sw+=PLAN_W[x.k-1]);
+  const out=[];let t=from;
+  rest.forEach((x,i)=>{let len;
+    if(i===rest.length-1)len=E-t+1;
+    else if(x.kind==='read')len=Math.max(1,Math.round(avail*PLAN_W[x.k-1]/sw));
+    else len=Math.max(1,Math.round(PLAN_FIX[x.kind]*scale));
+    if(t+len-1>E)len=Math.max(1,E-t+1);
+    out.push({kind:x.kind,k:x.k,s:S(t),e:S(t+len-1),blocks:[]});t+=len;});
+  out.forEach((p,i)=>{if(p.kind!=='read')return;
+    let codes=order.slice(),bs=dayNum(p.s);const kept=[];
+    if(i===0&&cur&&cur.kind==='read'){for(const b of cur.blocks||[]){if(dayNum(b.e)<T&&codes.includes(b.code)){kept.push(b);codes=codes.filter(c=>c!==b.code);}}bs=Math.max(T,dayNum(p.s));}
+    const pe=dayNum(p.e);let tot=0;codes.forEach(c=>tot+=planWeight(c));let c0=bs;const len=pe-bs+1;
+    p.blocks=kept.slice();
+    codes.forEach((c,j)=>{if(c0>pe)return;let d=j===codes.length-1?pe-c0+1:Math.max(1,Math.round(len*planWeight(c)/tot));if(c0+d-1>pe)d=pe-c0+1;
+      p.blocks.push({code:c,s:S(c0),e:S(c0+d-1)});c0+=d;});});
+  return {order:order.slice(),phases:[...keep,...out],built:today};}
+function planName(p){return p.kind==='read'?`${p.k}회독`:PLAN_KIND[p.kind];}
+function planNow(pl,day){return pl.phases.find(p=>p.s<=day&&day<=p.e)||null;}
+function planPlanned(n,s,e,d){const D=dayNum(d),a=dayNum(s),b=dayNum(e);if(D<a)return 0;if(D>=b)return n;return Math.round(n*(D-a+1)/(b-a+1));}
+/** k회독째 읽은 카드 수. before=true면 오늘 기록은 빼고 셈(오늘 권장량이 하루 안에 흔들리지 않게) */
+function planDone(ids,k,before){const t=todayStr();let c=0;for(const id of ids){const r=rec(id).reads;const n=before?r.filter(x=>x!==t).length:r.length;if(n>=k)c++;}return c;}
+function planEduIds(){return Object.keys(state.cards).filter(isEdu);}
+/** 기출 회분: 같은 학년도·시험·회차가 한 회분. 그 회분의 기출 풀이 문제를 모두 phaseStart 이후 한 번 이상 풀면 끝 */
+function planPapers(area,since){const by=new Map();
+  for(const x of exAll()){const a=x.session==='교육학'?'edu':'major';if(a!==area)continue;const key=`${x.year}|${x.session}|${x.round}`;if(!by.has(key))by.set(key,{key,eids:new Set(),probs:[]});by.get(key).eids.add(x.eid);}
+  for(const q of pbAll()){if(q.format!=='past'||!q.exam)continue;for(const P of by.values())if(P.eids.has(q.exam)){P.probs.push(q);break;}}
+  let total=0,done=0;for(const P of by.values()){if(!P.probs.length)continue;total++;
+    if(P.probs.every(q=>(q.attempts||[]).some(a=>a&&isDateStr(a.date)&&a.date>=since)))done++;}
+  return {total,done};}
+/** 계획 기준 오늘 할 양과 상황. 계획·시험일이 없거나 시험이 지났으면 null */
+function planToday(day=todayStr()){const pl=planObj();const ex=state.settings.examDate;if(!pl||!isDateStr(ex)||day>=ex)return null;
+  const p=planNow(pl,day);if(!p)return null;const D=dayNum(day);
+  const res={phase:p,name:planName(p),major:null,ed:null,edu:null,block:null,owe:0,capped:false,why:'',behind:0};
+  if(p.kind==='read'){const k=p.k,pdays=dayNum(p.e)-D+1;
+    for(const b of p.blocks){const ids=planCodeIds(b.code);const n=ids.length;
+      const pl0=planPlanned(n,b.s,b.e,day),done=planDone(ids,k,false);res.behind+=Math.max(0,pl0-done);
+      if(b.e<day)res.owe+=Math.max(0,n-planDone(ids,k,true));
+      if(b.s<=day&&day<=b.e)res.block=b;}
+    let maj=0;
+    if(res.block){const ids=planCodeIds(res.block.code),n=ids.length,bd=dayNum(res.block.e)-D+1,bl=dayNum(res.block.e)-dayNum(res.block.s)+1;
+      const raw=(n-planDone(ids,k,true))/bd+res.owe/pdays,cap=Math.max(1,Math.ceil(n/bl*1.5));
+      maj=Math.ceil(raw);if(maj>cap){maj=cap;res.capped=true;}}
+    else if(res.owe)maj=Math.ceil(res.owe/pdays);
+    const ed=planCodeIds('ED'),edu=planEduIds();
+    res.major=maj;res.ed=ed.length?Math.ceil((ed.length-planDone(ed,k,true))/pdays):0;res.edu=edu.length?Math.ceil((edu.length-planDone(edu,k,true))/pdays):0;}
+  return res;}
+/** 추천 단원용: 지금 블록 과목 → 정보교육론 → 밀린 앞 과목 → 나머지 */
+function planRecCtx(area){const t=planToday();if(!t||t.phase.kind!=='read')return null;
+  const D=todayStr();const owe=new Set(t.phase.blocks.filter(b=>b.e<D).map(b=>b.code));
+  return {k:t.phase.k,cur:t.block?t.block.code:null,owe,area};}
+function planRank(ctx,id){if(!ctx)return 0;if(ctx.area==='edu')return 0;const c=idCode(id);return c===ctx.cur?0:c==='ED'?1:ctx.owe.has(c)?2:3;}
 
 /* ================= 커스텀 데일리 루틴 ================= */
 function routines(){return state.settings.routines;}
@@ -892,7 +1278,7 @@ function filterChecks(id){
     area: areaOf(id)===ui.area,
     tab: ui.area==='edu'?(ui.eduTab==='ALL'||chapterKey(id)===ui.eduTab):(ui.tab==='ALL'||idCode(id)===ui.tab),
     priority: !ui.priority||e.priority===ui.priority,
-    status: !ui.status||st===ui.status,
+    status: !ui.status||(ui.status==='복습'?isReviewDue(id):st===ui.status),
     hasPast: !ui.hasPast||e.pastExams.length>0,
     extOnly: !ui.extOnly||!!extKind(e),
     q: !q||q.split(/\s+/).every(tok=>[e.chapter,e.section,e.kiceTopic,e.id,...e.pastExams].join('\n').toLowerCase().includes(tok))
@@ -904,7 +1290,7 @@ function syncFilterControls(){$('#q').value=ui.q;$('#fPriority').value=ui.priori
 
 /* ================= 렌더링 ================= */
 function renderAll(){
-  applyTheme();applyWs();renderTop();renderBanner();renderDash();renderRoutine();renderRecommend();renderFilters();renderList();
+  applyTheme();applyWs();renderTop();renderBanner();renderDash();renderRoutine();renderRecommend();renderFilters();renderList();renderPickBar();if(ui.view==='probs')renderProblemsView();if(ui.view==='plan')renderPlanView();
 }
 function applyWs(){document.documentElement.dataset.ws=ui.area;
   $('#dashTitle').textContent=`${AREA_FULL[ui.area]} 대시보드`;$('#progress-title').textContent=`${AREA_LABEL[ui.area]} 진도`;
@@ -927,13 +1313,14 @@ function renderBanner(){
   const parts=[];
   if(storageBlocked) parts.push(`<p class="storage-alert error" role="alert">${esc(storageBlocked)}</p>`);
   if(storageNote) parts.push(`<p class="storage-alert" role="alert"><span>${esc(storageNote)}</span><button class="link-btn" type="button" data-act="dismiss-note">닫기</button></p>`);
+  if(bank.failed||bank.note) parts.push(`<p class="storage-alert error" role="alert">${esc(bank.failed||bank.note)}</p>`);
   $('#banner').innerHTML=parts.join('');
   // 메인 화면에는 샘플 안내·삭제 버튼을 두지 않음(샘플 삭제는 설정 → 데이터·백업)
 }
 function renderDash(){
   const s=computeStats();let dday,ddDetail,amt,amtDetail;
   if(s.mode==='unset'){dday='미설정';ddDetail='시험 설정에서 날짜를 정하세요';amt='—';amtDetail='시험일 설정 후 계산합니다';}
-  else if(s.mode==='before'){dday=`D-${s.D}`;ddDetail=esc(fmtDate(state.settings.examDate));amt=s.amount;amtDetail=`${AREA_LABEL[s.area]} 남은 ${s.R}회 ÷ ${s.D}일 올림`;}
+  else if(s.mode==='before'){dday=`D-${s.D}`;ddDetail=esc(fmtDate(state.settings.examDate));amt=s.amount;amtDetail=s.plan?planAmtDetail(s):`${AREA_LABEL[s.area]} 남은 ${s.R}회 ÷ ${s.D}일 올림`;}
   else if(s.mode==='dday'){dday='D-day';ddDetail=`${esc(fmtDate(state.settings.examDate))} · 남은 회독 <b>${s.R}</b>`;amt=s.amount;amtDetail=`시험 당일 · 남은 ${s.R}회`;}
   else {dday='시험 종료';ddDetail=`${esc(fmtDate(state.settings.examDate))} 시험이 지났습니다`;amt='—';amtDetail='추천을 종료했습니다';}
   if((s.mode==='before'||s.mode==='dday')&&s.R===0) amtDetail='목표 회독 완료';
@@ -950,6 +1337,9 @@ function renderDash(){
     <div><p class="progress-summary"><b id="cVal">${s.C}</b> / <b id="tVal">${s.T}</b>회 인정 완료 · 남은 <b id="rVal">${s.R}</b>회 · 카드 ${s.N}장</p>
       <div class="bars">${bars||`<p class="none">${AREA_LABEL[s.area]} 카드가 없어 진도는 0%입니다.</p>`}</div></div>`;
 }
+function planAmtDetail(s){const p=s.plan;
+  if(s.area==='edu')return `계획 ${esc(p.name)} · 교육학 남은 카드 ÷ 남은 ${dayNum(p.phase.e)-dayNum(todayStr())+1}일`;
+  return `계획 ${esc(p.name)}${p.block?` · 지금 <b>${esc(SUBJECT_NAME[p.block.code]||p.block.code)}</b>`:''} ${p.major}장 + 정보교육론 ${p.ed}장${p.behind?` · <span class="pl-late">${p.behind}장 밀림</span>`:''} <button type="button" class="linkish" data-act="open-plan">계획 보기</button>`;}
 function renderRoutine(){
   const t=todayStr();
   $('#rtDate').textContent=fmtDate(t);
@@ -1035,6 +1425,7 @@ function dayDetailHTML(date){
       <span class="dd-chips">${it.rounds.map(k=>`<span class="badge round">${k}회차</span>`).join('')}${it.rounds.length?'':'<span class="badge tag">메모만</span>'}</span>
       ${it.note?`<span class="dd-note">${esc(it.note)}</span>`:''}</button></li>`).join('')}</ul>`
       :`<p class="dd-empty">이 날 기록된 회독·메모가 없습니다.</p>`}
+    ${dayProblemsHTML(date)}
   </div>`;
 }
 function openDay(date){flushRoutineNotes();openModal({title:'하루 기록',size:'narrow',body:dayDetailHTML(date)});}
@@ -1082,17 +1473,197 @@ function recItemHTML(c){
   return `<li><button class="rec" type="button" data-act="goto" data-id="${esc(c.id)}"><span class="crumb">${crumb}</span><span class="t">${esc(c.e.section)}</span><span class="badge why why-${rs.cls}">${esc(why)}</span></button></li>`;
 }
 function renderRecommend(){
-  $('#recSort').innerHTML=REC_SORTS.map(([k,l])=>`<button type="button" data-act="rec-sort" data-sort="${k}" aria-pressed="${ui.recSort===k}">${l}</button>`).join('');
+  const area=ui.area;const rq=reviewQueue(area);const wq=wrongQueue(area);
+  const tab=ui.recTab||(rq.length?'review':wq.due.length?'wrong':'new');
+  const cnt={review:rq.length,wrong:wq.due.length,new:null};
+  $('#recTabs').innerHTML=REC_TABS.map(([k,l])=>`<button type="button" data-act="rec-tab" data-tab="${k}" aria-pressed="${tab===k}">${l}${cnt[k]!=null?` <span class="rt-n${cnt[k]?'':' zero'}">${cnt[k]}</span>`:''}</button>`).join('');
+  const rs=$('#recSort');rs.hidden=tab!=='new';
+  if(tab==='review')return renderReviewTab(rq);
+  if(tab==='wrong')return renderWrongTab(wq);
+  rs.innerHTML=REC_SORTS.map(([k,l])=>`<button type="button" data-act="rec-sort" data-sort="${k}" aria-pressed="${ui.recSort===k}">${l}</button>`).join('');
   const s=computeStats();const box=$('#recommend');const sub=$('#recSub');
   const line=(msg,btn)=>`<p class="empty-line">${msg}${btn||''}</p>`;
   if(!s.N){box.innerHTML=line(`${AREA_LABEL[ui.area]} 카드가 없습니다. 설정(⚙) → 데이터·백업에서 과목 데이터를 추가하세요.`);sub.textContent='';return;}
   if(s.mode==='unset'){box.innerHTML=line('시험일을 설정하면 오늘 권장량과 추천 단원을 계산합니다.',` <button class="btn small" type="button" data-act="open-settings">시험 설정</button>`);sub.textContent='계산 보류';return;}
   if(s.mode==='over'){box.innerHTML=line('시험이 종료되어 추천을 마쳤습니다.');sub.textContent='';return;}
-  if(s.amount===0){box.innerHTML=line(`모든 카드가 목표 회독(${s.goalLabel})을 채웠습니다.`);sub.textContent='권장량 0';return;}
+  if(s.amount===0){box.innerHTML=line(`모든 카드가 목표 회독(${s.goalLabel})을 채웠습니다. 복습 탭에서 다시 볼 카드를 확인하세요.`);sub.textContent='권장량 0';return;}
   const list=recommendations(s.area,s.amount);
   sub.textContent=`권장 ${s.amount}회 · ${list.length}장`;
   box.innerHTML=`<ul class="rec-list">${list.map(recItemHTML).join('')}</ul>`;
 }
+function rvCrumb(id,e){return isEdu(id)?`<b>교육학</b> / ${esc(chapterLabel(e.chapter))}`:`<b>${esc(e.subject)}</b> / ${esc(id)}`;}
+function renderReviewTab(rq){
+  const box=$('#recommend');const sub=$('#recSub');const ids=areaIds(ui.area);
+  const shown=rq.slice(0,REVIEW_DAILY_MAX);const rest=rq.length-shown.length;
+  sub.textContent=rq.length?`복습 ${rq.length}장${rest?` · 오늘 ${shown.length}장`:''}`:'';
+  const doneToday=ui.reviewDone.filter(d=>d.date===todayStr()&&state.cards[d.id]&&areaOf(d.id)===ui.area);
+  let html='';
+  if(!ids.length)html=`<p class="empty-line">${AREA_LABEL[ui.area]} 카드가 없습니다.</p>`;
+  else if(!ids.some(id=>rec(id).reads.length))html='<p class="empty-line">카드를 1회 이상 읽으면(+ 또는 이해도 기록) 다음 복습 날짜가 잡힙니다.</p>';
+  else if(!rq.length)html=`<p class="rv-clear">오늘 복습할 카드를 모두 끝냈습니다.</p>`;
+  else{
+    html=`<p class="rv-help">복습일이 지난 카드부터 보여 줍니다. 인출 질문이 있는 카드는 <b>질문 풀기</b>로 먼저 떠올려 보고, 없는 카드는 다시 읽은 뒤 이번 이해도를 누르세요. 회독 +1로 기록되고 다음 복습일이 잡힙니다.</p>
+    <ul class="rv-list">${shown.map(x=>{const id=x.id;const e=eff(id);const r=rec(id);const last=lastDate(id);
+      const due=x.over>0?`<span class="badge rv-late">복습 ${x.over}일 지남</span>`:'<span class="badge rv-today">오늘 복습</span>';
+      return `<li class="rv-item"><button type="button" class="rv-main" data-act="goto" data-id="${esc(id)}"><span class="crumb">${rvCrumb(id,e)}</span><span class="t">${esc(e.section)}</span>
+        <span class="rv-chips">${due}<span class="badge rv-meta">마지막 회독 ${esc(fmtShort(last))} (${dayNum(todayStr())-dayNum(last)}일 전)</span><span class="badge rv-meta">${r.reads.length}회독 · ${r.level?'이해도 '+esc(r.level):'미평가'}</span></span></button>
+        ${(()=>{const n=recallOf(id).length;const open=n&&ui.rc.open.has(id);
+          return `${n?`<button type="button" class="btn small rc-toggle${open?'':' primary'}" data-act="rc-toggle" data-id="${esc(id)}" aria-expanded="${!!open}">${open?'질문 접기':`질문 풀기 · ${n}개`}</button>`:''}${rateButtonsHTML(id)}
+          ${open?`<div class="rc-inline">${recallListHTML(id)}<p class="rc-status">${rcStatus(id)}</p></div>`:''}`;})()}</li>`;}).join('')}</ul>
+    ${rest?`<p class="rv-help">나머지 ${rest}장은 내일 이어서 보여 줍니다(하루 ${REVIEW_DAILY_MAX}장까지).</p>`:''}`;}
+  if(doneToday.length)html+=`<div class="rv-done"><b>오늘 끝낸 복습 ${doneToday.length}개</b><ul>${doneToday.map(d=>`<li><span>${esc(eff(d.id).section)}</span><span class="hint">이해도 <b>${esc(d.level)}</b> → 다음 복습 <b>${esc(fmtShort(d.next))}</b> (${dayNum(d.next)-dayNum(todayStr())}일 뒤)</span></li>`).join('')}</ul></div>`;
+  const up=reviewUpcoming(ui.area);
+  if(up.length)html+=`<p class="rv-up"><b>곧 돌아올 카드</b>${up.map(u=>`<button type="button" class="badge rv-next" data-act="goto" data-id="${esc(u.id)}">${esc(fmtShort(u.due))} · ${esc(eff(u.id).section)}</button>`).join('')}</p>`;
+  box.innerHTML=html;
+}
+function renderWrongTab(wq){
+  const box=$('#recommend');const sub=$('#recSub');const list=wq.due;
+  sub.textContent=list.length?`${list.length}문제`:'';
+  let html='';
+  if(!list.length)html=`<p class="rv-clear">오늘 다시 풀 틀린 문제가 없습니다.</p>`;
+  else html=`<p class="rv-help">틀리거나 '부분'이었던 문제가 1일 → 3일 → 7일 → 21일 간격으로 다시 나옵니다. 또 틀리면 1일부터, ${WRONG_GRADUATE}번 연속 맞히면 졸업합니다.</p>
+    <ul class="rv-list">${list.map(w=>{const q=w.q;const x=q.exam&&exById(q.exam);
+      const due=w.over>0?`<span class="badge rv-late">${w.over}일 지남</span>`:'<span class="badge rv-today">오늘 다시 풀기</span>';
+      return `<li class="rv-item"><button type="button" class="rv-main" data-act="wrong-solve" data-pid="${esc(q.pid)}"><span class="crumb"><b>${esc(x?exLabel(x):(q.cards||[]).join(', ')||'문제')}</b></span><span class="t">${esc(q.title||'(제목 없음)')}</span>
+        <span class="rv-chips">${due}<span class="badge rv-meta">최근 ${esc(fmtShort(w.last))} 풂</span><span class="badge rv-meta">연속 맞힘 ${w.streak}/${WRONG_GRADUATE}</span></span></button></li>`;}).join('')}</ul>
+    <div class="row" style="margin-top:10px"><button type="button" class="btn primary" data-act="wrong-solve-all">${list.length}문제 순서대로 풀기</button></div>`;
+  if(wq.later.length)html+=`<p class="rv-up"><b>곧 돌아올 문제</b> ${wq.later.length}개 · 가장 빠른 날 ${esc(fmtShort(wq.later[0].due))}</p>`;
+  box.innerHTML=html;
+}
+/* ---- 인출 질문 (r50): 기록은 저장하지 않고 이 화면에서만 기억 ---- */
+const RC_MARKS=[['ok','떠올림'],['part','일부'],['miss','못 떠올림']];
+function recallOf(id){const e=state.cards[id]&&eff(id);return e&&Array.isArray(e.recall)?e.recall:[];}
+function rcKey(id,i){return id+'#'+i;}
+function rcSuggest(id){const qs=recallOf(id);if(!qs.length)return '';const ms=qs.map((_,i)=>ui.rc.mark.get(rcKey(id,i)));
+  if(ms.some(m=>!m))return '';return ms.includes('miss')?'하':ms.includes('part')?'중':'상';}
+function rcClear(id){ui.rc.open.delete(id);for(const set of [ui.rc.shown])for(const k of [...set])if(k.startsWith(id+'#'))set.delete(k);
+  for(const k of [...ui.rc.mark.keys()])if(k.startsWith(id+'#'))ui.rc.mark.delete(k);}
+function rcStatus(id){const qs=recallOf(id);const sug=rcSuggest(id);const done=qs.filter((_,i)=>ui.rc.mark.get(rcKey(id,i))).length;
+  return sug?`떠올린 결과로는 이해도 <b>${sug}</b> 추천`:`질문 ${qs.length}개 중 ${done}개 확인함`;}
+function recallListHTML(id){const qs=recallOf(id);const eid=esc(id);
+  return `<ol class="rc-list">${qs.map((q,i)=>{const k=rcKey(id,i);const shown=ui.rc.shown.has(k);const mk=ui.rc.mark.get(k);
+    return `<li class="rc-q"><span class="rc-no" aria-hidden="true">${i+1}</span><div class="rc-body"><p class="rc-text">${esc(q.q)}</p>
+      ${shown?`<div class="rc-keys">${q.keys.map(x=>`<span class="badge rc-key">${esc(x)}</span>`).join('')}</div><p class="rc-where">근거 · ${esc(q.where)}</p>
+        <div class="rc-marks" role="group" aria-label="${i+1}번 질문 떠올린 정도">${RC_MARKS.map(([m,l])=>`<button type="button" class="rc-m rc-${m}" data-act="rc-mark" data-id="${eid}" data-i="${i}" data-mark="${m}" aria-pressed="${mk===m}">${l}</button>`).join('')}</div>`
+      :`<button type="button" class="btn small rc-show" data-act="rc-show" data-id="${eid}" data-i="${i}">답 확인</button>`}</div></li>`;}).join('')}</ol>`;}
+function rateButtonsHTML(id,label){const e=eff(id);const sug=rcSuggest(id);
+  return `<div class="rv-rate" role="group" aria-label="${esc(e.section)} 이번 이해도"><span>${label||'이번에는'}</span>${LEVELS.map((l,i)=>`<button type="button" class="mini grade-${['low','mid','high'][i]}${sug===l?' rv-sug':''}" data-act="review" data-id="${esc(id)}" data-level="${l}" aria-label="${esc(e.section)} ${label?'':'복습 끝 · '}이해도 ${l}${sug===l?' (추천)':''}">${l}</button>`).join('')}</div>`;}
+let rcModal=null;
+function openRecall(id){if(!recallOf(id).length)return;flushMemos();const e=eff(id);
+  rcModal=openModal({title:`인출 질문 · ${e.section}`,size:'wide',body:`<div id="rcBody" data-id="${esc(id)}"></div>`,foot:'<button class="btn" data-close>닫기</button>',
+    onClose(){rcModal=null;},onMount(){rcRenderModal();}});}
+function rcRenderModal(){const b=$('#rcBody');if(!b)return;const id=b.dataset.id;if(!state.cards[id]){b.innerHTML='<p class="empty-line">카드가 없습니다.</p>';return;}
+  b.innerHTML=`<p class="rv-help">머릿속으로(또는 종이에) 답한 뒤 <b>답 확인</b>으로 핵심어를 보고 떠올린 정도를 고르세요. 마지막에 이해도를 누르면 오늘 회독 +1로 기록됩니다. 떠올린 정도는 저장하지 않습니다.</p>
+    ${recallListHTML(id)}<div class="rc-foot"><span class="rc-status">${rcStatus(id)}</span>${rateButtonsHTML(id,'회독 기록')}</div>`;}
+function rcRefresh(focusSel){renderRecommend();if(rcModal)rcRenderModal();if(focusSel){const f=$(focusSel);f&&f.focus({preventScroll:true});}}
+/* ---- 계획 화면 (r51) ---- */
+function planSave(o,msg){const ex=state.settings.examDate;if(!isDateStr(ex)||ex<=todayStr()){toast('시험일을 먼저 설정하세요');return;}
+  const pl=planObj();const order=o.order||(pl?pl.order:PLAN_BASE.slice());const N=Math.max(1,Math.min(PLAN_MAXN,o.n||planN()));
+  const nb=planBuild(todayStr(),ex,N,order,pl);if(!nb){toast('남은 기간이 너무 짧아 계획을 만들 수 없습니다');return;}
+  ui.planPick=null;
+  commit(d=>{d.settings.plan=nb;if(o.n){d.settings.goal=N;d.settings.goalEdu=N;}},{msg:msg||(pl?'계획을 오늘부터 다시 나눴습니다':'계획을 만들었습니다')});}
+function planMove(code,to){const pl=planObj();if(!pl)return;const v=pl.order.slice();const f=v.indexOf(code);if(f<0)return;v.splice(f,1);v.splice(Math.max(0,Math.min(to,v.length)),0,code);
+  if(v.join()===pl.order.join()){ui.planPick=null;renderPlanView();return;}planSave({order:v},'과목 순서를 바꿨습니다');
+  const f2=$(`#planView [data-code="${code}"]`);f2&&f2.focus({preventScroll:true});}
+function planTap(code){const pl=planObj();if(!pl)return;
+  if(!ui.planPick){ui.planPick=code;renderPlanView();const f=$(`#planView [data-code="${code}"]`);f&&f.focus({preventScroll:true});return;}
+  if(ui.planPick===code){ui.planPick=null;renderPlanView();return;}
+  planMove(ui.planPick,pl.order.indexOf(code));}
+function planResetAsk(){openModal({title:'과목 순서를 기본 순서로 되돌릴까요?',size:'narrow',
+  body:'<p>직접 바꾼 순서는 사라지고, 오늘부터 남은 기간의 과목 기간이 기본 순서로 다시 나뉩니다. 이미 지난 기간과 읽은 기록은 그대로입니다.</p>',
+  foot:'<button class="btn" data-close>취소</button><button class="btn primary" id="plResetOk">되돌리기</button>',
+  onMount(M){$('#plResetOk',M.layer).onclick=()=>{closeModal(M);planSave({order:PLAN_BASE.slice()},'기본 순서로 되돌렸습니다');};}});}
+function planClear(){openModal({title:'계획을 지울까요?',size:'narrow',
+  body:'<p>단계와 과목 순서가 지워지고, 오늘 권장 학습량은 예전처럼 "남은 회독 ÷ 남은 날"로 돌아갑니다. 읽은 기록은 그대로입니다.</p>',
+  foot:'<button class="btn" data-close>취소</button><button class="btn danger" id="plClearOk">계획 지우기</button>',
+  onMount(M){$('#plClearOk',M.layer).onclick=()=>{closeModal(M);commit(d=>{d.settings.plan=null;},{msg:'계획을 지웠습니다'});};}});}
+function plChip(st,txt){return `<span class="badge pl-chip pl-${st}">${esc(txt)}</span>`;}
+function plStatus(a,p,n,notStarted,unit='장'){if(!n)return plChip('wait','카드 없음');if(a>=n)return plChip('ok','완료');if(notStarted&&a===0)return plChip('wait','시작 전');const d=a-p;
+  if(Math.abs(d)<=2)return plChip('on','계획대로');return d<0?plChip('late',`${-d}${unit} 밀림`):plChip('ok',`${d}${unit} 앞섬`);}
+function plBar(a,p,n){const w=n?Math.round(1000*a/n)/10:0,t=n?Math.round(1000*p/n)/10:0;return `<div class="pl-bar"><i class="${a<p-2?'late':''}" style="width:${w}%"></i><b style="left:calc(${t}% - 1px)"></b></div>`;}
+function md2(d){const [,m,dd]=d.split('-');return `${+m}/${+dd}`;}
+function renderPlanView(){const box=$('#planView');if(!box)return;const ex=state.settings.examDate;const today=todayStr();const pl=planObj();
+  const head=`<div class="pv-head"><h2>전체 계획</h2><p class="hint">단계와 과목 순서를 정해 두면 오늘까지 어디쯤 와 있어야 하는지와 실제 진도를 비교하고, 오늘 권장 학습량과 추천 단원도 계획을 따릅니다.</p></div>`;
+  if(!isDateStr(ex)||ex<=today){box.innerHTML=`${head}<div class="panel"><p class="empty-line">${isDateStr(ex)?'시험일이 지났습니다.':'시험일을 먼저 설정하세요.'} <button class="btn small" type="button" data-act="open-settings">시험 설정</button></p></div>`;return;}
+  if(!pl){box.innerHTML=`${head}<div class="panel"><p>아직 계획이 없습니다. 목표 회독 ${planN()}회, 기본 과목 순서로 오늘부터 시험일(${esc(fmtDate(ex))})까지 계획을 만듭니다. 만든 뒤 회독 수와 순서를 바꿀 수 있습니다.</p>
+    <div class="row"><button class="btn primary" type="button" data-act="plan-make">계획 만들기</button></div></div>`;return;}
+  const N=planN();const t=planToday();const E0=dayNum(pl.phases[0].s),E1=dayNum(pl.phases[pl.phases.length-1].e),SPAN=E1-E0+1,T=dayNum(today);
+  const pct=x=>Math.round(1000*x)/10+'%';
+  const r1=pl.phases.find(p=>p.kind==='read'&&p.k===1),rN=pl.phases.filter(p=>p.kind==='read').pop();
+  // 설정
+  const chips=pl.order.map((c,i)=>{const picked=ui.planPick===c;const n=planCodeIds(c).length;
+    return `<li><button type="button" class="pl-sub${picked?' picked':''}${ui.planPick&&!picked?' target':''}" draggable="true" data-act="plan-pick" data-code="${c}" aria-pressed="${picked}"
+      aria-label="${i+1}번째 ${esc(SUBJECT_NAME[c])}${picked?', 옮길 과목으로 선택됨':ui.planPick?`, 누르면 ${esc(SUBJECT_NAME[ui.planPick])}을(를) 이 자리로`:', 누르면 옮길 과목으로 선택'}">
+      <span class="no">${i+1}</span><span><b>${c}</b> ${esc(SUBJECT_NAME[c])}</span><span class="n">${n?n+'장':'카드 없음'}</span><span class="grip" aria-hidden="true">⋮⋮</span></button></li>`;}).join('');
+  const isBase=pl.order.join()===PLAN_BASE.join();
+  const set=`<section class="panel pl-set"><div class="panel-head"><h2>계획 설정</h2><span class="panel-sub">시험일 ${esc(fmtDate(ex))} · D-${dayNum(ex)-T}</span></div>
+    <div class="pl-set-grid"><div><p class="pl-lab">목표 회독 수 <span class="hint">(전공·교육학 회독 목표와 같음)</span></p>
+      <div class="pl-step"><button type="button" class="btn icon" data-act="plan-n" data-d="-1" ${N<=1?'disabled':''} aria-label="회독 수 줄이기">−</button><b>${N}회독</b><button type="button" class="btn icon" data-act="plan-n" data-d="1" ${N>=PLAN_MAXN?'disabled':''} aria-label="회독 수 늘리기">+</button></div>
+      <p class="hint">1회독 ${md2(r1.s)}–${md2(r1.e)}${N>1&&rN?`, 마지막 ${N}회독 ${md2(rN.s)}–${md2(rN.e)}`:''}. 뒤 회독일수록 짧게(1 : 0.55 : 0.4 : 0.3 : 0.25) 나눕니다. 바꾸면 이미 지난 기간은 그대로 두고 오늘부터 남은 기간만 다시 나눕니다.</p></div>
+    <div><div class="pl-ordhead"><p class="pl-lab">과목 순서</p><span class="hint" aria-live="polite">${ui.planPick?`${esc(SUBJECT_NAME[ui.planPick])}을(를) 옮길 자리의 과목을 누르세요.`:'끌어서 놓거나, 과목을 누른 뒤 들어갈 자리의 과목을 누르세요.'}</span>
+      <button type="button" class="btn small" data-act="plan-reset" ${isBase?'disabled':''}>기본 순서로</button></div>
+      <ol class="pl-subs" aria-label="과목 순서">${chips}</ol>
+      ${ui.planPick?`<div class="row pl-pickbar"><button type="button" class="btn small" data-act="plan-front">맨 앞으로</button><button type="button" class="btn small" data-act="plan-back">맨 뒤로</button><button type="button" class="btn small" data-act="plan-cancel">취소</button></div>`:''}
+      <p class="pl-par"><b>정보교육론 · 교육학</b>은 순서에 넣지 않고 회독 기간 내내 매일 조금씩 봅니다.</p></div></div>
+    <div class="row"><button type="button" class="btn small" data-act="plan-rebuild">카드 수에 맞춰 남은 기간 다시 나누기</button><button type="button" class="btn small danger-text" data-act="plan-clear">계획 지우기</button></div></section>`;
+  // 단계 막대
+  let ri=0;const bar=pl.phases.map(p=>{const w=(dayNum(p.e)-dayNum(p.s)+1)/SPAN;const cls=p.kind==='read'?`r${Math.min(ri++,4)}`:p.kind;
+    return `<div class="pl-ph ${cls}" style="flex:0 0 calc(${pct(w)} - 3px)" title="${esc(planName(p))} ${md2(p.s)}–${md2(p.e)}"><b>${esc(planName(p))}</b><span>${md2(p.s)}–${md2(p.e)}</span></div>`;}).join('');
+  const blk=pl.phases.map(p=>{const w=(dayNum(p.e)-dayNum(p.s)+1)/SPAN;const L=dayNum(p.e)-dayNum(p.s)+1;
+    return `<div class="pl-seg" style="flex:0 0 calc(${pct(w)} - 3px)">${p.blocks.map(b=>{const bw=(dayNum(b.e)-dayNum(b.s)+1)/L;const cur=b.s<=today&&today<=b.e;
+      return `<span class="pl-blk${cur?' cur':''}" style="flex:0 0 calc(${pct(bw)} - 1px)" title="${esc(SUBJECT_NAME[b.code])} ${md2(b.s)}–${md2(b.e)}">${bw*w<0.02?'':b.code}</span>`;}).join('')}</div>`;}).join('');
+  const mk=T>=E0&&T<=E1?`<i class="pl-mark" style="left:${pct((T-E0+0.5)/SPAN)}" aria-hidden="true"></i>`:'';
+  const phases=`<section class="panel"><div class="panel-head"><h2>단계</h2><span class="panel-sub">세로선 = 오늘(${md2(today)})</span></div>
+    <div class="pl-tl"><div class="pl-row">${bar}</div><div class="pl-row">${blk}</div>${mk}</div>
+    <p class="hint">회독 아래 칸이 과목 블록입니다(위 순서대로, 기간은 카드 수에 비례 · 카드가 없는 과목은 예상 비율). 마우스를 올리면 과목과 날짜가 보입니다.</p></section>`;
+  // 계획 대비 실제
+  const cur=t?t.phase:null;const tp=cur&&cur.kind==='read'?cur:pl.phases.filter(p=>p.kind==='read'&&p.s<=today).pop()||r1;const k=tp.k;
+  let tP=0,tA=0;const rows=tp.blocks.map(b=>{const ids=planCodeIds(b.code),n=ids.length,p=planPlanned(n,b.s,b.e,today),a=planDone(ids,k,false);tP+=p;tA+=a;const isCur=b.s<=today&&today<=b.e;
+    return `<tr${isCur?' class="cur"':''}><td><b>${b.code}</b> <span class="hint">${esc(SUBJECT_NAME[b.code])}</span></td><td class="nw">${md2(b.s)}–${md2(b.e)}</td><td>${plBar(a,p,n)}</td><td class="num">${p} / <b>${a}</b> <span class="hint">· ${n}장</span></td><td class="num">${plStatus(a,p,n,today<b.s)}</td></tr>`;}).join('');
+  const par=[['ED','정보교육론 · 매일',planCodeIds('ED')],['교육학','교육학 · 매일',planEduIds()]].map(([c,l,ids])=>{const n=ids.length,p=planPlanned(n,tp.s,tp.e,today),a=planDone(ids,k,false);
+    return `<tr class="par"><td><b>${c}</b> <span class="hint">${l}</span></td><td class="nw">${md2(tp.s)}–${md2(tp.e)}</td><td>${plBar(a,p,n)}</td><td class="num">${p} / <b>${a}</b> <span class="hint">· ${n}장</span></td><td class="num">${plStatus(a,p,n,today<tp.s)}</td></tr>`;}).join('');
+  const td=tA-tP;
+  let gich='';if(cur&&cur.kind==='gichul'){const G=[['전공 기출',planPapers('major',cur.s)],['교육학 기출',planPapers('edu',cur.s)]];
+    gich=`<p class="pl-note">지금은 <b>기출 집중</b> 단계라 카드 대신 <b>푼 기출 회분</b>으로 셉니다. 한 회분 = 시험지 한 부(예: 2024 전공A). ${md2(cur.s)} 이후 그 시험지의 문제를 모두 한 번씩 풀고 결과를 기록하면 1회분입니다.</p>
+      <div class="pl-g">${G.map(([l,g])=>{const p=planPlanned(g.total,cur.s,cur.e,today);return `<div class="pl-gi"><div class="row"><b>${l}</b><span class="num">${p} / <b>${g.done}</b> <span class="hint">· ${g.total}회분</span> ${plStatus(g.done,p,g.total,false,'회분')}</span></div>${plBar(g.done,p,g.total)}</div>`;}).join('')}</div>
+      <p class="hint">아래는 직전 회독(카드) 결과입니다.</p>`;}
+  const tbl=`<section class="panel pl-main"><div class="panel-head"><h2>계획 대비 실제 · ${esc(planName(tp))}${cur&&cur!==tp?' (지난 회독)':''}</h2>${tP||tA?plChip(Math.abs(td)<=2?'on':td<0?'late':'ok',Math.abs(td)<=2?`전공 계획대로 (${tA}/${tP}장)`:td<0?`전공 ${-td}장 밀림`:`전공 ${td}장 앞섬`):''}</div>
+    ${gich}<p class="hint">막대 = ${k}회독째 읽은 카드, 세로 눈금 = 오늘까지 계획한 위치. ±2장 안이면 '계획대로'.</p>
+    <div class="pl-tw"><table class="pl-t"><thead><tr><th>과목</th><th>기간</th><th>진도</th><th class="num">계획 / 실제</th><th class="num">상태</th></tr></thead><tbody>${rows}${par}</tbody></table></div></section>`;
+  // 지금 단계
+  let nowHtml='';
+  if(t&&t.phase.kind==='read'){const bd=t.block?dayNum(t.block.e)-T+1:0,pd=dayNum(t.phase.e)-T+1;
+    nowHtml=`<p class="pl-now">${esc(t.name)}</p><p>${t.block?`지금 과목 <b>${esc(SUBJECT_NAME[t.block.code])}</b> · ${md2(t.block.s)}–${md2(t.block.e)}${planCodeIds(t.block.code).length?'':' <span class="badge pl-chip pl-wait">카드 없음</span>'}`:'과목 블록 사이'}</p>
+      <div class="pl-tiles"><div class="pl-tile main"><span>오늘 전공</span><b>${t.major}장</b></div><div class="pl-tile"><span>오늘 정보교육론</span><b>${t.ed}장</b></div><div class="pl-tile"><span>오늘 교육학</span><b>${t.edu}장</b></div></div>
+      <p class="hint">${t.block?`지금 과목 남은 카드 ÷ ${bd}일`:''}${t.owe?` + 앞 과목에서 밀린 ${t.owe}장은 이번 회독 끝(${md2(t.phase.e)})까지 ${pd}일에 나눠 더함`:''}${t.capped?'. 밀린 양이 많아 하루 상한(평소의 1.5배)까지만 올렸습니다 → 회독 수나 순서를 다시 짜 보세요':''}. 정보교육론 · 교육학도 각자 남은 카드 ÷ ${pd}일. 오늘 읽은 것은 내일 계산에 반영됩니다.</p>`;}
+  else if(t&&t.phase.kind==='gichul'){const a=planPapers('major',t.phase.s),b=planPapers('edu',t.phase.s),left=a.total-a.done+b.total-b.done,pd=dayNum(t.phase.e)-T+1;
+    nowHtml=`<p class="pl-now">기출 집중</p><p>${md2(t.phase.s)}–${md2(t.phase.e)}</p><div class="pl-tiles"><div class="pl-tile main"><span>이번 주 기출</span><b>${Math.ceil(left/pd*7)}회분</b></div><div class="pl-tile"><span>남은 기출</span><b>${left}회분</b></div></div>
+      <p class="hint">틀린 문항은 추천 패널의 '틀린 문제' 탭이 1·3·7·21일 간격으로 다시 올립니다.</p>`;}
+  else if(t){nowHtml=`<p class="pl-now">${esc(t.name)}</p><p>${md2(t.phase.s)}–${md2(t.phase.e)}</p><p class="hint">${t.phase.kind==='mock'?'시간을 재고 기출·모의를 푸는 기간입니다(모의 시험 모드는 다음에 만들 예정).':'복습 탭(시험 14일 전으로 당겨진 카드)과 틀린 문제 탭을 비우는 기간입니다.'}</p>`;}
+  // 이번 주
+  const dow=new Date(today+'T00:00:00').getDay(),mon=T-((dow+6)%7);
+  const week=['월','화','수','목','금','토','일'].map((nm,i)=>{const x=mon+i,ds=addDays(today,x-T);const p=planNow(pl,ds);let txt='—';
+    if(p&&p.kind==='read'){const b=p.blocks.find(b=>b.s<=ds&&ds<=b.e);const L=dayNum(p.e)-dayNum(p.s)+1;
+      const bn=b?planCodeIds(b.code).length/(dayNum(b.e)-dayNum(b.s)+1):0;txt=Math.round(bn+(planCodeIds('ED').length+planEduIds().length)/L)+'장';}
+    else if(p&&p.kind==='gichul')txt='기출';else if(p)txt=p.kind==='mock'?'모의':'마무리';
+    return `<div class="pl-day${x===T?' today':x<T?' past':''}"><span>${nm}</span><b>${md2(ds)}</b><em>${txt}</em></div>`;}).join('');
+  const side=`<aside class="pl-side"><section class="panel"><h2 class="pl-h">지금 단계</h2>${nowHtml||'<p class="hint">계획 기간이 아닙니다.</p>'}</section>
+    <section class="panel"><h2 class="pl-h">이번 주 <span class="hint">${md2(addDays(today,mon-T))}–${md2(addDays(today,mon-T+6))}</span></h2><div class="pl-week">${week}</div><p class="hint">칸 숫자 = 전공 + 정보교육론 + 교육학 계획 장수(평균).</p></section></aside>`;
+  box.innerHTML=`${head}${set}${phases}<div class="pl-cols">${tbl}${side}</div>`;
+  planWireDrag(box);}
+/** 끌어서 놓기(HTML5 drag & drop). 누르기 방식(plan-pick)은 클릭 처리에서 */
+function planWireDrag(box){$$('.pl-sub',box).forEach(el=>{const code=el.dataset.code;
+  el.addEventListener('dragstart',e=>{ui.planDrag=code;ui.planPick=null;try{e.dataTransfer.setData('text/plain',code);e.dataTransfer.effectAllowed='move';}catch(_){}el.classList.add('dragging');});
+  el.addEventListener('dragend',()=>{ui.planDrag=null;$$('.pl-sub',box).forEach(x=>x.classList.remove('dragging','over'));});
+  el.addEventListener('dragover',e=>{if(!ui.planDrag)return;e.preventDefault();el.classList.add('over');});
+  el.addEventListener('dragleave',()=>el.classList.remove('over'));
+  el.addEventListener('drop',e=>{e.preventDefault();const from=ui.planDrag||(()=>{try{return e.dataTransfer.getData('text/plain');}catch(_){return '';}})();ui.planDrag=null;
+    const pl=planObj();if(pl&&from&&from!==code&&pl.order.includes(from))planMove(from,pl.order.indexOf(code));else renderPlanView();});});}
+function reviewRate(id,lv){if(!state.cards[id]||!LEVELS.includes(lv))return;const t=todayStr();
+  if(!commit(d=>{const r=d.records[id]||(d.records[id]={reads:[],level:'',notes:{}});r.reads.push(t);r.level=lv;},{render:false}))return;
+  rcClear(id);const next=reviewDue(id);ui.reviewDone=ui.reviewDone.filter(x=>x.id!==id);ui.reviewDone.unshift({id,level:lv,next,date:t});
+  afterRecordChange(id);toast(`복습 기록 · 다음 복습 ${fmtShort(next)}`);
+  const f=$('#recommend [data-act="review"]');if(f)f.focus();else{const h=$('#recTabs [aria-pressed="true"]');h&&h.focus();}}
 function renderFilters(){
   const ids=areaIds(ui.area);
   if(ui.area==='edu'){
@@ -1109,6 +1680,8 @@ function renderFilters(){
     $('#tabs').innerHTML=tab('ALL','전체',ids.length)+codes.map(c=>tab(c,subjectLabel(c),counts[c])).join('');
     $('#tabs').setAttribute('aria-label','과목 선택');
   }
+  const lm=$('#listMode');if(lm){lm.hidden=ui.area==='edu';
+    lm.innerHTML=[['card','카드 순'],['kice','평가요소 순']].map(([k,l])=>`<button type="button" data-act="list-mode" data-mode="${k}" aria-pressed="${ui.listMode===k}">${l}</button>`).join('');}
   syncFilterControls();
 }
 function updateCount(){const ids=areaIds(ui.area);$('#listCount').textContent=`${ids.filter(matches).length}개 단원 표시 · 전체 ${ids.length}개`;}
@@ -1120,9 +1693,34 @@ function renderList(){
     box.innerHTML=`<div class="empty"><p>${AREA_LABEL[ui.area]} 카드가 아직 없습니다.${ui.area==='edu'?' EDU-01-01 형식 ID의 교육학 JSON을 추가하세요.':''}</p><div class="actions"><button class="btn primary" type="button" data-act="open-import">＋ 과목 데이터 추가</button><button class="btn" type="button" data-act="ws" data-area="${other}">${AREA_LABEL[other]}으로 가기</button></div></div>`;return;}
   if(!ids.length){box.innerHTML=`<div class="empty"><p>과목 데이터를 추가하면 여기에 단원이 표시됩니다.</p><div class="actions"><button class="btn primary" type="button" data-act="open-import">＋ 과목 데이터 추가</button><button class="btn" type="button" data-act="restore-samples">샘플 카드 다시 넣기</button></div></div>`;return;}
   if(!shown.length){box.innerHTML=`<div class="empty"><p>조건에 맞는 단원이 없습니다.</p><button class="btn" type="button" data-act="reset-filters">필터 초기화</button></div>`;return;}
-  box.innerHTML=shown.map(cardHTML).join('');
+  box.innerHTML=ui.area==='major'&&ui.listMode==='kice'?kiceListHTML(ids,shown):shown.map(cardHTML).join('');
 }
 
+/** 평가요소 순 목록: 평가원 평가 영역 > 평가 내용 요소마다 카드를 모아 보여 줌(카드가 없는 요소도 범위 확인용으로 표시) */
+function kiceListHTML(ids,shown){
+  const codes=ui.tab==='ALL'?SUBJECT_ORDER.filter(c=>ids.some(i=>idCode(i)===c)):[ui.tab];
+  const shownSet=new Set(shown);const place=new Map();const extra=new Map();const missIds=[];
+  ids.filter(i=>codes.includes(idCode(i))).forEach(id=>{const {hits}=cardKice(id);
+    if(!hits.length){missIds.push(id);return;}
+    hits.forEach((h,n)=>{const m=n===0?place:extra;if(!m.has(h.key))m.set(h.key,[]);m.get(h.key).push(id);});});
+  const read=id=>rec(id).reads.length>0;
+  const inScope=ids.filter(i=>codes.includes(idCode(i)));const filtered=shown.filter(i=>codes.includes(idCode(i))).length!==inScope.length;let html='';
+  for(const code of codes){
+    KICE.filter(s=>s[0]===code).forEach(([,subj,areas],si0)=>{const si=KICE.findIndex(s=>s[0]===code&&s[1]===subj);
+      let sub='';let nAll=0,nRead=0,nItem=0,nCovered=0;
+      areas.forEach(([area,items],ai)=>{let ah='';
+        items.forEach((item,ii)=>{const key=`${code}|${si}|${ai}|${ii}`;const own=place.get(key)||[];const also=extra.get(key)||[];const all=[...own,...also];
+          nItem++;if(all.length)nCovered++;nAll+=own.length;nRead+=own.filter(read).length;
+          const vis=own.filter(i=>shownSet.has(i));
+          if(filtered&&!vis.length&&!also.some(i=>shownSet.has(i)))return;
+          ah+=`<div class="kice-item${all.length?'':' none'}"><span class="kice-name">${esc(item)}</span><span class="kice-n">${all.length?`카드 ${all.length} · 읽음 ${all.filter(read).length}/${all.length}`:'카드 없음'}</span>
+            ${also.length?`<span class="kice-also">함께 보기: ${also.map(i=>`<button type="button" class="link-btn" data-act="goto" data-id="${esc(i)}">${esc(i)} ${esc(eff(i).section)}</button>`).join(' ')}</span>`:''}</div>${vis.map(cardHTML).join('')}`;});
+        if(ah)sub+=`<h4 class="kice-area">${esc(area)}</h4>${ah}`;});
+      if(sub)html+=`<h3 class="kice-subj">${esc(subj)} <span>평가 내용 요소 ${nCovered}/${nItem}개에 카드 있음 · 카드 읽음 ${nRead}/${nAll}</span></h3>${sub}`;});}
+  const mv=missIds.filter(i=>shownSet.has(i));
+  if(mv.length)html+=`<h3 class="kice-subj">평가요소 목록과 맞지 않는 카드 <span>kiceTopic을 '평가 영역 > 평가 내용 요소'로 적으면 위 목록에 들어갑니다</span></h3>${mv.map(id=>`<div class="kice-item"><span class="kice-name">${esc(id)} · ${esc(eff(id).kiceTopic)}</span></div>${cardHTML(id)}`).join('')}`;
+  return html||'<div class="empty"><p>조건에 맞는 단원이 없습니다.</p></div>';
+}
 function cardHTML(id){
   const c=state.cards[id];const e=eff(id);const r=rec(id);const G=goalFor(id);const st=statusOf(id);const ext=extKind(e);
   const mark=f=>Object.prototype.hasOwnProperty.call(c.overrides,f)?'<span class="ov" title="직접 수정한 값">✎</span>':'';
@@ -1141,7 +1739,8 @@ function cardHTML(id){
   <div class="scope${hl?' hl':''}"><span class="scope-label">${hl?'읽을 범위':'핵심 범위'}</span><span>${esc(e.focusScope)}${mark('focusScope')}</span></div>
   <p class="study">${esc(e.studyPoint)}${mark('studyPoint')}</p>
   <p class="topic">평가요소 · ${esc(e.kiceTopic)}${mark('kiceTopic')}</p>
-  ${e.pastExams.length?`<div class="tags">${e.pastExams.map(p=>`<span class="badge tag">${esc(p)}</span>`).join('')}${mark('pastExams')}</div>`:`<p class="topic">기출 · 확인된 문항 없음${mark('pastExams')}</p>`}
+  ${e.pastExams.length?`<div class="tags">${(()=>{const km=exKeyMap();return e.pastExams.map(p=>{const x=km.get(pastKey(p));if(!x)return `<span class="badge tag" title="기출 보관함에 이 문항이 없습니다">${esc(p)}</span>`;
+    const ns=pbAll().filter(q=>q.exam===x.eid).length;return `<button type="button" class="badge tag ex-link" data-act="exam-open" data-eid="${esc(x.eid)}" title="기출 원문${ns?'·풀이':''} 보기">${esc(p)}${ns?`<span class="ex-n">풀이 ${ns}</span>`:''}</button>`;}).join('');})()}${mark('pastExams')}</div>`:`<p class="topic">기출 · 확인된 문항 없음${mark('pastExams')}</p>`}
   <div class="track">
     <div class="track-group">회독<div class="stepper">
       <button class="mini" type="button" data-act="dec" data-id="${eid}" aria-label="${esc(e.section)} 최근 회독 1회 취소" ${n===0?'disabled':''}>−</button>
@@ -1154,7 +1753,9 @@ function cardHTML(id){
   <div class="card-tools">
     <button class="tool-btn" type="button" data-act="toggle-hist" data-id="${eid}" aria-expanded="${histOpen}">회독 기록<b>${n}</b></button>
     <button class="tool-btn" type="button" data-act="toggle-memo" data-id="${eid}" aria-expanded="${memoOpen}">메모<b data-role="memocount">${noteDates.length}</b></button>
-    <span class="last">${last?'최근 '+last.replaceAll('-','.'):''}</span>
+    <button class="tool-btn practice" type="button" data-act="practice" data-id="${eid}">문제<b>${pbFor([id]).length}</b></button>${(e.recall||[]).length?`<button class="tool-btn recall" type="button" data-act="rc-open" data-id="${eid}">인출 질문<b>${e.recall.length}</b></button>`:''}
+    <label class="pick"><input type="checkbox" data-pick="${eid}" ${ui.pick&&ui.pick.has(id)?'checked':''}> 출제 선택</label>
+    <span class="last">${last?'최근 '+last.replaceAll('-','.'):''}${reviewBadge(id)}</span>
     <button class="link-btn" type="button" data-act="edit" data-id="${eid}">수정</button>
   </div>
   <div class="hist" ${histOpen?'':'hidden'}>
@@ -1258,6 +1859,744 @@ function gotoCard(id){
   if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');el.focus({preventScroll:true});}
 }
 
+/* ================= 문제 출제·풀기·기출 보관함·현황 =================
+ * state.problems: AI가 만든 문제와 기출 풀이 [{pid,cards,format,exam?,title,question,answer,explain,grade,context?,source,createdAt,attempts:[{date,result}]}]
+ * state.exams: 기출 보관함 [{eid,year,session,no,points,type,subject,cards,title,text,figure,check,addedAt}]
+ * AI 호출: Gemini API(generateContent). 키는 기기 전용 저장소(imyongInfoTracker-ai)에만 저장. 키가 없으면 복사·붙여넣기.
+ * (데이터 형식 v4부터 정식 필드. normProblems·normExams가 불러올 때 정리, validateBackup이 검증)
+ */
+const AI_KEY=STORAGE_KEY+'-ai';
+const AI_DEFAULT={key:'',model:'gemini-3.8-flash'};
+let ai=(()=>{try{return Object.assign({},AI_DEFAULT,JSON.parse(localStorage.getItem(AI_KEY)||'{}'));}catch(_){return Object.assign({},AI_DEFAULT);}})();
+function saveAi(){try{localStorage.setItem(AI_KEY,JSON.stringify(ai));}catch(_){}}
+const PB_GRADES=['실행 검증','교차 일치','교재 확인','교차 확인 필요','교재 확인 필요'];
+const PB_RESULTS=['맞음','부분','틀림'];
+const PB_FORMATS=[['imyong','임용형','(가)·(나) 자료 + ㉠㉡ + 작성 방법'],['fill','기입형','단어·수치로 답 [2점]'],['essay','서술형','이유·과정 2~4문장 [4점]']];
+const FMT_LABEL={imyong:'임용형',fill:'기입형',essay:'서술형',past:'기출'};
+const EX_SESSIONS=['전공A','전공B','교육학'];
+const EX_TYPES=['기입형','서술형','논술형'];
+/* 문제 화면 전공/교육학 분리: 교육학은 8대 영역(기준서 2-4) 번호로 나눔 */
+const EDU_AREA_LIST=[['01','교육심리'],['02','상담 및 진로'],['03','교육과정'],['04','교육방법 및 공학'],['05','교육평가'],['06','교육사회'],['07','교육행정'],['08','교육철학 및 교육사']];
+const EDU_AREA_NAME=Object.fromEntries(EDU_AREA_LIST);
+function eduAreaNo(ch){const m=/^\s*(\d{1,2})/.exec(String(ch||''));if(m){const n=m[1].padStart(2,'0');return EDU_AREA_NAME[n]?n:'';}
+  const t=String(ch||'').replace(/^\s*\d+\.?\s*/,'').trim();const f=EDU_AREA_LIST.find(([,l])=>l===t);return f?f[0]:'';}
+function exArea(x){return x&&x.subject==='EDU'?'edu':'major';}
+function exEduAreas(x){const a=new Set(Array.isArray(x.areas)?x.areas:[]);(x.cards||[]).filter(c=>state.cards[c]&&isEdu(c)).forEach(c=>{const n=eduAreaNo(chapterKey(c));if(n)a.add(n);});return [...a].sort();}
+function pbEduAreas(p){const a=new Set();(p.cards||[]).filter(c=>state.cards[c]&&isEdu(c)).forEach(c=>{const n=eduAreaNo(chapterKey(c));if(n)a.add(n);});
+  if(!a.size&&p.exam){const x=exById(p.exam);if(x)exEduAreas(x).forEach(n=>a.add(n));}return [...a].sort();}
+/** 이 문제가 전공/교육학 중 해당 영역에 속하는지(과목을 알 수 없으면 양쪽에 다 보임) */
+function pbInArea(p,area){if(area==='all')return true;const s=pbSubjects(p);if(!s.length)return true;return s.some(c=>(c==='EDU')===(area==='edu'));}
+/** 전공 카드와 교육학 카드를 함께 묻는 연계 문제 */
+function pbLinked(p){const s=pbSubjects(p);return s.includes('EDU')&&s.some(c=>c!=='EDU');}
+function eduAreaBadges(list){return list.map(n=>`<span class="badge tag">${esc(n+'. '+EDU_AREA_NAME[n])}</span>`).join('');}
+ui.pick=new Set();ui.view='main';
+ui.pv={tab:'probs',area:'all',sub:'',eduSub:'',fmt:'',status:'',q:'',exSub:'',exEdu:'',exYear:'',sort:'yearDesc'};
+const PV_AREAS=[['all','전체'],['major','전공'],['edu','교육학']];
+function pbAll(){return Array.isArray(state.problems)?state.problems:[];}
+function exAll(){return Array.isArray(state.exams)?state.exams:[];}
+/* ================= 평가원 평가 영역·평가 내용 요소 (정보·컴퓨터, 2016 수정·보완, CRO 2016-3-2) =================
+ * 카드 kiceTopic = '평가 영역 > 평가 내용 요소' (여러 개면 ' / '로 구분). 띄어쓰기·기호는 무시하고 맞춤.
+ * 기본이수과목 → 앱 과목코드. '시스템 분석 및 설계'는 소프트웨어 공학과 내용이 같아 뺌.
+ * '시스템 프로그래밍'은 영역별로 CA(기계와 프로그래밍)·OS(운영체제와 프로그래밍)에 둠. */
+const KICE=[
+ ['ED','컴퓨터 교육론',[
+  ['정보(컴퓨터) 교육의 본질',['교육의 필요성 및 역할','교과 역량의 분류와 정의']],
+  ['정보(컴퓨터) 교육과정',['교육과정의 변천','성격','목표','내용','교수학습 및 평가의 방향']],
+  ['정보(컴퓨터) 교수 학습 방법',['교수 학습 이론 및 실제','교수 학습 방법의 유형 및 특성','교과 역량별 교수 학습 방법 및 유의사항']],
+  ['정보(컴퓨터) 평가 방법',['평가 방법의 유형 및 특성','평가 활용 방안','교과 역량별 평가 방법 및 유의사항']],
+  ['정보(컴퓨터) 교육 환경',['교육 환경 특성','교육환경 구성 및 수업 설계','교구의 종류 및 특성','교구 선택 및 활용 방안','교재의 종류 및 특성','교재 선택 및 활용 방안']],
+  ['정보윤리교육',['정보사회의 특성 이해와 정보윤리의 필요성','개인정보와 정보보호','저작권 보호 및 활용','사이버 문화와 공동체의 이해','사이버 윤리의 이해와 실천']]]],
+ ['PL','컴퓨터 프로그래밍',[
+  ['C 언어의 기본',['C프로그램의 기본구성','자료형의 종류','연산자의 종류와 우선 순위','제어문의 종류']],
+  ['배열과 구조체 활용',['포인터와 배열','문자열과 배열','포인터와 구조체']],
+  ['함수',['일반함수의 의미','함수의 정의 및 호출','재귀함수의 정의','수명과 참조범위에 따른 변수 활용']],
+  ['라이브러리 활용',['표준입출력','텍스트 파일과 이진 파일의 입출력','문자열 처리','동적메모리 활용']]]],
+ ['DS','데이터 구조',[
+  ['데이터 구조 기초',['기본 자료형과 추상 자료형','순차 데이터구조와 연결 데이터구조(배열의 개념 및 종류, 링크를 이용한 노드 연결 개념 및 종류)']],
+  ['선형데이터 구조',['배열의 연산 및 응용','연결 리스트의 개념 및 연산','배열 및 연결리스트를 이용한 선형 리스트의 구현 및 응용(다항식, 가용공간 리스트)','스택과 큐의 개념','스택과 큐의 표현 및 연산','스택과 큐의 응용(괄호쌍검사, 후위수식 변환 및 계산, 환형큐, 대기큐)']],
+  ['트리',['트리의 개념 및 기본 용어 이해','이진 트리의 개념 및 특징','이진 트리의 연산 및 순회','트리의 응용(우선순위큐, 힙정렬, 균형 이진 탐색 트리, 다원 탐색 트리, B+ 트리)']],
+  ['그래프',['그래프의 개념 및 기본 용어 이해','그래프의 순회 및 응용(깊이/너비우선, 신장 트리, 최소신장트리, 단일출발점 최단경로)']],
+  ['해싱',['해싱의 개념 및 기본 용어','정적 및 동적 해싱의 개념 및 연산','해싱의 응용']]]],
+ ['DB','데이터베이스',[
+  ['데이터베이스 시스템 개요',['DB, DBMS, 데이터베이스 시스템의 정의 및 특성','데이터베이스 시스템 요구사항']],
+  ['관계형 데이터베이스',['관계형 데이터 모델의 개념과 구조','관계형 데이터 연산','키와 무결성 제약조건']],
+  ['데이터베이스 설계',['데이터베이스 설계 개요 및 설계 과정','개체-관계(Entity-Relationship) 모델','개체-관계 모델에서 관계형 스키마로의 변환','정규화']],
+  ['데이터베이스 질의처리',['데이터베이스 언어 개념','관계형 데이터 모델 중심 SQL','뷰와 트리거']],
+  ['트랜잭션 관리',['트랜잭션의 개념과 스케줄링','트랜잭션의 동시성 제어 기법','트랜잭션의 회복 기법']]]],
+ ['OS','운영체제',[
+  ['운영체제 개요',['운영체제의 목적, 기능, 역할','하드웨어 이벤트와 하드웨어, 소프트웨어 간 상호작용','운영체제의 발전','커널과 시스템 호출']],
+  ['프로세스 관리',['프로세스와 쓰레드 개념','프로세스 상태와 제어','동기화(임계영역문제의 개념, 임계영역문제 해결 알고리즘, 세마포의 개념, 고전적인 동기화 문제 알고리즘) - (모니터, 트랜젝션 제외)','교착상태(교착상태 특징, 교착상태 예방 방법, 교착상태 회피 개념 및 알고리즘, 교착상태 탐지 및 회복)','프로세스 스케줄링']],
+  ['기억장치 관리',['기억장치 관리요건','주기억장치 관리기법(단순 페이징과 단순 세그먼테이션)','가상메모리의 작동원리','가상메모리 관리정책(반입/교체/적재집합관리/클리닝/부하제어 정책)']],
+  ['파일 관리',['파일과 파일시스템(파일의 속성, 디렉토리 계층구조, 파일 명명, 파일 연산)','파일의 구성과 접근(순차파일, 인덱스 파일, 인덱스 순차파일, 해시 파일)','보조저장공간 관리 및 파일할당 방법']],
+  ['입출력 관리',['입출력 장치의 유형과 특성','입출력 기능의 발전','디스크 스케줄링']]]],
+ ['OS','시스템 프로그래밍',[
+  ['운영체제와 프로그래밍',['시스템 호출','프로세스의 생성과 제어','파일 생성과 입출력']]]],
+ ['CA','컴퓨터구조',[
+  ['연산장치',['데이터 표현','레지스터 전송과 메모리 전송','산술/논리/시프트 마이크로 연산']],
+  ['컴퓨터 구조와 설계',['명령어 코드','연산과 마이크로 연산','레지스터와 공통 버스 시스템','입출력과 인터럽트','제어 장치의 구성 방식(hardwired 방식)']],
+  ['중앙처리장치',['레지스터와 스택 구조','명령어 형식과 종류','어드레싱 모드','데이터 전송과 처리','프로그램 제어','명령어 집합과 명령어 사이클']],
+  ['기억장치',['메모리 계층','주기억 장치와 보조기억 장치','캐시 메모리']],
+  ['입출력장치',['입출력 인터페이스','전송 모드','우선순위 인터럽트','직접 메모리 접근']],
+  ['병렬 컴퓨터',['병렬 처리와 파이프 라인','산술/명령어/RISC 파이프라인']]]],
+ ['CA','시스템 프로그래밍',[
+  ['기계와 프로그래밍',['명령어 형식과 종류','레지스터 참조와 메모리 참조','변수와 상수의 표현','제어구조의 표현','서브루틴의 호출과 복귀','프로그램의 적재 및 수행']]]],
+ ['NW','컴퓨터 네트워크',[
+  ['네트워크 개요',['네트워크모델','전송방식과 전송률','부호화','네트워크 토폴로지','전송매체','다중화 방식']],
+  ['통신 기술',['데이터링크계층 프로토콜','다중접근 방식','유무선 LAN','에러의 검출과 정정']],
+  ['네트워크 프로토콜',['네트워크계층 프로토콜','인터네트워킹 기술','라우팅 기법(유니캐스트 라우팅)','전달계층 프로토콜(TCP/UDP)','응용계층 프로토콜']],
+  ['네트워크보안',['네트워크 보안 개념','대칭키, 비대칭키 암호화','디지털 서명, 인증']]]],
+ ['DL','논리회로',[
+  ['데이터의 표현',['데이터의 종류','보수와 보수를 이용한 산술 연산','고정 소숫점 표현','부동 소숫점 표현','이진 코드','에러 검출 코드(패리티 검사)']],
+  ['디지털 논리회로',['논리 게이트와 진리표','부울 대수','부울 대수 기본 관계에 의한 간소화','카르노 맵에 의한 간소화']],
+  ['조합회로',['조합 회로의 분석과 설계 과정','반가산기, 전가산기','2진 가감산기','디코더, 인코더','멀티플렉서, 디멀티플렉서']],
+  ['순차회로',['플립플롭의 종류와 동작, 특성표, 여기표','순차회로의 설계 방법','레지스터와 카운터']]]],
+ ['AL','알고리즘',[
+  ['알고리즘 기초',['알고리즘의 정의와 요건','알고리즘의 표현','성능 분석에 필요한 시/공간 복잡도','점근 표기법']],
+  ['알고리즘 설계원리',['재귀 알고리즘 설계 원리','분할/축소 정복(이진탐색/선택/하노이탑)','그리디(Greedy) 알고리즘(동전거스름돈/부분배낭채우기/최소신장트리/최단경로/허프만코드)','동적 프로그래밍(모든 쌍 간 최단경로/동전거스름돈/0-1배낭채우기)','되추적(그래프채색/여왕말/미로찾기/0-1배낭채우기/방문판매원)','한정분기(0-1배낭채우기, 방문판매원)']],
+  ['정렬/탐색 알고리즘',['정렬 알고리즘(버블/선택/삽입/합병/퀵/힙/계수/기수정렬)','탐색 알고리즘(순차탐색/이진탐색)']]]],
+ ['PL','프로그래밍 언어론',[
+  ['프로그래밍 언어 기초',['기본 개념과 추상화','프로그래밍 언어 설계 원리','언어 구문','프로그래밍 언어 구현 기법']],
+  ['자료형',['자료형과 자료형 변환','자료형 동치','추상 자료형']],
+  ['식과 제어',['식과 배정문','제어문']],
+  ['변수',['변수의 개념과 속성','변수 선언과 바인딩','블록과 참조영역','정적 참조영역과 동적 참조영역','변수의 수명','기억장소 배당']],
+  ['부프로그램',['부프로그램 설계 원리','매개변수','부작용과 이명','연산자 중복 정의']]]],
+ ['DM','이산구조',[
+  ['집합, 논리, 증명',['집합과 연산','명제의 합성 및 논리적 동치','명제논리, 술어 논리','수학적 귀납법과 재귀식']],
+  ['관계와 함수',['관계의 개념과 표현','관계의 성질, 폐쇄','동치관계','부분 순서관계','함수']],
+  ['그래프',['그래프의 용어와 표현','오일러와 해밀턴 그래프','동형 그래프, 평면그래프','그래프 채색','경로, 최단거리']],
+  ['트리',['트리의 개념과 성질','이진트리 순회']]]],
+ ['ED','정보통신 윤리',[
+  ['정보사회의 특징',['정보사회와 정보과학의 역할과 영향','정보사회와 직업']],
+  ['소프트웨어 저작권',['소프트웨어 저작권 이용 및 공유 방법','소프트웨어 저작권 보호 기술과 제도','오픈 소스 활용법']],
+  ['정보보호',['개인정보의 개념과 보호 방안','개인정보 관리의 법과 제도','정보보안의 기술과 설정','해킹 및 바이러스 피해 예방법']],
+  ['사이버 윤리',['사이버 윤리의 필요성 및 관련 제도','사이버 공동체 윤리','사이버 공동체에서의 협업과 공유']]]],
+ ['SE','소프트웨어 공학',[
+  ['소프트웨어 공학 개요',['소프트웨어와 시스템','소프트웨어공학 개발 모형','소프트웨어 개발에 영향을 미치는 요소']],
+  ['계획',['계획수립','일정 계획','개발비용 산정','조직 계획','위험분석']],
+  ['요구분석',['요구 정의(기능적 요구, 비기능적 요구)','도메인 분석, 요구추출 방법','구조적 요구분석(자료흐름도, 자료사전, 소단위명세서)','객체지향 요구분석(사용사례 다이어그램)']],
+  ['설계',['설계원리(문제의 분할, 추상화, 모듈화)','구조적 설계(변환분석, 자료설계, 알고리즘 설계)','객체지향 개념(클래스와 객체, 캡슐화, 상속, 다형성)','객체지향 설계(클래스 다이어그램, 인터랙션 다이어그램, 상태 다이어그램, 액티비티 다이어그램)']],
+  ['구현 및 테스트',['구현(코딩 원리, 코딩 스타일)','테스트 개념, 원리, 기법(화이트박스 테스트, 블랙박스 테스트, 통합테스트)']]]],
+ ['AI','인공지능',[
+  ['인공지능의 개요',['인공지능의 개요 및 역사','인공지능 응용 분야']],
+  ['탐색을 통한 문제해결',['문제해결 에이전트(탐색에 의한 문제해결, 상태 공간)','기본적인 탐색기법(깊이 우선 탐색, 너비 우선 탐색, IDS)','휴리스틱 탐색 기법(휴리스틱, 평가함수, A*)','게임을 위한 탐색','제약 조건 만족 문제']],
+  ['논리적 에이전트',['명제 논리','술어 논리','논리 추론']],
+  ['인공지능 응용 사례',['기계학습 응용 사례','지능형 에이전트 응용사례']]]]
+];
+const KICE_INDEX=(()=>{const m=new Map();
+  KICE.forEach(([code,subj,areas],si)=>areas.forEach(([area,items],ai)=>items.forEach((item,ii)=>{
+    m.set(`${code}|${normName(area)}|${normName(item)}`,{code,subj,area,item,si,ai,ii,key:`${code}|${si}|${ai}|${ii}`});})));return m;})();
+/** 카드의 kiceTopic → 평가요소 목록 항목. 반환 {hits:[...], miss:[문자열]} */
+function cardKice(id){const e=eff(id);const code=idCode(id);const hits=[],miss=[];
+  String(e.kiceTopic||'').split(' / ').map(s=>s.trim()).filter(Boolean).forEach(s=>{
+    const i=s.indexOf('>');const h=i>0?KICE_INDEX.get(`${code}|${normName(s.slice(0,i))}|${normName(s.slice(i+1))}`):null;
+    if(h&&!hits.includes(h))hits.push(h);else if(!h)miss.push(s);});
+  return {hits,miss};}
+
+/* ---- 기출–카드 연결: 카드 pastExams 문자열('2027학년도 전공A 9번 (…)')을 보관함 기출과 짝지음. 저장 데이터는 바꾸지 않음 ---- */
+function pastKey(s){const m=/^\s*(\d{4})\s*학년도\s*(전공\s*[AB]|교육학)\s*(?:논술\s*)?(추시|추가시험)?\s*(?:(\d+)\s*번)?/.exec(String(s||''));if(!m)return '';
+  const ses=m[2].replace(/\s+/g,'');const no=m[4]?+m[4]:(ses==='교육학'?1:0);if(!no)return '';
+  return `${+m[1]}|${ses}|${m[3]?'추가시험':'본시험'}|${no}`;}
+function exKeyMap(){const m=new Map();exAll().forEach(x=>m.set(exKey(x),x));return m;}
+/** 카드와 연결된 기출 eid 목록(기출의 cards에 카드가 있거나, 카드 pastExams가 가리키는 기출) */
+function cardExamIds(id,km){km=km||exKeyMap();const s=new Set();exAll().forEach(x=>{if((x.cards||[]).includes(id))s.add(x.eid);});
+  const c=state.cards[id];if(c)(eff(id).pastExams||[]).forEach(p=>{const x=km.get(pastKey(p));if(x)s.add(x.eid);});return [...s];}
+/** 기출과 연결된 카드 ID(기출의 cards + pastExams로 이 기출을 가리키는 카드) */
+function examCardIds(x){const k=exKey(x);const s=new Set((x.cards||[]).filter(c=>state.cards[c]));
+  Object.keys(state.cards).forEach(id=>{if((eff(id).pastExams||[]).some(p=>pastKey(p)===k))s.add(id);});return [...s].sort(cmpId);}
+function pbFor(ids){const set=new Set(ids);const km=exKeyMap();const ex=new Set();ids.forEach(id=>cardExamIds(id,km).forEach(e=>ex.add(e)));
+  return pbAll().filter(q=>(q.cards||[]).some(c=>set.has(c))||(q.exam&&ex.has(q.exam)));}
+function pbLast(q){return q.attempts&&q.attempts.length?q.attempts[q.attempts.length-1]:null;}
+function pbNeedsCheck(q){return /확인 필요/.test(q.grade);}
+function pbSave(fn,msg){return commit(d=>{if(!Array.isArray(d.problems))d.problems=[];fn(d.problems);},{render:false,msg});}
+function exLabel(x){return `${x.year}학년도 ${x.session}${x.round==='추가시험'?' 추가시험':''} ${x.no}번`;}
+function exKey(x){return `${x.year}|${x.session}|${x.round||'본시험'}|${x.no}`;}
+function exById(eid){return exAll().find(x=>x.eid===eid);}
+function pbSubjects(q){const cs=[...new Set((q.cards||[]).filter(c=>state.cards[c]).map(idCode))];if(cs.length)return cs;const x=q.exam&&exById(q.exam);return x?[x.subject]:[];}
+function fmtDay(iso){if(!iso)return '';const d=new Date(iso);return isNaN(d)?'':`${d.getMonth()+1}/${d.getDate()}`;}
+/** 현황 계산. 정답률 = 최근 결과 '맞음' ÷ 푼 문제(정답 확인 필요 문제 제외) */
+function pbStats(list){const t=todayStr();let solved=0,correct=0,unsure=0,wrongEver=0,fixed=0,today=0,todayOk=0;
+  for(const q of list){const l=pbLast(q);if(!l)continue;solved++;
+    if(pbNeedsCheck(q))unsure++;else if(l.result==='맞음')correct++;
+    if(q.attempts.some(a=>a.result!=='맞음')){wrongEver++;if(l.result==='맞음')fixed++;}
+    for(const a of q.attempts)if(a.date===t){today++;if(a.result==='맞음')todayOk++;}}
+  const base=solved-unsure;
+  return {total:list.length,solved,correct,unsure,wrongEver,fixed,today,todayOk,
+    progress:list.length?Math.round(100*solved/list.length):0,acc:base>0?Math.round(100*correct/base):null,fixRate:wrongEver?Math.round(100*fixed/wrongEver):null};}
+
+/* ---- Gemini ---- */
+async function geminiCall(parts,{code=false,json=false}={}){
+  const url=`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(ai.model)}:generateContent`;
+  const body={contents:[{role:'user',parts}]};if(code)body.tools=[{codeExecution:{}}];if(json)body.generationConfig={responseMimeType:'application/json'};
+  let res;try{res=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':ai.key},body:JSON.stringify(body)});}
+  catch(e){throw new Error('AI 서버에 접속하지 못했습니다. 오프라인이거나, 이 화면(미리보기)에서는 외부 호출이 막혀 있습니다. 실제 앱 주소에서 시도하세요.');}
+  const data=await res.json().catch(()=>null);
+  if(!res.ok){const msg=data&&data.error&&data.error.message||'';
+    throw new Error(({400:'요청 형식, 파일 크기 또는 모델 이름을 확인하세요.',401:'API 키가 올바르지 않습니다.',403:'API 키 권한이 없거나 이 주소에서 쓰도록 허용되지 않았습니다.',404:'모델을 찾을 수 없습니다. 설정에서 모델 목록을 불러와 고르세요.',413:'파일이 너무 큽니다. 학년도별·전공A/B별로 나눠 넣으세요.',429:'사용 한도를 넘었습니다. 잠시 뒤 다시 시도하세요.'}[res.status]||'AI 오류')+` (HTTP ${res.status}${msg?': '+msg:''})`);}
+  const cand=((data||{}).candidates||[])[0]||{};const ps=(cand.content&&cand.content.parts)||[];
+  const text=ps.filter(x=>typeof x.text==='string').map(x=>x.text).join('\n');
+  const ran=ps.some(x=>x.codeExecutionResult&&x.codeExecutionResult.outcome==='OUTCOME_OK');
+  if(!text.trim())throw new Error('AI가 빈 답을 보냈습니다. 다시 시도하세요.');
+  return {text,ran,truncated:cand.finishReason==='MAX_TOKENS'};}
+
+/* ---- 문제 블록 형식 ---- */
+const PB_BLOCK=`[출력 형식] 문제마다 아래 블록을 그대로 쓸 것. 블록 밖 설명은 쓰지 말 것.
+=== 문제 1 ===
+제목: (짧은 문제 이름)
+카드: (관련 카드 ID, 쉼표로 구분)
+등급: (실행 검증 / 교차 확인 필요 / 교재 확인 필요 중 하나)
+[문제]
+(문제 본문. 표는 글로 정렬해 쓸 것)
+[정답]
+(답만 쓸 것. 괄호 설명·추정 여부·공식 정답 미공개 같은 말은 붙이지 말 것)
+[풀이]
+(풀이와 검증 근거. 실행 검증이면 실행 결과 요약. 실행하지 못했으면 그 사실과 이유, 출력의 끝 공백 같은 주의점도 여기에)
+=== 끝 ===`;
+function pbParse(text,ids){
+  const t=String(text||'').replace(/```[a-z]*\n?/gi,'');const out=[];
+  const re=/===\s*문제\s*\d+\s*===([\s\S]*?)(?====\s*(?:끝|문제\s*\d+)\s*===|$)/g;let m;
+  while((m=re.exec(t))){const blk=m[1];
+    const line=k=>{const x=new RegExp('^\\s*'+k+'\\s*:\\s*(.+)$','m').exec(blk);return x?x[1].trim():'';};
+    const sec=k=>{const x=new RegExp('\\['+k+'\\]\\s*\\n([\\s\\S]*?)(?=\\n\\s*\\[(?:문제|정답|풀이)\\]|$)').exec(blk);return x?x[1].trim():'';};
+    const g=line('등급');const grade=PB_GRADES.find(o=>o.replace(/\s/g,'')===g.replace(/\s/g,''))||'교차 확인 필요';
+    let cards=line('카드').split(/[,\s·]+/).map(x=>x.trim()).filter(x=>ids.includes(x));if(!cards.length)cards=ids.slice();
+    const q={title:line('제목'),cards,grade,question:sec('문제'),answer:sec('정답'),explain:sec('풀이')};
+    if(q.question&&q.answer)out.push(q);}
+  return out;}
+/** 출제 때 함께 보낼 기출 샘플: 선택 카드와 연결된 기출 → 같은 과목 최근 기출, 최대 4개 */
+function pickSamples(ids){const set=new Set(ids),codes=new Set(ids.map(idCode));const all=exAll();
+  const linked=all.filter(x=>(x.cards||[]).some(c=>set.has(c)));
+  const same=all.filter(x=>codes.has(x.subject)&&!linked.includes(x)).sort((a,b)=>b.year-a.year);
+  return [...linked.sort((a,b)=>b.year-a.year),...same].slice(0,4);}
+function genPrompt(ids,o){
+  const cards=ids.map(id=>{const e=eff(id);return `- [${id}] ${e.subject} / ${e.chapter} / ${e.section} (${e.priority})
+  읽을 범위: ${e.focusScope} · 교재 ${e.pages}
+  학습 과제: ${e.studyPoint}
+  평가요소: ${e.kiceTopic} · 판정 이유: ${e.priorityReason}
+  연결된 기출: ${e.pastExams.length?e.pastExams.join(' / '):'없음'}`;}).join('\n');
+  const S=pickSamples(ids);
+  const samples=S.map(x=>`<${exLabel(x)} [${x.points}점] ${x.type}>\n${x.text.length>1500?x.text.slice(0,1500)+' …(생략)':x.text}`).join('\n\n');
+  const fmt={imyong:"임용형: (가) 개념·알고리즘 설명, (나) 표·코드·사례 자료, ㉠㉡㉢ 빈칸, '<작성 방법>' 2~3개 항목, 배점 [4점] 표기. 서답형으로 답한다.",fill:'기입형: 한두 단어나 수치로 답하는 문항, 배점 [2점] 표기.',essay:'서술형: 이유·과정을 2~4문장으로 쓰는 문항, 배점 [4점] 표기.'}[o.format];
+  const hasEdu=ids.some(isEdu);
+  return `너는 중등임용 ${hasEdu?'정보·컴퓨터 전공과 교육학':'정보·컴퓨터 전공'} 출제위원이다. 아래 [카드]의 개념으로 연습 문제 ${o.count}개를 출제해라.
+
+[출제 조건]
+- 형식: ${fmt}${hasEdu?'\n- 교육학 카드는 학교 사례를 주고 논점 2~4개를 묻는 논술형 구성으로 낼 것':''}
+- ${ids.length>1?(o.mix==='mix'?'통합 출제: 문제마다 2개 이상의 카드 개념을 함께 묻는다(실제 임용처럼 개념을 엮을 것).':'개념별 출제: 문제마다 카드 하나의 개념만 묻는다. 카드에 고르게 나눌 것.'):'이 카드 하나의 개념만 묻는다.'}
+- 난이도: ${o.level==='hard'?'실제 임용보다 한 단계 어렵게(조건을 하나 더 꼬거나 함정 추가)':'실제 임용 수준'}
+- 숫자·조건·상황·보기는 새로 만들 것. 기출 문장을 베끼지 말 것.
+- 계산·추적·출력 문항은 반드시 파이썬 코드를 실제로 실행해 정답을 확정하고, 조건이 빠져 답이 둘 이상 나오지 않는지(동점 처리, 시간 단위, 선점 시점 등) 확인할 것.
+- 등급: 코드를 실행해 확정한 정답만 '실행 검증'. 판단·서술은 '교차 확인 필요', 교재 근거가 필요한 개념 설명은 '교재 확인 필요'.
+- 2014학년도 이후 임용 서답형은 공식 정답이 없다. 모르는 사실은 지어내지 말 것.
+
+[카드]
+${cards}
+${samples?`\n[실제 기출 샘플: 형식·문체·난이도 참고용. 내용은 베끼지 말 것]\n${samples}\n`:''}
+${PB_BLOCK}`;}
+function examSolvePrompt(x){
+  const cards=(x.cards||[]).filter(c=>state.cards[c]);
+  return `너는 중등임용 ${x.subject==='EDU'?'교육학 논술':'정보·컴퓨터 전공'} 문제 풀이·검증 도우미다. 아래 [기출 원문](${exLabel(x)}, ${x.points}점)을 풀고 검증해 줘.
+- 2014학년도 이후 임용 서답형은 공식 정답이 공개되지 않는다. 정답을 단정하지 말고 검증 방법과 등급을 밝혀라. 모르는 내용은 지어내지 말 것.
+- <작성 방법>의 항목이 여러 개면 항목마다 문제 블록을 하나씩 만들고, 블록의 [문제]에는 그 항목의 요구만 적을 것.
+- 계산·추적·출력 항목은 파이썬 검증 코드를 실제로 실행해 그 결과를 정답으로 쓸 것.
+- [정답]에는 학생이 답안지에 쓸 답만 쓸 것. 근거·주의·미공개 여부는 모두 [풀이]로.${x.subject==='EDU'?'\n- 교육학 논술은 [정답]에 논점별 필수 키워드를 쓰고 등급은 교재 확인 필요로 둘 것.':''}
+- 카드 줄에는 ${cards.length?cards.join(', '):'(없으면 비워 둘 것)'} 중 관련된 것을 쓸 것.
+
+${PB_BLOCK}
+
+[기출 원문]
+${x.text}${x.figure?`\n[그림 설명] ${x.figure}`:''}`;}
+const EXAM_PROMPT_BASE="너는 중등임용 정보·컴퓨터 기출 정리 담당이다. 첨부한 기출 문제지(PDF)의 모든 문항을 원문 그대로 글로 옮기고 분류해서 JSON 배열로 출력해라. 문제를 풀거나 정답을 쓰지 말 것.\n\n[이번 문제지] ○○○○학년도 중등임용 1차 ( 교육학 / 전공A / 전공B ) ( 본시험 / 추가시험 ) — 문제지 표지와 다르면 표지를 따를 것\n\n[항목]\n- year: 문제지에 적힌 '○○○○학년도'의 숫자 (시행 연도가 아님)\n- session: \"전공A\", \"전공B\", \"교육학\" 중 하나\n- round: \"본시험\" 또는 \"추가시험\"\n- no: 문항 번호 / points: 배점 → 둘 다 숫자만 (따옴표, '번', '점' 붙이지 말 것)\n- no는 문제지 안에서 1부터 이어지는 번호로 쓸 것. 2014학년도처럼 기입형·서술형·논술형마다 번호를 1부터 다시 매긴 문제지는 앞 유형에서 이어 매기고(예: 기입형 1~10 다음의 서술형 1번 → 11), title 앞에 원번호를 붙일 것(예: \"서술형 1 · 감각 기억과 ASSURE\")\n- type: \"기입형\", \"서술형\", \"논술형\" 중 하나 (교육학은 논술형, 전공B에 논술형 문항이 있으면 논술형)\n- subject: 아래 과목코드 중 하나\n- cards: 아래 [카드 목록]이 있으면 이 문항이 직접 묻는 카드 ID, 없으면 []\n- title: 핵심 주제 15자 안팎\n- text: 문항 원문 전체\n- figure: 그림을 글로 옮긴 내용 (그림이 없으면 \"\")\n- check: 확신이 없는 곳 (없으면 \"\")\n- areas: 교육학만. 이 문항이 다루는 교육학 영역 번호 배열 예) [\"03\",\"05\",\"07\"] (01 교육심리, 02 상담 및 진로, 03 교육과정, 04 교육방법 및 공학, 05 교육평가, 06 교육사회, 07 교육행정, 08 교육철학 및 교육사). 전공 문항은 쓰지 않음\n\n[text 옮기는 규칙]\n1. 발문, (가)(나) 자료, 보기, 코드, <작성 방법>, [4점] 같은 배점 표기까지 빠짐없이 원문 그대로 옮길 것. 요약·수정·보충 금지.\n2. 문제가 아닌 것은 넣지 말 것: 머리말·꼬리말, 쪽 번호, 수험번호·성명 칸, 워터마크, 학원·출판사 표시, 정답·해설·채점 기준.\n3. ㉠㉡㉢, ○, <작성 방법> 같은 기호와 원문의 따옴표 모양(‘ ’ 「 」 등)은 그대로 쓰고, 밑줄 친 부분은 [밑줄]…[/밑줄]로 감쌀 것.\n4. 표: 한 행을 한 줄로 쓰고 열은 \" | \"로 구분, 첫 줄은 머리글.\n5. 코드: 들여쓰기(공백)와 줄 번호를 그대로 유지.\n6. 수식·표기: 분수 a/b, 거듭제곱 x^2, 아래첨자 x_1, 진법 (1011)_2, 보수(NOT)는 A', 곱은 ×, 시간 복잡도 O(n log n). 집합 기호(∪ ∩ ⊂), 관계 대수 기호(π σ ⋈ ÷), 그리스 문자는 그대로.\n7. 페이지가 넘어가며 이어지는 문항은 한 문항으로 합칠 것.\n\n[JSON 문자열 규칙 — 꼭 지킬 것]\n- 문자열 안의 줄바꿈은 실제 줄바꿈 대신 \\n 으로 쓸 것.\n- 문자열 안의 큰따옴표는 \\\" , 역슬래시는 \\\\ , 탭은 공백 4칸으로 쓸 것. (예: 코드 printf(\"%d\\n\") → printf(\\\"%d\\\\n\\\"))\n\n[figure 그림 옮기는 규칙: 풀이에 필요한 정보가 남도록 구조로 옮길 것]\n- 트리: 괄호 표기 예) A(B(D,E),C) + 노드 값\n- 그래프: 정점 목록 + 간선 목록 예) A->B:3 (방향·가중치 포함)\n- 논리회로: 게이트 연결 목록 예) G1=AND(A,B), G2=OR(G1,C), F=NOT(G2) + 가능하면 부울식\n- 상태도·오토마타: 상태 전이 표 (현재 상태 | 입력 | 다음 상태 | 출력), 시작·종료 상태 표시\n- 타이밍도·간트 차트: 시간 구간 표\n- 네트워크 구성도: 장비, 연결, IP·서브넷 목록\n- ER 다이어그램: 엔터티, 속성(키 표시), 관계와 대응 수\n- 메모리·페이지·캐시 그림: 표\n- 그 밖의 그림: 무엇이 어디에 그려져 있는지 설명\n- 그림을 구조로 옮기기 어렵거나 그림이 풀이에 결정적이면 check 맨 앞에 \"그림 중요:\"를 쓰고 이유를 적을 것.\n\n[subject 과목코드: 가장 중심이 되는 과목 하나]\nDL 디지털 논리회로 / CA 컴퓨터 구조 / OS 운영체제 / PL 프로그래밍(C·파이썬) / DM 이산수학 / DS 자료구조 / AL 알고리즘 / DB 데이터베이스 / NW 데이터통신·네트워크 / SE 소프트웨어공학 / AI 인공지능 / ED 정보교육론(교과교육학) / EDU 교육학\n분류 기준:\n- C·파이썬 코드의 출력·문법·포인터 → PL\n- 스택, 큐, 연결 리스트, 트리, 힙, 해시의 동작·구현 → DS\n- 정렬, 이진 탐색, 최단 경로, 최소 신장 트리, 동적 계획법, 탐욕법, 시간 복잡도 → AL\n- 집합, 관계, 함수, 명제 논리, 그래프 이론(정의·성질), 오토마타·정규 언어 → DM\n- 논리식 간소화, 조합·순차 회로, 플립플롭 → DL / 명령어 형식, 파이프라인, 캐시, 기억장치 구조 → CA\n- 프로세스, 스케줄링, 동기화, 교착 상태, 가상 메모리 → OS\n- SQL, 관계 대수, 정규화, 트랜잭션, 회복 → DB\n- IP 주소, 서브넷, 프로토콜, 오류 검출, 라우팅, 네트워크 보안·암호 → NW\n- 개발 방법론, 요구 분석, UML, 설계 원칙, 테스트 → SE\n- 휴리스틱 탐색(A* 등), 게임 트리, 지식 표현, 머신러닝·신경망 → AI\n- 정보과 교육과정, 성취기준, 교수·학습 방법, 평가 → ED\n- 여러 과목에 걸치거나 목록에 딱 맞는 과목이 없으면(예: 웹, 멀티미디어) 가장 가까운 과목으로 하고, check에 \"분류 애매: ○○\"라고 적을 것\n\n[출력 방법]\n{{OUTPUT}}\n- 문제지의 모든 문항을 하나도 빼지 말 것.\n- 글자가 흐리거나 숫자·기호가 확실하지 않으면 추측해서 채우지 말고, 보이는 대로 쓴 뒤 check에 위치와 이유를 적을 것.\n- 문제지에 없는 내용을 지어내지 말 것.\n\n[출력 예 — 형식만 참고, 내용은 실제 기출이 아님]\n[{\"year\":2025,\"session\":\"전공A\",\"round\":\"본시험\",\"no\":5,\"points\":4,\"type\":\"서술형\",\"subject\":\"PL\",\"cards\":[],\"title\":\"C 프로그램 출력\",\"text\":\"다음 C 프로그램의 실행 결과를 쓰시오. [4점]\\n#include <stdio.h>\\nint main(void) {\\n    printf(\\\"%d\\\\n\\\", 3);\\n}\\n<작성 방법>\\n○ [밑줄]㉠[/밑줄]에 들어갈 값을 쓸 것.\",\"figure\":\"\",\"check\":\"\"}]\n\n[카드 목록]\n{{CARDS}}";
+const EXAM_PROMPT_OUT={chat:"- 문항 번호 순서대로 6문항씩 끊어서 출력할 것. 한 번의 답에는 [ 로 시작해 ] 로 끝나는 완전한 JSON 배열 하나만 쓰고, 앞뒤에 설명 문장을 쓰지 말 것.\n- 6문항을 출력했으면 거기서 멈출 것. 내가 '다음'이라고 하면 이어지는 6문항을 새 배열로 출력하고, 더 남은 문항이 없으면 \"끝\"이라고만 답할 것.",api:"- 모든 문항을 번호 순서대로 하나의 JSON 배열로 출력할 것. 배열 앞뒤에 설명 문장을 쓰지 말 것."};
+/** 기출 분석 요청(기준서 7장과 같은 문구). mode: 'chat'(Gemini 채팅, 6문항씩) | 'api'(앱에서 한 번에) */
+function examPrompt(mode='chat'){
+  const list=allIds().filter(id=>!state.cards[id].sample).map(id=>{const e=eff(id);return `${id} ${isEdu(id)?'교육학 '+chapterLabel(e.chapter):e.subject} ${e.section}`;});
+  return EXAM_PROMPT_BASE.replace('{{OUTPUT}}',EXAM_PROMPT_OUT[mode]).replace('{{CARDS}}',list.length?list.join('\n'):'(없음 — cards는 모두 [])');}
+
+/** 기출 JSON 읽기: 앞뒤 설명 문장·코드 블록 표시·배열 여러 개(Gemini '다음'으로 받은 묶음)를 허용해 하나로 합친다. */
+function parseExamText(text){
+  const t=String(text||'').replace(/^﻿/,'').replace(/```[a-zA-Z]*/g,'');const arrays=[];let i=0;
+  while(i<t.length){const st=t.indexOf('[',i);if(st<0)break;let depth=0,inStr=false,esc=false,end=-1;
+    for(let k=st;k<t.length;k++){const c=t[k];
+      if(inStr){if(esc)esc=false;else if(c==='\\')esc=true;else if(c==='"')inStr=false;continue;}
+      if(c==='"')inStr=true;else if(c==='['||c==='{')depth++;else if(c===']'||c==='}'){depth--;if(depth===0){end=k;break;}}}
+    if(end<0)break;
+    try{const v=JSON.parse(t.slice(st,end+1));if(Array.isArray(v)&&(v.length===0||isPlainObj(v[0]))){arrays.push(v);i=end+1;continue;}}catch(_){}
+    i=st+1;}
+  if(!arrays.length)return parseJsonText(text);
+  return {value:[].concat(...arrays),parts:arrays.length};}
+/** 기출 JSON 검증 */
+function validateExams(value){
+  const errors=[],warnings=[],items=[];const maxY=new Date().getFullYear()+1;
+  if(!Array.isArray(value)){errors.push({where:'최상위',msg:'최상위 값은 기출 객체의 JSON 배열이어야 합니다.'});return {errors,warnings,items};}
+  if(!value.length){errors.push({where:'최상위',msg:'빈 배열입니다.'});return {errors,warnings,items};}
+  const seen=new Map();
+  value.forEach((o,i)=>{const w=`${i+1}번째 항목`;if(!isPlainObj(o)){errors.push({where:w,msg:'객체가 아닙니다.'});return;}
+    const y=Number(o.year),no=Number(o.no),pt=Number(o.points);const sess=String(o.session||'').replace(/\s/g,'');const rnd=String(o.round||'본시험').replace(/\s/g,'')||'본시험';const sub=String(o.subject||'').trim();const typ=String(o.type||'').trim();
+    const where=`${w} (${o.year}학년도 ${o.session}${rnd==='추가시험'?' 추가시험':''} ${o.no}번)`;const e0=errors.length;
+    if(!['본시험','추가시험'].includes(rnd))errors.push({where,field:'round',msg:"round는 '본시험' 또는 '추가시험'이어야 합니다."});
+    if(!Number.isInteger(y)||y<2014||y>maxY)errors.push({where,field:'year',msg:`학년도는 2014~${maxY} 사이 정수여야 합니다(2013학년도 이전 객관식은 넣지 않음).`});
+    if(!EX_SESSIONS.includes(sess))errors.push({where,field:'session',msg:"session은 '전공A', '전공B', '교육학' 중 하나여야 합니다."});
+    if(!Number.isInteger(no)||no<1)errors.push({where,field:'no',msg:'문항 번호는 1 이상의 정수여야 합니다.'});
+    if(!(pt>0&&pt<=20))errors.push({where,field:'points',msg:'배점은 0보다 크고 20 이하인 숫자여야 합니다.'});
+    if(!EX_TYPES.includes(typ))errors.push({where,field:'type',msg:"type은 '기입형', '서술형', '논술형' 중 하나여야 합니다."});
+    if(!SUBJECT_NAME[sub])errors.push({where,field:'subject',msg:`알 수 없는 과목코드 '${sub}'`});
+    else if(sess==='교육학'&&sub!=='EDU')errors.push({where,field:'subject',msg:"교육학 문항의 subject는 'EDU'여야 합니다."});
+    else if(sess!=='교육학'&&sub==='EDU')errors.push({where,field:'subject',msg:"전공 문항에 'EDU'를 쓸 수 없습니다(정보교육론은 'ED')."});
+    if(sess!=='교육학'&&y===2015)errors.push({where,field:'year',msg:'2015학년도에는 정보·컴퓨터 시험이 없었습니다. 학년도를 확인하세요.'});
+    if(typeof o.text!=='string'||!o.text.trim())errors.push({where,field:'text',msg:'문항 원문(text)이 비어 있습니다.'});
+    const key=`${y}|${sess}|${rnd}|${no}`;if(seen.has(key))errors.push({where,msg:`같은 문항이 두 번 들어 있습니다(${seen.get(key)+1}번째 항목과 같음).`});else seen.set(key,i);
+    if(errors.length>e0)return;
+    const rawCards=Array.isArray(o.cards)?o.cards.map(String):[];const cards=rawCards.filter(c=>state.cards[c]);
+    if(rawCards.length!==cards.length)warnings.push({where,msg:`카드 목록에 없는 ID는 뺐습니다: ${rawCards.filter(c=>!cards.includes(c)).join(', ')}`});
+    if(String(o.check||'').trim())warnings.push({where,msg:'확인 필요 메모: '+String(o.check).trim()});
+    let areas=[];if(sub==='EDU'&&o.areas!=null){const raw=Array.isArray(o.areas)?o.areas:[o.areas];const bad=[];
+      raw.forEach(a=>{const n=eduAreaNo(a);if(n){if(!areas.includes(n))areas.push(n);}else bad.push(String(a));});areas.sort();
+      if(bad.length)warnings.push({where,msg:`알 수 없는 교육학 영역은 뺐습니다: ${bad.join(', ')} (01~08 또는 '03. 교육과정' 형식)`});}
+    items.push({year:y,session:sess,round:rnd,no,points:pt,type:typ,subject:sub,cards,areas,title:String(o.title||'').trim(),text:o.text.replace(/\s+$/,''),figure:String(o.figure||'').trim(),check:String(o.check||'').trim()});});
+  return {errors,warnings,items};}
+
+/* ---- 출제 창 ---- */
+function openGenerate(ids){
+  flushMemos();
+  const o={count:3,format:'imyong',mix:ids.length>1?'mix':'each',level:'base'};
+  let parsed=[],ran=null,src='';
+  const m=openModal({title:`문제 출제 · 카드 ${ids.length}개`,size:'wide',
+    body:`<div class="pk-chips">${ids.map(id=>`<span class="badge tag">${esc(id)} ${esc(eff(id).section)}</span>`).join('')}</div>
+      <div class="gen-opts">
+        <div class="field"><span class="flabel">형식</span><div class="seg" role="group">${PB_FORMATS.map(([k,l])=>`<button type="button" data-gf="${k}" aria-pressed="${o.format===k}">${l}</button>`).join('')}</div><span class="hint" id="gfHint"></span></div>
+        <div class="field"><label for="gCount" class="flabel">문제 수</label><div class="select"><select id="gCount">${[1,2,3,4,5].map(n=>`<option ${n===o.count?'selected':''}>${n}</option>`).join('')}</select></div></div>
+        ${ids.length>1?`<div class="field"><span class="flabel">여러 개념을</span><div class="seg" role="group"><button type="button" data-gm="mix" aria-pressed="true">한 문제에 섞기</button><button type="button" data-gm="each" aria-pressed="false">개념별 따로</button></div></div>`:''}
+        <div class="field"><span class="flabel">난이도</span><div class="seg" role="group"><button type="button" data-gl="base" aria-pressed="true">실전 수준</button><button type="button" data-gl="hard" aria-pressed="false">더 어렵게</button></div></div>
+      </div>
+      <p class="hint" id="gSampleInfo"></p>
+      <div class="gen-run">
+        ${ai.key?`<button type="button" class="btn primary" id="gRun">AI로 문제 만들기</button><span class="hint" id="gRunMsg">모델 ${esc(ai.model)} · 보통 20~60초</span>`
+          :`<p class="pr-hint">API 키가 없어 <b>붙여 넣기 방식</b>으로 진행합니다. 설정(⚙) → AI 출제에서 키를 넣으면 버튼 한 번으로 출제됩니다. <button type="button" class="link-btn" id="gKey">키 넣기</button></p>
+            <div class="row"><button type="button" class="btn primary" id="gCopy">프롬프트 복사</button><span class="hint" id="gCopyMsg">AI 새 채팅에 붙여 넣고, 답 전체를 아래에 붙여 넣으세요.</span></div>
+            <textarea id="gPaste" rows="4" placeholder="AI 답 전체 붙여넣기" style="margin-top:8px"></textarea><div class="row" style="margin-top:6px"><button type="button" class="btn" id="gParse">읽어 보기</button></div>`}
+        <details class="pr-req" style="margin-top:8px"><summary>AI에 보내는 요청 보기</summary><pre id="gPrompt"></pre></details>
+        <span class="pr-err" id="gErr"></span>
+      </div>
+      <div id="gOut"></div>`,
+    foot:`<button class="btn" data-close>닫기</button>`});
+  const L=m.layer;
+  const S=pickSamples(ids);
+  $('#gSampleInfo',L).innerHTML=S.length?`문체·난이도 참고용으로 기출 ${S.length}문항을 함께 보냅니다: ${esc(S.map(exLabel).join(', '))}`:'기출 보관함에 이 과목 기출이 없어 샘플 없이 출제합니다. <button type="button" class="link-btn" id="gExam">기출 가져오기</button>';
+  const refresh=()=>{$$('[data-gf]',L).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.gf===o.format)));
+    $$('[data-gm]',L).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.gm===o.mix)));
+    $$('[data-gl]',L).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.gl===o.level)));
+    $('#gfHint',L).textContent=PB_FORMATS.find(x=>x[0]===o.format)[2];$('#gPrompt',L).textContent=genPrompt(ids,o);};
+  const show=()=>{const h=$('#gOut',L);if(!parsed.length){h.innerHTML='';return;}
+    h.innerHTML=`<div class="box-ok"><h3>문제 ${parsed.length}개를 받았습니다</h3>
+      ${src==='api'&&ran===false?'<p class="hint">AI가 이번에는 코드를 실행하지 않았습니다. 실행 검증이라고 적힌 문제도 교차 확인 필요로 낮췄습니다.</p>':''}
+      <ul class="gen-list">${parsed.map((q,i)=>`<li><label><input type="checkbox" data-gk="${i}" checked> <span class="badge ${pbNeedsCheck(q)?'pb-warn':'pb-ok'}">${esc(q.grade)}</span> <b>${esc(q.title||'(제목 없음)')}</b> <span class="hint">${esc(q.cards.join(', '))}</span></label>
+        <details><summary>문제 미리보기</summary><pre class="pb-q">${esc(q.question)}</pre></details></li>`).join('')}</ul>
+      <div class="row" style="margin-top:8px"><button type="button" class="btn primary" id="gSave">체크한 문제 저장하고 풀기</button><button type="button" class="btn" id="gSaveOnly">저장만</button></div></div>`;
+    h.scrollIntoView({block:'nearest'});};
+  const accept=(text,source,codeRan)=>{const P=pbParse(text,ids);
+    if(!P.length){$('#gErr',L).textContent="'=== 문제 1 ===' 블록을 찾지 못했습니다. 다시 시도하세요.";return;}
+    if(source==='api'&&codeRan===false)P.forEach(q=>{if(q.grade==='실행 검증')q.grade='교차 확인 필요';});
+    parsed=P;src=source;ran=codeRan;$('#gErr',L).textContent='';show();};
+  const store=(thenSolve)=>{const keep=$$('[data-gk]',L).filter(x=>x.checked).map(x=>parsed[+x.dataset.gk]);
+    if(!keep.length){$('#gErr',L).textContent='저장할 문제를 1개 이상 체크하세요.';return;}
+    const now=new Date().toISOString();const fmt=o.format;const pids=[];
+    if(pbSave(arr=>keep.forEach((q,i)=>{const pid='q'+Date.now().toString(36)+i+Math.random().toString(36).slice(2,5);pids.push(pid);arr.push({pid,cards:q.cards,format:fmt,title:q.title,question:q.question,answer:q.answer,explain:q.explain,grade:q.grade,source:src,createdAt:now,attempts:[]});}),`문제 ${keep.length}개를 저장했습니다.`)){
+      closeModal(m);afterProblemChange(ids);if(thenSolve)openSolve(ids,{pids,start:true});}};
+  L.addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+    if(d.gf){o.format=d.gf;refresh();}else if(d.gm){o.mix=d.gm;refresh();}else if(d.gl){o.level=d.gl;refresh();}
+    else if(b.id==='gKey'){closeModal(m);openSettings('ai');}
+    else if(b.id==='gExam'){closeModal(m);openExamImport();}
+    else if(b.id==='gCopy'){copyOrSelect(genPrompt(ids,o),$('details.pr-req',L),$('#gCopyMsg',L));}
+    else if(b.id==='gParse'){accept($('#gPaste',L).value,'paste',null);}
+    else if(b.id==='gRun'){b.disabled=true;const msg=$('#gRunMsg',L);const t0=Date.now();const tick=setInterval(()=>{msg.textContent=`만드는 중… ${Math.round((Date.now()-t0)/1000)}초`;},1000);
+      try{const r=await geminiCall([{text:genPrompt(ids,o)}],{code:true});accept(r.text,'api',r.ran);msg.textContent=`완료 · ${Math.round((Date.now()-t0)/1000)}초${r.ran?' · 코드 실행 확인됨':''}`;}
+      catch(e){$('#gErr',L).textContent=e.message;msg.textContent='';}
+      finally{clearInterval(tick);b.disabled=false;}}
+    else if(b.id==='gSave')store(true);else if(b.id==='gSaveOnly')store(false);});
+  $('#gCount',L).addEventListener('change',e=>{o.count=+e.target.value;refresh();});
+  refresh();
+}
+async function copyOrSelect(text,details,msgEl){
+  try{await navigator.clipboard.writeText(text);if(msgEl)msgEl.textContent='복사했습니다. AI 새 채팅에 붙여 넣으세요.';}
+  catch(_){if(details){details.open=true;const pre=$('pre',details);const r=document.createRange();r.selectNodeContents(pre);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);}if(msgEl)msgEl.textContent='복사 권한이 없어 내용을 선택해 두었습니다. 길게 눌러 복사하세요.';}}
+function afterProblemChange(ids){(ids||[]).forEach(id=>updateCard(id));renderCal();renderRecommend();if(ui.view==='probs')renderProblemsView();renderPickBar();}
+
+/* ---- 풀기 창 ---- */
+function openSolve(ids,opt={}){
+  flushMemos();
+  const st={filter:opt.filter||'all',cur:null,shown:false,queue:null};
+  const source=()=>opt.pids?opt.pids.map(pid=>pbAll().find(q=>q.pid===pid)).filter(Boolean):pbFor(ids); // 넘겨준 순서대로(r49)
+  const title=opt.title||(ids.length===1?eff(ids[0]).section:`카드 ${ids.length}개`);
+  const m=openModal({title:`문제 풀기 · ${title}`,size:'wide',body:'<div id="sBody"></div>',
+    foot:`${ids.length?'<button class="btn" id="sGen">＋ 이 카드로 문제 더 만들기</button>':''}<button class="btn" data-close>닫기</button>`,
+    onClose(){afterProblemChange(ids);}});
+  const L=m.layer;const B=$('#sBody',L);
+  const F={all:['전체',()=>true],new:['안 푼 문제',q=>!pbLast(q)],wrong:['틀린 문제',q=>{const l=pbLast(q);return l&&l.result!=='맞음';}],check:['확인 필요',pbNeedsCheck]};
+  function list(){const all=source();
+    if(!all.length){B.innerHTML=`<div class="empty"><p>아직 이 카드로 만든 문제가 없습니다.</p>${ids.length?'<button class="btn primary" type="button" data-sgen="1">문제 만들기</button>':''}</div>`;return;}
+    const sh=all.filter(F[st.filter][1]);
+    B.innerHTML=`<div class="seg" role="group" style="margin-bottom:10px">${Object.entries(F).map(([k,[l,f]])=>`<button type="button" data-sf="${k}" aria-pressed="${st.filter===k}">${l} ${all.filter(f).length}</button>`).join('')}</div>
+      ${sh.length?`<ul class="pb-list">${sh.map(pbItemHTML).join('')}</ul>
+        <div class="row" style="margin-top:10px"><button class="btn primary" type="button" data-sstart="1">${F[st.filter][0]} 순서대로 풀기</button></div>`:'<p class="dd-empty">조건에 맞는 문제가 없습니다.</p>'}`;}
+  function solve(){const q=pbAll().find(x=>x.pid===st.cur);if(!q){st.cur=null;return list();}
+    const l=pbLast(q);const done=st.shown===q.pid+'done';const open=st.shown===q.pid||done;const x=q.exam&&exById(q.exam);
+    B.innerHTML=`<button type="button" class="link-btn" data-sback="1">‹ 문제 목록</button>
+      <div class="pb-solve"><p class="pb-tags"><span class="badge tag">${esc(FMT_LABEL[q.format]||'문제')}</span>${x?`<span class="hint">${esc(exLabel(x))} [${x.points}점]</span>`:''}${(q.cards||[]).map(c=>`<span class="badge tag">${esc(c)}</span>`).join('')}<span class="hint">만든 날 ${esc(fmtDay(q.createdAt))}</span></p><h3>${esc(q.title||'(제목 없음)')}</h3>
+        ${q.context?`<details open><summary>기출 원문 (표·조건)</summary><pre class="pb-q">${esc(q.context)}</pre></details>`:''}
+        <pre class="pb-q">${esc(q.question)}</pre>
+        <div class="field" style="margin-top:10px"><label for="sMine">내 답 (선택 · 저장 안 됨)</label><textarea id="sMine" rows="3" placeholder="종이에 풀어도 됩니다"></textarea></div>
+        ${open?`<div class="pb-ans"><p class="flabel">정답</p><pre class="pb-q">${esc(q.answer)}</pre>${q.explain?`<p class="flabel">풀이</p><pre class="pb-q">${esc(q.explain)}</pre>`:''}
+          <p class="pb-grade">${pbNeedsCheck(q)?`<span class="badge pb-warn">${esc(q.grade)}</span> ${q.grade==='교재 확인 필요'?'교재에서 근거를 확인하기 전에는 외우지 마세요.':'다른 AI에 새 채팅으로 풀게 해서 답이 같은지 보세요.'} <button type="button" class="btn small" data-sok="${q.grade==='교재 확인 필요'?'교재 확인':'교차 일치'}">${q.grade==='교재 확인 필요'?'교재로 확인함':'교차 확인함'}</button>`:`<span class="badge pb-ok">${esc(q.grade)}</span> 검증된 정답입니다.`}</p>
+          <p class="flabel" style="margin-top:10px">내 결과</p><div class="pr-grades">${PB_RESULTS.map(r=>`<button type="button" class="r-${r}" data-sres="${r}" aria-pressed="${!!(done&&l&&l.result===r)}">${r}</button>`).join('')}</div>
+          ${done?`<p class="pr-hint ${l.result==='맞음'?'ok':''}">기록했습니다.${l.result==='맞음'&&!pbNeedsCheck(q)?' 검증된 정답으로 맞혔습니다. 이해도 상 후보입니다.':l.result==='맞음'?'':' 틀린 문제 목록에 남아 다음에 다시 풀 수 있습니다.'}</p><div class="row"><button class="btn primary" type="button" data-snext="1">다음 문제</button></div>`:''}</div>`
+        :`<div class="row"><button type="button" class="btn primary" data-sshow="1">정답 보기</button></div>`}
+        <p class="hint" style="margin-top:12px">풀이 이력: ${q.attempts.length?q.attempts.map(a=>`${esc(fmtMD(a.date))} ${a.result}`).join(' → '):'없음'} · <button type="button" class="link-btn danger" data-sdel="1">이 문제 삭제</button></p></div>`;
+    B.closest('.modal-body').scrollTop=0;}
+  L.addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+    if(b.id==='sGen'||d.sgen){closeModal(m);openGenerate(ids);return;}
+    if(d.pqdel){const c=await pbDeleteAsk([d.pqdel]);if(c){afterProblemChange(c);list();}return;}
+    if(d.sf){st.filter=d.sf;list();return;}
+    if(d.pq){st.cur=d.pq;st.shown=false;st.queue=null;solve();return;}
+    if(d.sstart){st.queue=source().filter(F[st.filter][1]).map(q=>q.pid);st.cur=st.queue.shift();st.shown=false;solve();return;}
+    if(d.sback){st.cur=null;list();return;}
+    if(d.sshow){st.shown=st.cur;solve();return;}
+    if(d.sres){const pid=st.cur,t=todayStr();if(pbSave(arr=>{const q=arr.find(x=>x.pid===pid);if(!q)return;const l=q.attempts[q.attempts.length-1];if(l&&l.date===t)l.result=d.sres;else q.attempts.push({date:t,result:d.sres});})){st.shown=pid+'done';solve();}return;}
+    if(d.snext){st.cur=st.queue&&st.queue.length?st.queue.shift():null;st.shown=false;if(!st.cur){toast('준비한 문제를 다 풀었습니다.');list();}else solve();return;}
+    if(d.sok){const pid=st.cur;if(pbSave(arr=>{const q=arr.find(x=>x.pid===pid);if(q)q.grade=d.sok;},`등급을 '${d.sok}'로 바꿨습니다.`))solve();return;}
+    if(d.sdel){if(!await confirmDialog({title:'문제 삭제',html:'<p>이 문제와 풀이 이력을 삭제합니다.</p>',okLabel:'삭제',danger:true}))return;const pid=st.cur;
+      if(pbSave(arr=>{const i=arr.findIndex(x=>x.pid===pid);if(i>=0)arr.splice(i,1);},'문제를 삭제했습니다.')){st.cur=null;list();}return;}
+  });
+  if(opt.start&&source().length){st.queue=source().map(q=>q.pid);st.cur=st.queue.shift();solve();}else list();
+}
+function pbItemHTML(q){const l=pbLast(q);const x=q.exam&&exById(q.exam);
+  return `<li class="pb-row"><button type="button" class="pb-item" data-pq="${q.pid}">
+    <span class="pb-tags"><span class="badge tag">${esc(FMT_LABEL[q.format]||'문제')}</span>${pbLinked(q)?'<span class="badge kind-variant">연계</span>':((q.cards||[]).length>1?'<span class="badge kind-variant">통합</span>':'')}<span class="badge ${pbNeedsCheck(q)?'pb-warn':'pb-ok'}">${esc(q.grade)}</span><span class="hint">${esc(x?exLabel(x):(q.cards||[]).join(', '))}</span></span>
+    <b>${esc(q.title||'(제목 없음)')}</b><span class="hint">만든 날 ${esc(fmtDay(q.createdAt))} · ${l?`최근 ${esc(fmtMD(l.date))} <span class="res res-${l.result}">${l.result}</span> · ${q.attempts.length}회 풂`:'아직 안 풂'}</span></button><button type="button" class="link-btn danger pb-del" data-pqdel="${q.pid}" aria-label="${esc(q.title||'문제')} 삭제">삭제</button></li>`;}
+/** 풀이 문제 삭제(확인 후). 기출 원문은 남김. 지운 문제의 카드 ID 배열을 돌려줌(취소하면 null) */
+async function pbDeleteAsk(pids,label){const set=new Set(pids);const L=pbAll().filter(q=>set.has(q.pid));if(!L.length)return null;
+  const fromExam=L.some(q=>q.exam);
+  if(!await confirmDialog({title:L.length>1?`풀이 문제 ${L.length}개 삭제`:'문제 삭제',html:`<p>${label?`${esc(label)} 풀이 문제 ${L.length}개`:`‘${esc(L[0].title||'이 문제')}’`}와 풀이 이력을 삭제합니다.${fromExam?' 기출 원문은 보관함에 그대로 남아 다시 풀이를 만들 수 있습니다.':''}</p>`,okLabel:'삭제',danger:true}))return null;
+  const cards=[...new Set(L.flatMap(q=>q.cards||[]))];
+  return pbSave(arr=>{for(let i=arr.length-1;i>=0;i--)if(set.has(arr[i].pid))arr.splice(i,1);},L.length>1?`풀이 문제 ${L.length}개를 삭제했습니다.`:'문제를 삭제했습니다.')?cards:null;}
+
+/* ---- 카드 선택 막대 ---- */
+function renderPickBar(){let bar=$('#pickBar');if(!bar){bar=document.createElement('div');bar.id='pickBar';bar.className='pick-bar';document.body.appendChild(bar);}
+  const ids=[...ui.pick].filter(id=>state.cards[id]).sort(cmpId);ui.pick=new Set(ids);
+  document.body.style.paddingBottom=ids.length&&ui.view==='main'?'110px':'';
+  if(!ids.length||ui.view!=='main'){bar.hidden=true;return;}bar.hidden=false;
+  const n=pbFor(ids).length;
+  bar.innerHTML=`<span class="pk-n">선택 <b>${ids.length}</b>개</span><span class="pk-names">${ids.map(id=>esc(eff(id).section)).join(' · ')}</span>
+    <button type="button" class="btn primary small" data-act="pick-gen">문제 만들기</button><button type="button" class="btn small" data-act="pick-solve" ${n?'':'disabled'}>문제 풀기 ${n}</button><button type="button" class="link-btn" data-act="pick-clear">선택 해제</button>`;}
+document.addEventListener('change',e=>{const c=e.target.closest&&e.target.closest('input[data-pick]');if(!c)return;const id=c.dataset.pick;c.checked?ui.pick.add(id):ui.pick.delete(id);renderPickBar();});
+/** 문제 화면에서 카드 고르기 */
+function openCardPicker(){
+  const sel=new Set(ui.pick);
+  const groups=[];const byCode={};allIds().forEach(id=>{const k=isEdu(id)?'EDU|'+chapterLabel(eff(id).chapter):idCode(id);(byCode[k]||(byCode[k]=[])).push(id);});
+  for(const [k,ids] of Object.entries(byCode))groups.push({label:k.startsWith('EDU|')?'교육학 · '+k.slice(4):subjectLabel(k),ids,edu:k.startsWith('EDU|')});
+  {const fe=ui.view==='probs'&&ui.pv.area!=='all'?ui.pv.area==='edu':ui.area==='edu';groups.sort((a,b)=>(a.edu===fe?0:1)-(b.edu===fe?0:1));}
+  const m=openModal({title:'출제할 카드 고르기',size:'wide',
+    body:`<p class="hint">카드 하나만 골라도 되고, 여러 개를 고르면 섞어서 출제할 수 있습니다.</p>${groups.map(g=>`<h3 class="st-h">${esc(g.label)}</h3><div class="cp-grid">${g.ids.map(id=>`<label class="cp"><input type="checkbox" data-cp="${esc(id)}" ${sel.has(id)?'checked':''}> <span><b>${esc(eff(id).section)}</b><span class="hint">${esc(id)} · 문제 ${pbFor([id]).length}</span></span></label>`).join('')}</div>`).join('')}<span class="pr-err" id="cpErr"></span>`,
+    foot:`<button class="btn" data-close>취소</button><button class="btn primary" id="cpGo">선택한 카드로 출제</button>`});
+  $('#cpGo',m.layer).onclick=()=>{const ids=$$('[data-cp]',m.layer).filter(x=>x.checked).map(x=>x.dataset.cp).sort(cmpId);
+    if(!ids.length){$('#cpErr',m.layer).textContent='카드를 1개 이상 고르세요.';return;}ui.pick=new Set(ids);closeModal(m);openGenerate(ids);};
+}
+
+/* ---- 기출 가져오기 ---- */
+function openExamImport(){
+  let plan=null;
+  const m=openModal({title:'기출 가져오기',size:'wide',
+    body:`<p class="hint" style="margin-top:0">기출 문제지를 AI가 문항별로 글로 옮기고 과목·카드로 분류한 JSON을 받아 기출 보관함에 넣습니다. 학년도별(또는 전공A/B별)로 한 번씩 하세요. 옮겨 적기 오류가 있을 수 있으니 미리보기의 '확인 필요' 메모를 꼭 보세요.</p>
+      <div class="ex-ways">
+        <div class="ex-way"><h3>방법 A · 앱에서 바로 (API 키 필요)</h3>
+          ${ai.key?`<div class="row"><label class="btn" for="exFile">PDF·이미지 고르기</label><input type="file" id="exFile" accept="application/pdf,image/*" hidden><span class="hint" id="exFileName"></span></div>
+            <div class="row" style="margin-top:8px"><button type="button" class="btn primary" id="exRun" disabled>AI로 분석</button><span class="hint" id="exRunMsg">파일은 20MB 이하</span></div>`
+          :'<p class="hint">설정(⚙) → AI 출제에 Gemini API 키를 넣으면 쓸 수 있습니다.</p>'}</div>
+        <div class="ex-way"><h3>방법 B · Gemini 채팅에서 분석한 결과 붙여넣기</h3>
+          <ol class="hint"><li>[분석 요청 복사]를 누릅니다(카드 목록이 함께 들어 있음).</li><li>Gemini 새 채팅에 붙여 넣고, 맨 위 [이번 문제지] 줄을 채운 뒤 문제지 PDF를 첨부합니다.</li><li>6문항씩 나오면 '다음'을 보내 끝까지 받고, 받은 배열을 모두 아래에 붙여 넣은 뒤 [검증하기] (여러 배열은 자동으로 합칩니다).</li></ol>
+          <div class="row"><button type="button" class="btn" id="exCopy">분석 요청 복사</button><span class="hint" id="exCopyMsg"></span></div>
+          <details class="pr-req"><summary>분석 요청 보기</summary><pre id="exPrompt"></pre></details></div>
+      </div>
+      <div class="row" style="margin-top:10px"><label class="btn" for="exJsonFile">JSON 파일 고르기 (여러 개 가능)</label><input type="file" id="exJsonFile" accept=".json,.txt,application/json,text/plain" multiple hidden><span class="hint" id="exJsonName">또는 아래 칸에 파일을 끌어다 놓기</span></div>
+      <div class="field" style="margin-top:6px"><label for="exText">기출 JSON</label><textarea id="exText" class="code" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder='[ { "year": 2025, "session": "전공A", "no": 5, ... } ]'></textarea>
+        <div class="row" style="margin-top:6px"><button type="button" class="btn" id="exValidate">검증하기</button></div></div>
+      <div id="exOut"></div>`,
+    foot:`<button class="btn" data-close>닫기</button><button class="btn primary" id="exSave" hidden>보관함에 저장</button>`});
+  const L=m.layer;$('#exPrompt',L).textContent=examPrompt('chat');
+  let fileData=null;
+  const validate=()=>{const p=parseExamText($('#exText',L).value);const out=$('#exOut',L);$('#exSave',L).hidden=true;plan=null;
+    if(p.errors){out.innerHTML=errorListHTML(p.errors);return;}
+    const v=validateExams(p.value);if(v.errors.length){out.innerHTML=errorListHTML(v.errors)+warnListHTML(v.warnings);return;}
+    const ex=exAll();const key=exKey;const map=new Map(ex.map(x=>[key(x),x]));
+    const news=v.items.filter(x=>!map.has(key(x))),upd=v.items.filter(x=>map.has(key(x)));
+    const bySub={};v.items.forEach(x=>{bySub[x.subject]=(bySub[x.subject]||0)+1;});
+    plan={items:v.items};
+    out.innerHTML=`<div class="box-ok"><h3>검증 통과 · ${v.items.length}문항${p.parts>1?` (배열 ${p.parts}개를 합침)`:''}</h3>신규 ${news.length} · 갱신 ${upd.length} (같은 학년도·시험·번호는 새 내용으로 바꿈)<br>
+      과목별: ${Object.entries(bySub).sort((a,b)=>SUBJECT_ORDER.indexOf(a[0])-SUBJECT_ORDER.indexOf(b[0])).map(([c,n])=>`${esc(SUBJECT_NAME[c])} ${n}`).join(' · ')}</div>
+      ${warnListHTML(v.warnings)}
+      <ul class="pb-list">${v.items.slice(0,60).map(x=>`<li class="ex-prev"><span class="pb-tags"><b>${esc(exLabel(x))}</b> <span class="hint">${x.points}점 · ${esc(x.type)}</span> <span class="badge tag">${esc(SUBJECT_NAME[x.subject])}</span>${x.subject==='EDU'?eduAreaBadges(x.areas||[]):''}${x.cards.map(c=>`<span class="badge tag">${esc(c)}</span>`).join('')}${x.check?'<span class="badge pb-warn">확인 필요</span>':''}</span>
+        <span>${esc(x.title)}</span><details><summary>원문 보기</summary><pre class="pb-q">${esc(x.text)}</pre>${x.figure?`<p class="hint">그림: ${esc(x.figure)}</p>`:''}${x.check?`<p class="hint">확인 필요: ${esc(x.check)}</p>`:''}</details></li>`).join('')}</ul>${v.items.length>60?`<p class="hint">외 ${v.items.length-60}문항</p>`:''}`;
+    $('#exSave',L).hidden=false;};
+  L.addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b||b.disabled)return;
+    if(b.id==='exCopy')copyOrSelect(examPrompt('chat'),$('details.pr-req',L),$('#exCopyMsg',L));
+    if(b.id==='exValidate')validate();
+    if(b.id==='exRun'&&fileData){b.disabled=true;const msg=$('#exRunMsg',L);const t0=Date.now();const tick=setInterval(()=>{msg.textContent=`분석 중… ${Math.round((Date.now()-t0)/1000)}초 (문제지 한 부는 1~3분)`;},1000);
+      try{const r=await geminiCall([{inlineData:{mimeType:fileData.type,data:fileData.b64}},{text:examPrompt('api')}],{json:true});
+        $('#exText',L).value=r.text.trim();msg.textContent=r.truncated?'출력이 길어 중간에 끊겼습니다. 전공A/B를 나눈 파일로 다시 하거나, 받은 부분만 먼저 저장하세요.':`완료 · ${Math.round((Date.now()-t0)/1000)}초`;validate();}
+      catch(e){msg.textContent=e.message;}finally{clearInterval(tick);b.disabled=false;}}
+    if(b.id==='exSave'&&plan){const now=new Date().toISOString();const key=exKey;
+      const ok=commit(d=>{if(!Array.isArray(d.exams))d.exams=[];const map=new Map(d.exams.map(x=>[key(x),x]));
+        plan.items.forEach((x,i)=>{const old=map.get(key(x));if(old)Object.assign(old,x,{updatedAt:now});else d.exams.push(Object.assign({eid:'x'+Date.now().toString(36)+i+Math.random().toString(36).slice(2,5),addedAt:now},x));});},{render:false,msg:`기출 ${plan.items.length}문항을 보관함에 저장했습니다.`});
+      if(ok){closeModal(m);if(ui.view==='probs'){ui.pv.tab='exams';renderProblemsView();}}}
+  });
+  wireFileDrop(L,{input:$('#exJsonFile',L),area:$('#exText',L),nameEl:$('#exJsonName',L),after:validate});
+  const f=$('#exFile',L);if(f)f.addEventListener('change',e=>{const file=e.target.files[0];if(!file)return;
+    if(file.size>20*1024*1024){$('#exFileName',L).textContent='20MB를 넘습니다. 나눠서 넣으세요.';return;}
+    const rd=new FileReader();rd.onload=()=>{fileData={type:file.type||'application/pdf',b64:String(rd.result).split(',')[1]};$('#exFileName',L).textContent=file.name;$('#exRun',L).disabled=false;};rd.readAsDataURL(file);});
+}
+/** 기출 한 문항 보기 + AI 풀이 만들기 */
+function openExam(eid){
+  const x=exById(eid);if(!x)return;const sol=pbAll().filter(q=>q.exam===eid);
+  let parsed=[];const m=openModal({title:exLabel(x),size:'wide',
+    body:`<p class="pb-tags"><span class="badge tag">${esc(SUBJECT_NAME[x.subject])}</span>${x.subject==='EDU'?eduAreaBadges(exEduAreas(x)):''}<span class="hint">${x.points}점 · ${esc(x.type)} · 보관 ${esc(fmtDay(x.addedAt))}</span>${examCardIds(x).map(c=>`<button type="button" class="badge tag ex-link" data-act="goto-day-card" data-id="${esc(c)}" title="${esc(eff(c).section)} 카드로 이동">${esc(c)}</button>`).join('')}</p>
+      <h3 style="margin:4px 0 8px">${esc(x.title||'')}</h3><pre class="pb-q">${esc(x.text)}</pre>${x.figure?`<p class="hint">그림: ${esc(x.figure)}</p>`:''}${x.check?`<p class="pr-hint warn">옮겨 적기 확인 필요: ${esc(x.check)}</p>`:''}
+      <h3 class="st-h">풀이 문제 ${sol.length}개</h3>${sol.length?`<ul class="pb-list">${sol.map(pbItemHTML).join('')}</ul><div class="row" style="margin-top:8px"><button type="button" class="btn primary" id="xSolve">이 기출 풀기</button><button type="button" class="link-btn danger" id="xDelSol">풀이 모두 삭제 후 다시 만들기</button></div>`:'<p class="hint">아직 정답·풀이가 없습니다. 공식 정답이 없으니 AI로 풀고 검증 등급을 붙여 저장합니다.</p>'}
+      <div class="gen-run" style="margin-top:12px">${ai.key?'<div class="row"><button type="button" class="btn" id="xRun">AI 정답·풀이 만들기</button><span class="hint" id="xMsg"></span></div><p class="hint" style="margin:8px 0 4px">또는 다른 곳에서 만든 풀이를 붙여 넣기:</p>':''}
+        <div class="row"><button type="button" class="btn" id="xCopy">풀이 요청 복사</button><span class="hint" id="${ai.key?'xCopyMsg':'xMsg'}">AI 새 채팅에 붙여 넣고 답 전체를 아래에 붙여 넣으세요.</span></div><textarea id="xPaste" rows="3" style="margin-top:6px" placeholder="AI 답 전체 ('=== 문제 1 ===' 블록)"></textarea><div class="row" style="margin-top:6px"><button type="button" class="btn" id="xParse">읽어 보기</button><button type="button" class="link-btn" id="xBatch">여러 기출 풀이 한 번에 넣기</button></div>
+        <details class="pr-req"><summary>풀이 요청 보기</summary><pre>${esc(examSolvePrompt(x))}</pre></details><span class="pr-err" id="xErr"></span><div id="xOut"></div></div>
+      <div class="danger-zone" style="margin-top:12px"><button type="button" class="link-btn danger" id="xDel">보관함에서 삭제</button></div>`,
+    foot:`<button class="btn" data-close>닫기</button>`});
+  const L=m.layer;const ids=examCardIds(x);
+  const accept=(text,src,ran)=>{const P=pbParse(text,ids);if(!P.length){$('#xErr',L).textContent="'=== 문제 1 ===' 블록을 찾지 못했습니다.";return;}
+    if(src==='api'&&ran===false)P.forEach(q=>{if(q.grade==='실행 검증')q.grade='교차 확인 필요';});
+    parsed=P.map(q=>Object.assign(q,{src}));$('#xErr',L).textContent='';
+    $('#xOut',L).innerHTML=`<div class="box-ok"><h3>풀이 ${P.length}개</h3><ul class="gen-list">${P.map(q=>`<li><span class="badge ${pbNeedsCheck(q)?'pb-warn':'pb-ok'}">${esc(q.grade)}</span> <b>${esc(q.title)}</b> — ${esc(q.answer)}</li>`).join('')}</ul><div class="row" style="margin-top:8px"><button type="button" class="btn primary" id="xSave">저장</button></div></div>`;};
+  L.addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b||b.disabled)return;
+    if(b.dataset.pqdel||b.id==='xDelSol'){const c=await pbDeleteAsk(b.dataset.pqdel?[b.dataset.pqdel]:sol.map(q=>q.pid),b.dataset.pqdel?'':exLabel(x)+'의');if(c){closeModal(m);afterProblemChange(c);openExam(eid);}return;}
+    if(b.dataset.pq){closeModal(m);openSolve(ids,{pids:[b.dataset.pq],start:true,title:exLabel(x)});return;}
+    if(b.id==='xSolve'){closeModal(m);openSolve(ids,{pids:sol.map(q=>q.pid),start:true,title:exLabel(x)});}
+    if(b.id==='xCopy')copyOrSelect(examSolvePrompt(x),$('details.pr-req',L),$('#xCopyMsg',L)||$('#xMsg',L));
+    if(b.id==='xBatch'){closeModal(m);openSolBatch();return;}
+    if(b.id==='xParse')accept($('#xPaste',L).value,'paste',null);
+    if(b.id==='xRun'){b.disabled=true;const msg=$('#xMsg',L);msg.textContent='푸는 중…';try{const r=await geminiCall([{text:examSolvePrompt(x)}],{code:true});accept(r.text,'api',r.ran);msg.textContent=r.ran?'코드 실행 확인됨':'';}catch(e){$('#xErr',L).textContent=e.message;msg.textContent='';}finally{b.disabled=false;}}
+    if(b.id==='xSave'){const now=new Date().toISOString();const pids=[];
+      if(pbSave(arr=>parsed.forEach((q,i)=>{const pid='q'+Date.now().toString(36)+i+Math.random().toString(36).slice(2,5);pids.push(pid);arr.push({pid,cards:q.cards,format:'past',exam:eid,title:`${x.year} ${x.session} ${x.no}번 · ${q.title}`,question:q.question,answer:q.answer,explain:q.explain,grade:q.grade,context:x.text,source:q.src,createdAt:now,attempts:[]});}),`풀이 ${parsed.length}개를 저장했습니다.`)){
+        closeModal(m);afterProblemChange(ids);openSolve(ids,{pids,start:true,title:exLabel(x)});}}
+    if(b.id==='xDel'){if(!await confirmDialog({title:'기출 삭제',html:`<p>${esc(exLabel(x))}를 보관함에서 삭제합니다. 이 기출로 만든 풀이 문제는 남습니다.</p>`,okLabel:'삭제',danger:true}))return;
+      if(commit(d=>{d.exams=(d.exams||[]).filter(y=>y.eid!==eid);},{render:false,msg:'기출을 삭제했습니다.'})){closeModal(m);if(ui.view==='probs')renderProblemsView();}}
+  });
+}
+
+/* ---- 풀이 일괄 가져오기 ----
+ * 형식: 각 기출 풀이 앞에 '기출: 2021|전공B|본시험|3' 줄(회차 생략 시 본시험). 그 아래 '=== 문제 N ===' 블록들.
+ * 표지 줄(기출:) 밖의 글(요약표, ##### 머리줄 등)은 무시한다. */
+const SOL_MARK_RE=/^[ \t]*기출[ \t]*[:：][ \t]*(\d{4})[ \t]*\|[ \t]*(전공[ \t]*[AB]|교육학)[ \t]*\|[ \t]*(?:(본시험|추가시험)[ \t]*\|[ \t]*)?(\d+)[ \t]*(?:번)?[ \t]*$/gm;
+/** 글 안의 JSON 배열을 모두 찾아 {start,end,value}로 돌려준다(따옴표 안의 괄호는 무시). */
+function scanJsonArrays(t){const out=[];let i=0;
+  while(i<t.length){const st=t.indexOf('[',i);if(st<0)break;let depth=0,inStr=false,es=false,end=-1;
+    for(let k=st;k<t.length;k++){const c=t[k];
+      if(inStr){if(es)es=false;else if(c==='\\')es=true;else if(c==='"')inStr=false;continue;}
+      if(c==='"')inStr=true;else if(c==='['||c==='{')depth++;else if(c===']'||c==='}'){depth--;if(depth===0){end=k;break;}}}
+    if(end<0){i=st+1;continue;}
+    try{const v=JSON.parse(t.slice(st,end+1));if(Array.isArray(v)){out.push({start:st,end:end+1,value:v});i=end+1;continue;}}catch(_){}
+    i=st+1;}
+  return out;}
+/** 파일 여러 개(.txt·.json)를 읽어 글로 합친다. 5MB 넘는 파일은 건너뜀. */
+function readTextFiles(files){return Promise.all([...files].map(f=>new Promise(res=>{
+  if(f.size>5*1024*1024){res({name:f.name,error:'5MB 초과'});return;}
+  const rd=new FileReader();rd.onload=()=>res({name:f.name,text:String(rd.result).replace(/^﻿/,'')});rd.onerror=()=>res({name:f.name,error:'읽기 실패'});rd.readAsText(f,'utf-8');})));}
+/** 파일 고르기·끌어다 놓기를 textarea에 연결. after(이름 목록)로 다음 동작. */
+function wireFileDrop(L,{input,area,nameEl,after}){
+  const load=async files=>{if(!files||!files.length)return;const R=await readTextFiles(files);const ok=R.filter(r=>r.text!=null);
+    area.value=ok.map(r=>r.text.trim()).join('\n\n');
+    nameEl.textContent=R.map(r=>r.error?`${r.name}(${r.error})`:r.name).join(', ');if(ok.length)after();};
+  input.addEventListener('change',e=>{load(e.target.files);e.target.value='';});
+  ['dragenter','dragover'].forEach(k=>area.addEventListener(k,e=>{e.preventDefault();area.classList.add('drop-on');}));
+  ['dragleave','drop'].forEach(k=>area.addEventListener(k,()=>area.classList.remove('drop-on')));
+  area.addEventListener('drop',e=>{e.preventDefault();load(e.dataTransfer&&e.dataTransfer.files);});}
+function solItemFromJson(o){const g=PB_GRADES.find(k=>k.replace(/\s/g,'')===String(o.grade||'').replace(/\s/g,''))||'교차 확인 필요';
+  const cards=Array.isArray(o.cards)?o.cards.map(String):String(o.cards||'').split(/[,\s·]+/).filter(Boolean);
+  return {title:String(o.title||'').trim(),cards,grade:g,question:String(o.question||'').trim(),answer:String(o.answer||'').trim(),explain:String(o.explain||'').trim()};}
+/** 풀이 일괄 읽기: ① 표지 줄 '기출: 2021|전공B|본시험|3' + 블록 글 ② JSON [{exam:'2021|전공B|본시험|3', problems:[{title,cards,grade,question,answer,explain}]}] (둘이 섞여도 됨) */
+function solBatchParse(text){
+  let t=String(text||'').replace(/^﻿/,'').replace(/\r\n?/g,'\n');const raws=[];
+  // ② JSON 묶음: problems 배열을 가진 객체 배열만 풀이로 보고 글에서 떼어 냄
+  const js=(/"problems"\s*:/.test(t)?scanJsonArrays(t):[]).filter(a=>a.value.length&&a.value.every(o=>isPlainObj(o)&&Array.isArray(o.problems)));
+  for(let i=js.length-1;i>=0;i--){const a=js[i];t=t.slice(0,a.start)+'\n'+t.slice(a.end);}
+  js.forEach(a=>a.value.forEach(o=>{let y,s,r,no;
+    if(typeof o.exam==='string'){const p=o.exam.split('|').map(x=>x.trim());if(p.length===3)p.splice(2,0,'본시험');[y,s,r,no]=p;}else{y=o.year;s=o.session;r=o.round;no=o.no;}
+    const items=o.problems.map(x=>isPlainObj(x)?solItemFromJson(x):{});
+    raws.push({y:Number(y),s:String(s||'').replace(/\s/g,''),r:String(r||'본시험').replace(/\s/g,'')||'본시험',no:Number(String(no).replace(/번$/,'')),json:items,raw:items.length});}));
+  // ① 표지 줄 + 블록 글
+  const marks=[];let m;SOL_MARK_RE.lastIndex=0;
+  while((m=SOL_MARK_RE.exec(t)))marks.push({y:+m[1],s:m[2].replace(/\s/g,''),r:m[3]||'본시험',no:+m[4],start:m.index,end:SOL_MARK_RE.lastIndex});
+  marks.forEach((k,i)=>{const body=t.slice(k.end,i+1<marks.length?marks[i+1].start:t.length);raws.push(Object.assign(k,{body,raw:(body.match(/===\s*문제\s*\d+\s*===/g)||[]).length}));});
+  const seen=new Set();
+  return raws.map(k=>{const key=`${k.y}|${k.s}|${k.r}|${k.no}`;const x=exAll().find(e=>exKey(e)===key)||null;
+    const ids=x?(x.cards||[]).filter(c=>state.cards[c]):[];
+    const blocks=k.json?k.json.filter(q=>q.question&&q.answer).map(q=>{let cs=q.cards.filter(c=>ids.includes(c));if(!cs.length)cs=ids.slice();return Object.assign(q,{cards:cs});}):pbParse(k.body,ids);
+    const dup=seen.has(key);seen.add(key);
+    return {key,label:`${k.y}학년도 ${k.s}${k.r==='추가시험'?' 추가시험':''} ${k.no}번`,exam:x,blocks,raw:k.raw,dup,old:x?pbAll().filter(q=>q.exam===x.eid):[]};});}
+function openSolBatch(){
+  let groups=[];
+  const m=openModal({title:'풀이 일괄 가져오기',size:'wide',
+    body:`<p class="hint" style="margin-top:0">여러 기출의 풀이를 한 번에 저장합니다. 기출 원문이 보관함에 먼저 있어야 합니다.</p>
+      <ul class="hint" style="margin:0 0 8px"><li><b>글(.txt)</b>: 기출마다 풀이 블록 위에 <code>기출: 2021|전공B|본시험|3</code> 줄(회차 생략 시 본시험). 이 줄 밖의 글(요약표, ##### 머리줄 등)은 무시합니다.</li>
+        <li><b>JSON(.json)</b>: <code>[{"exam":"2021|전공B|본시험|3","problems":[{"title","cards","grade","question","answer","explain"}]}]</code></li></ul>
+      <div class="row"><label class="btn" for="sbFile">파일 고르기 (.txt·.json, 여러 개 가능)</label><input type="file" id="sbFile" accept=".txt,.json,text/plain,application/json" multiple hidden><span class="hint" id="sbFileName">또는 아래 칸에 파일을 끌어다 놓기</span></div>
+      <div class="field" style="margin-top:8px"><label for="sbText">풀이 붙여넣기</label><textarea id="sbText" class="code" rows="8" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="기출: 2021|전공B|본시험|1&#10;=== 문제 1 ===&#10;제목: …&#10;…&#10;=== 끝 ==="></textarea>
+        <div class="row" style="margin-top:6px"><button type="button" class="btn" id="sbRead">읽어 보기</button></div></div>
+      <div id="sbOut"></div>`,
+    foot:`<button class="btn" data-close>닫기</button><button class="btn primary" id="sbSave" hidden>저장</button>`});
+  const L=m.layer;
+  const read=()=>{groups=solBatchParse($('#sbText',L).value);const out=$('#sbOut',L);$('#sbSave',L).hidden=true;
+    if(!groups.length){out.innerHTML=errorListHTML([{where:'형식',msg:"'기출: 2021|전공B|본시험|3' 줄이나 풀이 JSON 배열을 찾지 못했습니다. 한 기출만 넣을 때는 기출 창의 붙여넣기 칸을 쓰세요."}],'읽지 못했습니다');return;}
+    const ok=groups.filter(g=>g.exam&&g.blocks.length&&!g.dup);
+    const errs=[],warns=[];
+    groups.forEach(g=>{if(g.dup)errs.push({where:g.label,msg:'같은 기출이 두 번 들어 있습니다. 뒤의 것은 건너뜁니다.'});
+      else if(!g.exam)errs.push({where:g.label,msg:'기출 보관함에 이 기출이 없습니다. 기출 원문을 먼저 가져오세요. 이 기출은 건너뜁니다.'});
+      else if(!g.blocks.length)errs.push({where:g.label,msg:"'=== 문제 N ===' 블록이 없거나 [문제]·[정답]이 비어 있습니다. 건너뜁니다."});
+      else if(g.blocks.length<g.raw)warns.push({where:g.label,msg:`블록 ${g.raw}개 중 ${g.raw-g.blocks.length}개는 [문제]나 [정답]이 비어 있어 뺐습니다.`});});
+    const oldN=ok.reduce((s,g)=>s+g.old.length,0),oldTried=ok.reduce((s,g)=>s+g.old.filter(q=>q.attempts&&q.attempts.length).length,0);
+    const total=ok.reduce((s,g)=>s+g.blocks.length,0);
+    const gc={};ok.forEach(g=>g.blocks.forEach(q=>{gc[q.grade]=(gc[q.grade]||0)+1;}));
+    out.innerHTML=(ok.length?`<div class="box-ok"><h3>저장할 기출 ${ok.length}개 · 풀이 ${total}개</h3>${PB_GRADES.filter(k=>gc[k]).map(k=>`${esc(k)} ${gc[k]}`).join(' · ')}
+      ${oldN?`<fieldset class="sb-mode" style="border:0;padding:0;margin:8px 0 0"><legend class="hint">이미 풀이가 있는 기출 ${ok.filter(g=>g.old.length).length}개 (풀이 ${oldN}개${oldTried?`, 그중 ${oldTried}개는 푼 기록 있음`:''})</legend>
+        <label style="display:block"><input type="radio" name="sbMode" value="replace" checked> 새 풀이로 바꾸기 — 기존 풀이를 지우고 저장. 제목이 같은 풀이는 푼 기록을 이어받음</label>
+        <label style="display:block"><input type="radio" name="sbMode" value="append"> 기존 풀이 뒤에 덧붙이기</label></fieldset>`:''}</div>`:'')
+      +(errs.length?errorListHTML(errs,'건너뛰는 기출'):'')+warnListHTML(warns)
+      +`<ul class="pb-list">${groups.map(g=>`<li class="ex-prev"><span class="pb-tags"><b>${esc(g.label)}</b>${g.exam&&!g.dup&&g.blocks.length?`<span class="hint">풀이 ${g.blocks.length}개${g.old.length?` · 기존 ${g.old.length}개`:''}</span>`:'<span class="badge pb-warn">건너뜀</span>'}${g.exam?`<span class="hint">${esc(g.exam.title||'')}</span>`:''}</span>
+        ${g.blocks.length?`<details><summary>블록 보기</summary><ul class="gen-list">${g.blocks.map(q=>`<li><span class="badge ${pbNeedsCheck(q)?'pb-warn':'pb-ok'}">${esc(q.grade)}</span> <b>${esc(q.title)}</b> — ${esc(q.answer.length>120?q.answer.slice(0,120)+'…':q.answer)}</li>`).join('')}</ul></details>`:''}</li>`).join('')}</ul>`;
+    $('#sbSave',L).hidden=!ok.length;};
+  L.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||b.disabled)return;
+    if(b.id==='sbRead')read();
+    if(b.id==='sbSave'){const ok=groups.filter(g=>g.exam&&g.blocks.length&&!g.dup);if(!ok.length)return;
+      const mode=(L.querySelector('input[name="sbMode"]:checked')||{}).value||'replace';const now=new Date().toISOString();let n=0;const cards=new Set();
+      const saved=pbSave(arr=>{ok.forEach((g,gi)=>{const x=g.exam;let carry=new Map();
+        if(mode==='replace'){for(let i=arr.length-1;i>=0;i--)if(arr[i].exam===x.eid){const o=arr[i];(o.cards||[]).forEach(c=>cards.add(c));if(o.attempts&&o.attempts.length&&!carry.has(o.title))carry.set(o.title,o.attempts);arr.splice(i,1);}}
+        g.blocks.forEach((q,i)=>{const title=`${x.year} ${x.session} ${x.no}번 · ${q.title}`;q.cards.forEach(c=>cards.add(c));n++;
+          arr.push({pid:'q'+Date.now().toString(36)+gi+'_'+i+Math.random().toString(36).slice(2,5),cards:q.cards,format:'past',exam:x.eid,title,question:q.question,answer:q.answer,explain:q.explain,grade:q.grade,context:x.text,source:'paste',createdAt:now,attempts:carry.has(title)?carry.get(title).slice():[]});});});},
+        `기출 ${ok.length}개의 풀이 ${n}개를 저장했습니다.`);
+      if(saved){closeModal(m);afterProblemChange([...cards]);if(ui.view==='probs'){ui.pv.tab='exams';renderProblemsView();}}}
+  });
+  wireFileDrop(L,{input:$('#sbFile',L),area:$('#sbText',L),nameEl:$('#sbFileName',L),after:read});
+}
+
+/* ---- 문제 화면 ---- */
+function setView(v){ui.view=v;flushMemos();
+  $$('main > .intro, main > .dashboard, main > .daily, main > .units').forEach(el=>el.hidden=v!=='main');
+  $('#pbView').hidden=v!=='probs';$('#planView').hidden=v!=='plan';
+  const b=$('#viewBtn');if(b){b.textContent=v==='probs'?'← 학습 화면':'문제';b.setAttribute('aria-pressed',String(v==='probs'));}
+  const pb=$('#planBtn');if(pb){pb.textContent=v==='plan'?'← 학습 화면':'계획';pb.setAttribute('aria-pressed',String(v==='plan'));}
+  if(v==='probs')renderProblemsView();if(v==='plan')renderPlanView();renderPickBar();window.scrollTo({top:0});}
+function pvFiltered(){const f=ui.pv;const q=f.q.trim().toLowerCase();const A=f.area;
+  const L0=pbAll().filter(p=>{const l=pbLast(p);if(!pbInArea(p,A))return false;
+    if(f.sub==='LINK'||f.eduSub==='LINK'){if(!pbLinked(p))return false;}
+    else if(A==='edu'){if(f.eduSub&&!pbEduAreas(p).includes(f.eduSub))return false;}
+    else if(f.sub&&!pbSubjects(p).includes(f.sub))return false;
+    if(f.fmt&&p.format!==f.fmt)return false;
+    if(f.status==='new'&&l)return false;if(f.status==='wrong'&&!(l&&l.result!=='맞음'))return false;if(f.status==='ok'&&!(l&&l.result==='맞음'))return false;if(f.status==='check'&&!pbNeedsCheck(p))return false;
+    if(q&&![p.title,p.question,(p.cards||[]).join(' ')].join('\n').toLowerCase().includes(q))return false;return true;})
+    ;return pvSort(L0);}
+/** 풀이 문제 정렬. yearDesc/yearAsc: 기출 풀이를 학년도 → 전공A·전공B·교육학 → 본시험·추가시험 → 번호 → 블록 순서로(AI 출제 문제는 그 뒤에 최근 추가 순).
+ *  recent: 최근 추가 순(같은 시각이면 저장된 순서). lastTry: 최근 푼 순(안 푼 문제는 뒤). */
+const PV_SORTS=[['yearDesc','최신 학년도부터'],['yearAsc','오래된 학년도부터'],['recent','최근 추가 순'],['lastTry','최근 푼 순']];
+function pvSort(L){const k=ui.pv.sort||'yearDesc';const idx=new Map(pbAll().map((p,i)=>[p.pid,i]));
+  const ex=new Map(exAll().map(x=>[x.eid,x]));const ses={'전공A':0,'전공B':1,'교육학':2};
+  const ek=p=>{const x=p.format==='past'&&ex.get(p.exam);return x?[x.year,ses[x.session]??9,x.round==='본시험'?0:1,x.no]:null;};
+  const byIdx=(a,b)=>idx.get(a.pid)-idx.get(b.pid);
+  const byNew=(a,b)=>(b.createdAt||'').localeCompare(a.createdAt||'')||byIdx(a,b);
+  if(k==='recent')return L.sort(byNew);
+  if(k==='lastTry'){const lt=p=>{const l=pbLast(p);return l&&l.date||'';};return L.sort((a,b)=>lt(b).localeCompare(lt(a))||byNew(a,b));}
+  const dir=k==='yearAsc'?1:-1;
+  return L.sort((a,b)=>{const A=ek(a),B=ek(b);if(!A||!B)return A?-1:B?1:byNew(a,b);
+    if(A[0]!==B[0])return dir*(A[0]-B[0]);for(let i=1;i<4;i++)if(A[i]!==B[i])return A[i]-B[i];return byIdx(a,b);});}
+function renderProblemsView(){const host=$('#pbView');if(!host||ui.view!=='probs')return;
+  const f=ui.pv,A=f.area,isE=A==='edu',isAll=A==='all';const AL=Object.fromEntries(PV_AREAS);
+  const all=pbAll().filter(p=>pbInArea(p,A));const exs=exAll().filter(x=>A==='all'||exArea(x)===A);const s=pbStats(all);
+  const tile=(label,val,sub)=>`<div class="pv-tile"><span>${label}</span><b>${val}</b><em>${sub}</em></div>`;
+  const row=(label,L,ne)=>{const t=pbStats(L);return `<tr><td>${esc(label)}</td><td class="num">${L.length}</td><td class="num">${t.solved}</td><td>${t.acc==null?'—':`<span class="acc-bar"><i style="width:${t.acc}%"></i></span> ${t.acc}%`}</td><td class="num">${t.wrongEver-t.fixed}</td><td class="num">${ne}</td></tr>`;};
+  let rows='';
+  if(isE){rows=EDU_AREA_LIST.map(([n,l])=>row(`${n}. ${l}`,all.filter(p=>pbEduAreas(p).includes(n)),exs.filter(x=>exEduAreas(x).includes(n)).length)).join('');
+    const nP=all.filter(p=>!pbEduAreas(p).length),nX=exs.filter(x=>!exEduAreas(x).length).length;if(nP.length||nX)rows+=row('영역 미지정',nP,nX);}
+  else{const majors=SUBJECT_ORDER.filter(c=>isAll||c!=='EDU');
+    rows=majors.filter(c=>all.some(p=>pbSubjects(p).includes(c))||exs.some(x=>x.subject===c)).map(c=>row(SUBJECT_NAME[c],all.filter(p=>pbSubjects(p).includes(c)),exs.filter(x=>x.subject===c).length)).join('');}
+  const cardAcc=(isAll?allIds():areaIds(A)).map(id=>{const L=pbFor([id]);const t=pbStats(L);return {id,t};}).filter(x=>x.t.solved-x.t.unsure>=2&&x.t.acc<60).sort((a,b)=>a.t.acc-b.t.acc).slice(0,6);
+  const subSel=isE
+    ?`<label class="select"><select id="pvEduSub" aria-label="교육학 영역"><option value="">영역 전체</option><option value="LINK" ${f.eduSub==='LINK'?'selected':''}>연계 문제만 (전공+교육학)</option>${EDU_AREA_LIST.map(([n,l])=>`<option value="${n}" ${f.eduSub===n?'selected':''}>${n}. ${esc(l)}</option>`).join('')}</select></label>`
+    :`<label class="select"><select id="pvSub" aria-label="과목"><option value="">과목 전체</option><option value="LINK" ${f.sub==='LINK'?'selected':''}>연계 문제만 (전공+교육학)</option>${SUBJECT_ORDER.filter(c=>isAll||c!=='EDU').map(c=>`<option value="${c}" ${f.sub===c?'selected':''}>${esc(SUBJECT_NAME[c])}</option>`).join('')}</select></label>`;
+  let body='';
+  if(f.tab==='probs'){const list=pvFiltered();const wrongN=all.filter(p=>{const l=pbLast(p);return l&&l.result!=='맞음';}).length;
+    body=`<div class="filters pv-filters">
+      <label class="search"><input id="pvQ" type="search" placeholder="제목·문제·카드 검색" value="${esc(f.q)}" aria-label="문제 검색"></label>
+      ${subSel}
+      <label class="select"><select id="pvFmt" aria-label="형식"><option value="">형식 전체</option>${Object.entries(FMT_LABEL).map(([k,l])=>`<option value="${k}" ${f.fmt===k?'selected':''}>${l}</option>`).join('')}</select></label>
+      <label class="select"><select id="pvStatus" aria-label="상태"><option value="">상태 전체</option>${[['new','안 푼 문제'],['wrong','틀린 문제'],['ok','맞힌 문제'],['check','확인 필요']].map(([k,l])=>`<option value="${k}" ${f.status===k?'selected':''}>${l}</option>`).join('')}</select></label>
+      <label class="select"><select id="pvSort" aria-label="정렬">${PV_SORTS.map(([k,l])=>`<option value="${k}" ${(f.sort||'yearDesc')===k?'selected':''}>${l}</option>`).join('')}</select></label>
+    </div>
+    <div class="row" style="margin-bottom:10px"><span class="hint">${list.length}문제 표시 · ${AL[A]} ${all.length} (기출 풀이 ${all.filter(p=>p.format==='past').length} · AI 출제 ${all.filter(p=>p.format!=='past').length})${all.some(pbLinked)?` · 연계 ${all.filter(pbLinked).length}`:''}</span><button type="button" class="btn primary small" data-act="pv-solve" ${list.length?'':'disabled'}>보이는 문제 순서대로 풀기</button><button type="button" class="btn small" data-act="pv-wrong" ${wrongN?'':'disabled'}>오답만 모아 풀기</button></div>
+    ${all.length?(list.length?`<ul class="pb-list">${list.map(pbItemHTML).join('')}</ul>`:'<p class="dd-empty">조건에 맞는 문제가 없습니다.</p>'):`<div class="empty"><p>아직 ${isAll?'':AL[A]+' '}문제가 없습니다. 카드를 골라 출제하거나, 기출을 가져와 풀이를 만들어 보세요.</p></div>`}`;}
+  else{const years=[...new Set(exs.map(x=>x.year))].sort((a,b)=>b-a);
+    const list=exs.filter(x=>(isE?(!f.exEdu||exEduAreas(x).includes(f.exEdu)):(!f.exSub||x.subject===f.exSub))&&(!f.exYear||String(x.year)===f.exYear))
+      .sort((a,b)=>b.year-a.year||a.session.localeCompare(b.session)||(a.round===b.round?0:a.round==='본시험'?-1:1)||a.no-b.no);
+    const exSel=isE
+      ?`<label class="select"><select id="pvExEdu" aria-label="교육학 영역"><option value="">영역 전체</option>${EDU_AREA_LIST.map(([n,l])=>`<option value="${n}" ${f.exEdu===n?'selected':''}>${n}. ${esc(l)} (${exs.filter(x=>exEduAreas(x).includes(n)).length})</option>`).join('')}</select></label>`
+      :`<label class="select"><select id="pvExSub" aria-label="과목"><option value="">과목 전체</option>${SUBJECT_ORDER.filter(c=>isAll||c!=='EDU').map(c=>`<option value="${c}" ${f.exSub===c?'selected':''}>${esc(SUBJECT_NAME[c])} (${exs.filter(x=>x.subject===c).length})</option>`).join('')}</select></label>`;
+    body=`<div class="filters pv-filters">
+      ${exSel}
+      <label class="select"><select id="pvExYear" aria-label="학년도"><option value="">학년도 전체</option>${years.map(y=>`<option value="${y}" ${f.exYear===String(y)?'selected':''}>${y}학년도</option>`).join('')}</select></label>
+      <button type="button" class="btn" data-act="exam-import">＋ 기출 가져오기</button><button type="button" class="btn" data-act="sol-import" ${exs.length?'':'disabled'}>풀이 일괄 가져오기</button></div>
+    ${list.length?`<p class="hint" style="margin:0 0 8px">${list.length}문항 표시 · ${AL[A]} 기출 ${exs.length}</p><ul class="pb-list">${list.map(x=>{const n=pbAll().filter(q=>q.exam===x.eid).length;return `<li><button type="button" class="pb-item" data-act="exam-open" data-eid="${x.eid}">
+      <span class="pb-tags"><b>${esc(exLabel(x))}</b><span class="hint">${x.points}점 · ${esc(x.type)}</span>${isE?(exEduAreas(x).length?eduAreaBadges(exEduAreas(x)):'<span class="badge tag">영역 미지정</span>'):`<span class="badge tag">${esc(SUBJECT_NAME[x.subject])}</span>`}${examCardIds(x).map(c=>`<span class="badge tag">${esc(c)}</span>`).join('')}${x.check?'<span class="badge pb-warn">옮겨 적기 확인</span>':''}</span>
+      <span>${esc(x.title)}</span><span class="hint">${n?`풀이 문제 ${n}개`:'풀이 없음'} · 보관 ${esc(fmtDay(x.addedAt))}</span></button></li>`;}).join('')}</ul>`
+      :(exs.length?'<p class="dd-empty">조건에 맞는 기출이 없습니다.</p>':`<div class="empty"><p>${isAll?'':AL[A]+' '}기출 보관함이 비어 있습니다. 기출 문제지를 가져오면 출제 샘플로 쓰이고, 기출 자체도 풀 수 있습니다.</p><button type="button" class="btn primary" data-act="exam-import">＋ 기출 가져오기</button></div>`)}`;}
+  host.innerHTML=`<div class="units-heading"><h2>문제</h2><div class="seg area-seg" role="group" aria-label="문제 범위">${PV_AREAS.map(([k,l])=>`<button type="button" data-act="pv-area" data-area="${k}" aria-pressed="${A===k}">${l}</button>`).join('')}</div><span class="unit-count">풀이 문제 ${all.length} (기출 풀이 ${all.filter(p=>p.format==='past').length} · AI 출제 ${all.filter(p=>p.format!=='past').length}) · 기출 ${exs.length}</span>
+      <span style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn primary" data-act="pv-gen">＋ 카드 골라 출제</button><button type="button" class="btn" data-act="exam-import">기출 가져오기</button></span></div>
+    <section class="panel pv-stats" aria-label="${AL[A]} 문제 풀이 현황">
+      <div class="pv-tiles">${tile('진행률',s.progress+'%',`${s.solved} / ${s.total}문제 풂`)}${tile('정답률',s.acc==null?'—':s.acc+'%',`최근 결과 기준 · 확인 필요 ${s.unsure}개 제외`)}${tile('오답 해결률',s.fixRate==null?'—':s.fixRate+'%',`틀렸던 ${s.wrongEver}개 중 ${s.fixed}개 해결`)}${tile('오늘',s.today+'문제',`맞음 ${s.todayOk}`)}</div>
+      ${rows?`<table class="sumtable pv-table"><tr><th>${isE?'영역':'과목'}</th><th>문제</th><th>푼 문제</th><th>정답률</th><th>남은 오답</th><th>기출</th></tr>${rows}</table>`:''}
+      ${isAll&&all.some(pbLinked)?`<p class="hint" style="margin-top:6px">전체 보기는 문제를 한 번씩만 셉니다. 연계 문제 ${all.filter(pbLinked).length}개는 전공·교육학 보기에 모두 나옵니다.</p>`:''}${isE&&exs.some(x=>!exEduAreas(x).length)?'<p class="hint" style="margin-top:6px">교육학 기출은 한 문항이 여러 영역을 다루므로 영역마다 따로 셉니다. 영역 미지정 기출은 areas를 넣은 JSON으로 다시 가져오면 나뉩니다.</p>':(isE?'<p class="hint" style="margin-top:6px">교육학 기출은 한 문항이 여러 영역을 다루므로 영역마다 따로 셉니다(합계가 기출 수보다 큼).</p>':'')}
+      ${cardAcc.length?`<p class="hint" style="margin-top:6px">정답률이 낮은 카드 (이해도 '하' 권장): ${cardAcc.map(x=>`<button type="button" class="link-btn" data-act="goto-from-pv" data-id="${esc(x.id)}">${esc(eff(x.id).section)} ${x.t.acc}%</button>`).join(' ')}</p>`:''}
+    </section>
+    <nav class="tabs" style="margin-top:18px" aria-label="문제 화면 탭"><button class="tab" type="button" data-act="pv-tab" data-tab="probs" aria-pressed="${f.tab==='probs'}">풀이 문제<span>${all.length}</span></button><button class="tab" type="button" data-act="pv-tab" data-tab="exams" aria-pressed="${f.tab==='exams'}">기출 보관함<span>${exs.length}</span></button></nav>
+    ${body}`;}
+document.addEventListener('input',e=>{if(e.target.id==='pvQ'){ui.pv.q=e.target.value;const pos=e.target.selectionStart;renderProblemsView();const n=$('#pvQ');if(n){n.focus();n.setSelectionRange(pos,pos);}}});
+document.addEventListener('change',e=>{const t=e.target;const k={pvSub:'sub',pvEduSub:'eduSub',pvFmt:'fmt',pvStatus:'status',pvSort:'sort',pvExSub:'exSub',pvExEdu:'exEdu',pvExYear:'exYear'}[t.id];if(k){ui.pv[k]=t.value;renderProblemsView();}});
+document.addEventListener('click',async e=>{const del=e.target.closest('#pbView [data-pqdel]');if(del){const c=await pbDeleteAsk([del.dataset.pqdel]);if(c)afterProblemChange(c);return;}
+  const b=e.target.closest('#pbView [data-pq]');if(!b)return;openSolve([],{pids:[b.dataset.pq],start:true,title:'문제'});});
+/** 하루 기록에 문제 풀이 */
+function dayProblemsHTML(date){const L=[];for(const q of pbAll())for(const a of q.attempts||[])if(a.date===date)L.push({q,a});
+  const madeL=pbAll().filter(q=>(q.createdAt||'').slice(0,10)&&fmtLocalDate(q.createdAt)===date);const made=madeL.filter(q=>q.format!=='past').length,added=madeL.length-made;
+  if(!L.length&&!madeL.length)return '';
+  return `<h4>문제 풀이</h4><p class="dd-sum">푼 문제 <b>${L.length}</b> · 맞음 <b>${L.filter(x=>x.a.result==='맞음').length}</b>${made?` · AI로 만든 문제 <b>${made}</b>`:''}${added?` · 기출 풀이 추가 <b>${added}</b>`:''}</p>${L.length?`<ul class="dd-routine">${L.map(x=>`<li class="${x.a.result==='맞음'?'on':''}"><span class="box" aria-hidden="true">${x.a.result==='맞음'?'✓':''}</span><span>${esc(x.q.title||'')} · <span class="res res-${x.a.result}">${x.a.result}</span></span></li>`).join('')}</ul>`:''}`;}
+function fmtLocalDate(iso){const d=new Date(iso);return isNaN(d)?'':`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;}
+
+/* ---- 설정 → AI 출제 탭 ---- */
+function mountAiPanel(L){const host=$('#aiPanel',L);if(!host)return;
+  const draw=()=>{const bySub={};exAll().forEach(x=>{bySub[x.subject]=(bySub[x.subject]||0)+1;});
+    host.innerHTML=`
+    <p class="hint" style="margin-bottom:10px">Gemini API 키를 넣으면 카드를 골라 버튼 한 번으로 문제를 출제하고, 기출 PDF도 앱에서 바로 분석합니다. 키는 <b>이 기기에만</b> 저장되며 백업 파일·GitHub 파일에는 들어가지 않습니다. 기기마다 한 번씩 넣으세요.</p>
+    <div class="gh-grid"><div class="field"><label for="aiKey">Gemini API 키</label><input type="password" id="aiKey" value="${esc(ai.key)}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Google AI Studio에서 발급"></div>
+      <div class="field"><label for="aiModel">모델</label><input type="text" id="aiModel" value="${esc(ai.model)}" list="aiModels" autocomplete="off" autocapitalize="off" spellcheck="false"><datalist id="aiModels"></datalist><span class="hint">[모델 목록 불러오기]로 쓸 수 있는 이름을 확인하세요.</span></div></div>
+    <div id="aiOut"></div>
+    <div class="st-actions">${ai.key?'<button type="button" class="btn danger-ghost" id="aiDel">키 지우기</button>':''}<button type="button" class="btn" id="aiList">모델 목록 불러오기</button><button type="button" class="btn primary" id="aiSave">저장</button></div>
+    <h3 class="st-h">기출 보관함</h3>
+    <p class="hint">${exAll().length?`${exAll().length}문항 · ${Object.entries(bySub).map(([c,n])=>`${esc(SUBJECT_NAME[c])} ${n}`).join(' · ')}`:'비어 있음'}. 출제할 때 고른 카드와 연결된 기출(없으면 같은 과목 최근 기출)을 최대 4문항까지 문체·난이도 참고용으로 함께 보냅니다.</p>
+    <div class="st-actions"><button type="button" class="btn" id="aiExam">＋ 기출 가져오기</button></div>`;};
+  host.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
+    if(b.id==='aiSave'){ai.key=$('#aiKey',host).value.trim();ai.model=$('#aiModel',host).value.trim()||AI_DEFAULT.model;saveAi();draw();toast('AI 설정을 저장했습니다.');}
+    if(b.id==='aiDel'){ai.key='';saveAi();draw();toast('이 기기에서 API 키를 지웠습니다.');}
+    if(b.id==='aiExam'){closeModal(settingsModal);openExamImport();}
+    if(b.id==='aiList'){const key=$('#aiKey',host).value.trim();if(!key){$('#aiOut',host).innerHTML=errorListHTML([{where:'API 키',msg:'키를 먼저 입력하세요.'}],'불러오지 못했습니다');return;}
+      $('#aiOut',host).innerHTML='<p class="hint">불러오는 중…</p>';
+      try{const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200',{headers:{'x-goog-api-key':key}});const d=await r.json();
+        if(!r.ok)throw new Error((d&&d.error&&d.error.message)||('HTTP '+r.status));
+        const names=(d.models||[]).filter(x=>(x.supportedGenerationMethods||[]).includes('generateContent')).map(x=>x.name.replace(/^models\//,''));
+        $('#aiModels',host).innerHTML=names.map(n=>`<option value="${esc(n)}">`).join('');
+        $('#aiOut',host).innerHTML=`<p class="box-ok">쓸 수 있는 모델 ${names.length}개: ${esc(names.slice(0,12).join(', '))}${names.length>12?' …':''}<br>모델 칸을 눌러 고른 뒤 저장하세요.</p>`;}
+      catch(err){$('#aiOut',host).innerHTML=errorListHTML([{where:'Gemini',msg:(err instanceof TypeError)?'접속하지 못했습니다. 이 미리보기 화면에서는 외부 호출이 막혀 있습니다. 실제 앱 주소에서 시도하세요.':err.message}],'불러오지 못했습니다');}}
+  });
+  draw();}
+
 /* ================= 토스트 ================= */
 function toast(msg,type){const w=$('#toasts');const t=document.createElement('div');t.className='toast'+(type==='error'?' error':'');t.textContent=msg;w.appendChild(t);
   setTimeout(()=>t.remove(),type==='error'?6500:3200);}
@@ -1338,7 +2677,7 @@ function validateCard(obj,where){
   if(!isPlainObj(obj)){errs.push({where,msg:'단원 객체({ ... })가 아닙니다.'});return {errs,warns};}
   const missing=FIELDS.filter(f=>!Object.prototype.hasOwnProperty.call(obj,f));
   if(missing.length)errs.push({where,msg:`필수 키 누락: ${missing.join(', ')}`});
-  const extra=Object.keys(obj).filter(k=>!FIELDS.includes(k));
+  const extra=Object.keys(obj).filter(k=>!CARD_KEYS.includes(k));
   if(extra.length)warns.push({where,msg:`알 수 없는 키는 무시합니다: ${extra.join(', ')}`});
   const clean={};
   for(const f of FIELDS){if(!Object.prototype.hasOwnProperty.call(obj,f))continue;const v=obj[f];
@@ -1369,10 +2708,27 @@ function validateCard(obj,where){
         if(SUP_CHAPTERS.includes(clean.chapter))errs.push({where,field:'id',msg:`chapter가 '${clean.chapter}'이면 SUP ID를 써야 합니다.`});
         if(clean.pages===NOBOOK_PAGES&&clean.skipPages!==undefined&&clean.skipPages!=='없음')errs.push({where,field:'skipPages',msg:"무교재 카드의 skipPages는 '없음'이어야 합니다."});
       }}}
+  if(Object.prototype.hasOwnProperty.call(obj,'recall')){const rc=validateRecall(obj.recall,where);errs.push(...rc.errs);warns.push(...rc.warns);if(rc.clean)clean.recall=rc.clean;}
   if(errs.length)return {errs,warns};
-  const ordered={};FIELDS.forEach(f=>ordered[f]=clean[f]);
+  const ordered={};FIELDS.forEach(f=>ordered[f]=clean[f]);if(clean.recall)ordered.recall=clean.recall;
   return {errs,warns,clean:ordered};
 }
+/** 인출 질문: [{q, keys:[1~8개], where}] 최대 6개. 빈 배열은 '질문 없음'으로 보고 저장하지 않음 */
+function validateRecall(v,where){const errs=[],warns=[];const f='recall';
+  if(!Array.isArray(v)){errs.push({where,field:f,msg:'recall은 [{q, keys, where}, ...] 배열이어야 합니다(질문이 없으면 키를 빼거나 []).'});return {errs,warns};}
+  if(!v.length)return {errs,warns,clean:null};
+  if(v.length>RECALL_MAX)errs.push({where,field:f,msg:`recall은 ${RECALL_MAX}개까지입니다(현재 ${v.length}개).`});
+  const out=[];
+  v.forEach((x,i)=>{const w=`recall[${i}]`;
+    if(!isPlainObj(x)){errs.push({where,field:f,msg:`${w}가 {q, keys, where} 객체가 아닙니다.`});return;}
+    const ex=Object.keys(x).filter(k=>!['q','keys','where'].includes(k));if(ex.length)warns.push({where,msg:`${w}의 알 수 없는 키는 무시합니다: ${ex.join(', ')}`});
+    if(typeof x.q!=='string'||!x.q.trim()){errs.push({where,field:f,msg:`${w}.q(질문)가 비어 있거나 문자열이 아닙니다.`});return;}
+    if(!Array.isArray(x.keys)||!x.keys.length){errs.push({where,field:f,msg:`${w}.keys는 핵심어 문자열 배열이어야 합니다(1개 이상).`});return;}
+    if(x.keys.length>RECALL_KEYS_MAX){errs.push({where,field:f,msg:`${w}.keys는 ${RECALL_KEYS_MAX}개까지입니다.`});return;}
+    const bk=x.keys.findIndex(k=>typeof k!=='string'||!k.trim());if(bk>=0){errs.push({where,field:f,msg:`${w}.keys[${bk}]가 비어 있거나 문자열이 아닙니다.`});return;}
+    if(typeof x.where!=='string'||!x.where.trim()){errs.push({where,field:f,msg:`${w}.where(근거 쪽수)가 비어 있습니다. 모르면 '쪽수 확인 필요'.`});return;}
+    out.push({q:x.q.trim(),keys:x.keys.map(k=>k.trim()),where:x.where.trim()});});
+  return {errs,warns,clean:errs.length?null:out};}
 function validateSubjectArray(value){
   const errors=[],warnings=[],items=[];
   if(!Array.isArray(value)){
@@ -1408,7 +2764,7 @@ function buildImportPlan(items){
   for(const it of items){const ex=state.cards[it.id];
     if(!ex){plan.news.push({item:it});continue;}
     if(ex.sample){plan.news.push({item:it,sample:true});plan.sampleReplace.push(it.id);continue;}
-    const changed=FIELDS.filter(f=>f!=='id'&&!valEq(ex.original[f],it[f]));
+    const changed=CARD_KEYS.filter(f=>f!=='id'&&!valEq(ex.original[f],it[f]));
     if(!changed.length){plan.sames.push({item:it});continue;}
     const conflicts=changed.filter(f=>Object.prototype.hasOwnProperty.call(ex.overrides,f)&&!valEq(ex.overrides[f],it[f]))
       .map(f=>({field:f,current:ex.overrides[f],incoming:it[f],oldOriginal:ex.original[f]}));
@@ -1467,7 +2823,7 @@ function openImport(){
       const codes=SUBJECT_ORDER.filter(c=>allIds().some(i=>idCode(i)===c&&!state.cards[i].sample));
       $('#expSub',L).innerHTML=codes.length?codes.map(c=>`<option value="${c}">${esc(subjectLabel(c))} (${c})</option>`).join(''):'<option value="">내보낼 실데이터 없음</option>';
       const exportText=()=>{const c=$('#expSub',L).value;if(!c)return null;const useEff=$('#expEff',L).checked;
-        return JSON.stringify(allIds().filter(i=>idCode(i)===c&&!state.cards[i].sample).map(i=>{const e=useEff?eff(i):state.cards[i].original;const o={};FIELDS.forEach(f=>o[f]=e[f]);return o;}),null,2);};
+        return JSON.stringify(allIds().filter(i=>idCode(i)===c&&!state.cards[i].sample).map(i=>{const e=useEff?eff(i):state.cards[i].original;const o={};FIELDS.forEach(f=>o[f]=e[f]);if(Array.isArray(e.recall)&&e.recall.length)o.recall=e.recall;return o;}),null,2);};
       $('#expCopy',L).onclick=async()=>{const t=exportText();if(!t)return toast('내보낼 실데이터가 없습니다.');try{await navigator.clipboard.writeText(t);toast('과목 JSON을 복사했습니다.');}catch(e){ta.value=t;toast('복사 권한이 없어 입력창에 표시했습니다. 직접 복사하세요.');}};
       $('#expDl',L).onclick=()=>{const t=exportText();if(!t)return toast('내보낼 실데이터가 없습니다.');downloadText(`subject-${$('#expSub',L).value}-${todayStr()}.json`,t);};
       $('#impFile',L).addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{ta.value=await f.text();$('#impFileName',L).textContent=f.name;validate();}catch(err){$('#impErr',L).innerHTML=errorListHTML([{where:f.name,msg:'파일을 읽지 못했습니다: '+err.message}]);}e.target.value='';});
@@ -1525,7 +2881,7 @@ function openEdit(id){
 
 /* ================= 설정·샘플·초기화 ================= */
 /* ================= 설정(⚙) — 탭 4개 ================= */
-const ST_TABS=[['exam','시험·목표'],['routine','데일리 루틴'],['data','데이터·백업'],['github','GitHub 연동']];
+const ST_TABS=[['exam','시험·목표'],['routine','데일리 루틴'],['data','데이터·백업'],['github','GitHub 연동'],['ai','AI 출제']];
 let settingsModal=null;
 function openSettings(tab='exam'){
   flushMemos();flushRoutineNotes();
@@ -1539,13 +2895,18 @@ function openSettings(tab='exam'){
           <div class="field"><label for="stGoal">전공 목표 회독 수</label><input type="number" id="stGoal" min="1" max="99" step="1" inputmode="numeric" value="${s.goal}"></div>
           <div class="field"><label for="stGoalEdu">교육학 목표 회독 수</label><input type="number" id="stGoalEdu" min="1" max="99" step="1" inputmode="numeric" value="${s.goalEdu}"></div>
         </div><p class="hint" style="margin:-4px 0 12px">진도 = Σ min(회독, 목표) ÷ Σ 목표. 워크스페이스마다 따로 계산합니다.</p>
+        <fieldset class="rv-set"><legend>복습 간격 <span class="hint">마지막 회독 날부터</span></legend>
+          <div class="row goal-row">${[['low','하'],['mid','중'],['high','상']].map(([k,l])=>`<div class="field"><label for="stRv-${k}">이해도 ${l} (일)</label><input type="number" id="stRv-${k}" min="1" max="${REVIEW_MAX_GAP}" step="1" inputmode="numeric" value="${(s.review||REVIEW_DEFAULT)[k]}"></div>`).join('')}</div>
+          <label class="check"><input type="checkbox" id="stRvGrow" ${(s.review||REVIEW_DEFAULT).grow?'checked':''}> 회독이 쌓일수록 간격 늘리기 (3회독 1.5배, 4회독부터 2배)</label>
+          <p class="hint">미평가 카드는 '중' 간격. 간격은 최대 ${REVIEW_MAX_GAP}일이고, 시험일을 넣으면 시험 ${REVIEW_EXAM_LEAD}일 전에 한 번 더 보도록 당깁니다. 복습 탭은 하루 ${REVIEW_DAILY_MAX}장까지 보여 줍니다.</p></fieldset>
         <div class="field"><label for="stTheme">테마</label><select id="stTheme">${THEMES.map(t=>`<option value="${t}" ${t===s.theme?'selected':''}>${THEME_LABEL[t]}</option>`).join('')}</select></div>
         <div id="stErr"></div>
         <div class="st-actions"><button class="btn primary" type="button" id="stSave">저장</button></div>
       </section>
       <section class="st-panel" id="st-p-routine" role="tabpanel" aria-labelledby="st-tab-routine" ${tab==='routine'?'':'hidden'}><div id="rtEditor"></div></section>
       <section class="st-panel" id="st-p-data" role="tabpanel" aria-labelledby="st-tab-data" ${tab==='data'?'':'hidden'}><div id="dataPanel"></div></section>
-      <section class="st-panel" id="st-p-github" role="tabpanel" aria-labelledby="st-tab-github" ${tab==='github'?'':'hidden'}><div id="ghPanel"></div></section>`,
+      <section class="st-panel" id="st-p-github" role="tabpanel" aria-labelledby="st-tab-github" ${tab==='github'?'':'hidden'}><div id="ghPanel"></div></section>
+      <section class="st-panel" id="st-p-ai" role="tabpanel" aria-labelledby="st-tab-ai" ${tab==='ai'?'':'hidden'}><div id="aiPanel"></div></section>`,
     foot:`<button class="btn" data-close>닫기</button>`,
     onClose(){settingsModal=null;},
     onMount(m){const L=m.layer;
@@ -1558,9 +2919,14 @@ function openSettings(tab='exam'){
         if(date&&!isDateStr(date))errs.push({where:'시험 날짜',msg:'올바른 날짜가 아닙니다.'});
         if(!/^\d+$/.test(gRaw)||!Number.isInteger(g)||g<1||g>99)errs.push({where:'전공 목표 회독 수',msg:'1 이상 99 이하의 정수를 입력하세요.'});
         if(!/^\d+$/.test(geRaw)||!Number.isInteger(ge)||ge<1||ge>99)errs.push({where:'교육학 목표 회독 수',msg:'1 이상 99 이하의 정수를 입력하세요.'});
+        const rv={grow:$('#stRvGrow',L).checked};
+        for(const [k,l] of [['low','하'],['mid','중'],['high','상']]){const raw=$('#stRv-'+k,L).value.trim();const v=Number(raw);
+          if(!/^\d+$/.test(raw)||v<1||v>REVIEW_MAX_GAP)errs.push({where:`복습 간격 (이해도 ${l})`,msg:`1 이상 ${REVIEW_MAX_GAP} 이하의 정수를 입력하세요.`});else rv[k]=v;}
         if(errs.length){$('#stErr',L).innerHTML=errorListHTML(errs,'저장하지 않았습니다');return;}
-        if(commit(d=>{d.settings.examDate=date;d.settings.goal=g;d.settings.goalEdu=ge;d.settings.theme=$('#stTheme',L).value;},{msg:'설정 저장 완료'}))closeModal(m);};
-      mountRoutineEditor(L);mountDataPanel(L);mountGhPanel(L);
+        const exChanged=date!==state.settings.examDate||g!==state.settings.goal;
+        if(commit(d=>{d.settings.examDate=date;d.settings.goal=g;d.settings.goalEdu=ge;d.settings.theme=$('#stTheme',L).value;d.settings.review=rv;
+          if(d.settings.plan&&exChanged){const nb=isDateStr(date)&&date>todayStr()?planBuild(todayStr(),date,Math.max(1,Math.min(PLAN_MAXN,g)),d.settings.plan.order,d.settings.plan):null;d.settings.plan=nb;}},{msg:'설정 저장 완료'}))closeModal(m);};
+      mountRoutineEditor(L);mountDataPanel(L);mountGhPanel(L);mountAiPanel(L);
     }});
   return settingsModal;
 }
@@ -1625,6 +2991,8 @@ function mountDataPanel(L){
     <h3 class="st-h">전체 백업 · 복원</h3>
     <p class="hint">마지막 백업: <b>${lb?esc(fmtDateTime(lb)):'없음'}</b>${!gh.enabled&&backupDue()?' <span class="badge sample">7일 지남 · 백업 권장</span>':''}${gh.enabled?' · GitHub 자동 동기화 사용 중':''}</p>
     <div class="row"><button type="button" class="btn" id="stBackup">전체 백업</button><button type="button" class="btn" id="stRestore">전체 복원</button></div>
+    ${(()=>{const u=bankUsage();const kb=n=>n>=1e6?(n/1e6).toFixed(1)+'백만 자':Math.round(n/1000)+'천 자';
+      return `<p class="hint">기기 저장: 카드·기록·설정 ${kb(u.main)}${u.mode==='idb'?` · 문제·기출 ${kb(u.bank)} (브라우저 데이터베이스)`:` (문제·기출 포함)`}${u.mode!=='idb'&&u.main>2000000?' — 사파리 저장 한도(약 250만 자)에 가깝습니다. 전체 백업을 받아 두세요.':''}</p>`;})()}
     <div class="danger-zone"><h3>삭제</h3>
       <div class="field"><label for="stDelSel">과목별 삭제</label>
         <div class="row"><select id="stDelSel" ${groups.length?'':'disabled'} style="flex:1 1 240px">${groups.length?groups.map((x,i)=>`<option value="${i}">${esc(x.label)}</option>`).join(''):'<option>삭제할 카드가 없습니다</option>'}</select>
@@ -1732,7 +3100,9 @@ function validateBackup(obj){
   else{if(!(st.examDate===''||isDateStr(st.examDate)))E('settings.examDate','시험 날짜 형식 오류');
     if(!Number.isInteger(st.goal)||st.goal<1)E('settings.goal','목표 회독 수는 양의 정수여야 합니다.');
     if(st.goalEdu!==undefined&&(!Number.isInteger(st.goalEdu)||st.goalEdu<1))E('settings.goalEdu','교육학 목표 회독 수는 양의 정수여야 합니다.');
-    if(!THEMES.includes(st.theme))E('settings.theme','테마 값 오류');}
+    if(!THEMES.includes(st.theme))E('settings.theme','테마 값 오류');
+    if(st.review!==undefined&&!isPlainObj(st.review))E('settings.review','복습 간격 형식 오류');
+    if(st.plan!==undefined&&st.plan!==null&&!isPlainObj(st.plan))E('settings.plan','계획 형식 오류');}
   if(!isPlainObj(d.cards))E('cards','카드 목록이 없습니다.');
   else for(const [id,c] of Object.entries(d.cards)){
     const w=`카드 ${id}`;if(!ID_RE.test(id)){E(w,'ID 형식 오류');continue;}
@@ -1763,6 +3133,21 @@ function validateBackup(obj){
   if(obj.version>=3){
     if(isPlainObj(st)&&!validRoutines(st.routines))E('settings.routines','데일리 루틴 목록 형식 오류');
     if(!(d.updatedAt==null||(typeof d.updatedAt==='string'&&!isNaN(new Date(d.updatedAt)))))E('updatedAt','최종 수정 시각 형식 오류');}
+  if(obj.version>=4||d.problems!==undefined||d.exams!==undefined){
+    const req=obj.version>=4;
+    if(d.exams===undefined){if(req)E('exams','기출 보관함(exams)이 없습니다.');}
+    else if(!Array.isArray(d.exams))E('exams','기출 보관함은 배열이어야 합니다.');
+    else{const seen=new Set();d.exams.forEach((x,i)=>{const w=`기출 ${i+1}번째`;
+      if(!isPlainObj(x)){E(w,'객체가 아닙니다.');return;}
+      if(typeof x.eid!=='string'||!x.eid){E(w,'eid가 없습니다.');return;}if(seen.has(x.eid))E(w,`eid '${x.eid}'가 겹칩니다.`);seen.add(x.eid);
+      if(!Number.isInteger(Number(x.year))||!Number.isInteger(Number(x.no)))E(w,'학년도·번호 형식 오류');
+      if(!EX_SESSIONS.includes(x.session))E(w,`session 값 오류 '${x.session}'`);});}
+    if(d.problems===undefined){if(req)E('problems','문제 목록(problems)이 없습니다.');}
+    else if(!Array.isArray(d.problems))E('problems','문제 목록은 배열이어야 합니다.');
+    else{const seen=new Set();d.problems.forEach((q,i)=>{const w=`문제 ${i+1}번째`;
+      if(!isPlainObj(q)){E(w,'객체가 아닙니다.');return;}
+      if(typeof q.pid!=='string'||!q.pid){E(w,'pid가 없습니다.');return;}if(seen.has(q.pid))E(w,`pid '${q.pid}'가 겹칩니다.`);seen.add(q.pid);
+      if(q.attempts!==undefined&&(!Array.isArray(q.attempts)||q.attempts.some(t=>!isPlainObj(t)||!isDateStr(t.date)||!PB_RESULTS.includes(t.result))))E(w,'풀이 기록 형식 오류({date, result: 맞음·부분·틀림})');});}}
   if(!isPlainObj(d.sample)||typeof d.sample.dismissed!=='boolean')E('sample','샘플 상태 형식 오류');
   if(!(d.lastBackup===null||(typeof d.lastBackup==='string'&&!isNaN(new Date(d.lastBackup)))))E('lastBackup','백업 시각 형식 오류');
   if(errs.length)return {errs};
@@ -2095,16 +3480,51 @@ document.addEventListener('click',e=>{
     case 'goto-day-card':while(modalStack.length)closeModal();setTimeout(()=>gotoCard(id),30);break;
     case 'toggle-hist':toggleSection(id,'hist');break;
     case 'toggle-memo':toggleSection(id,'memo');break;
+    case 'practice':pbFor([id]).length?openSolve([id]):openGenerate([id]);break;
+    case 'pick-gen':openGenerate([...ui.pick].sort(cmpId));break;
+    case 'pick-solve':openSolve([...ui.pick].sort(cmpId));break;
+    case 'pick-clear':ui.pick.clear();renderPickBar();renderList();break;
+    case 'toggle-view':setView(ui.view==='probs'?'main':'probs');break;
+    case 'toggle-plan':setView(ui.view==='plan'?'main':'plan');break;
+    case 'open-plan':setView('plan');break;
+    case 'plan-make':planSave({});break;
+    case 'plan-n':planSave({n:planN()+Number(b.dataset.d)});break;
+    case 'plan-rebuild':planSave({},'남은 기간을 다시 나눴습니다');break;
+    case 'plan-clear':planClear();break;
+    case 'plan-reset':planResetAsk();break;
+    case 'plan-pick':planTap(b.dataset.code);break;
+    case 'plan-front':if(ui.planPick)planMove(ui.planPick,0);break;
+    case 'plan-back':if(ui.planPick)planMove(ui.planPick,99);break;
+    case 'plan-cancel':ui.planPick=null;renderPlanView();break;
+    case 'pv-tab':ui.pv.tab=b.dataset.tab;renderProblemsView();break;
+    case 'pv-area':{const a=b.dataset.area;if(!PV_AREAS.some(([k])=>k===a))break;Object.assign(ui.pv,{area:a,sub:'',eduSub:'',exSub:'',exEdu:''});renderProblemsView();const n=$(`#pbView [data-act="pv-area"][data-area="${a}"]`);n&&n.focus();break;}
+    case 'pv-gen':openCardPicker();break;
+    case 'pv-solve':{const L=pvFiltered();if(L.length)openSolve([],{pids:L.map(q=>q.pid),start:true,title:'문제 화면'});break;}
+    case 'pv-wrong':{const L=pbAll().filter(q=>{const l=pbLast(q);return pbInArea(q,ui.pv.area)&&l&&l.result!=='맞음';});if(L.length)openSolve([],{pids:L.map(q=>q.pid),start:true,title:'오답 모아 풀기'});break;}
+    case 'exam-import':openExamImport();break;
+    case 'sol-import':openSolBatch();break;
+    case 'exam-open':openExam(b.dataset.eid);break;
+    case 'goto-from-pv':setView('main');setTimeout(()=>gotoCard(id),30);break;
     case 'note-edit':ui.editNotes.add(id+'|'+b.dataset.date);updateCard(id);{const ta=document.querySelector(`textarea[data-memo="${CSS.escape(id)}"][data-memo-date="${b.dataset.date}"]`);ta&&ta.focus();}break;
     case 'note-done':flushMemos(id);ui.editNotes.delete(id+'|'+b.dataset.date);updateCard(id);break;
     case 'note-del':deleteNote(id,b.dataset.date);break;
     case 'tab':ui.tab=b.dataset.tab;renderFilters();renderList();{const t=$(`#tabs [data-tab="${ui.tab}"]`);t&&t.focus();}break;
     case 'etab':{const k=b.dataset.tab;ui.eduTab=k;renderFilters();renderList();const t=$$('#tabs .tab').find(x=>x.dataset.tab===k);t&&t.focus();break;}
     case 'ws':{const a=b.dataset.area;if(!AREA_LABEL[a])break;flushMemos();ui.area=a;ui.tab='ALL';ui.eduTab='ALL';saveUiPref();renderAll();const f=$(`#wsSeg [data-area="${a}"]`);f&&f.focus();break;}
+    case 'rec-tab':{const k=REC_TABS.some(([x])=>x===b.dataset.tab)?b.dataset.tab:'review';ui.recTab=k;renderRecommend();const f=$(`#recTabs [data-tab="${k}"]`);f&&f.focus();break;}
+    case 'review':if(rcModal&&b.closest('#rcBody')){const m=rcModal;closeModal(m);}reviewRate(id,b.dataset.level);break;
+    case 'rc-open':openRecall(id);break;
+    case 'rc-toggle':{if(ui.rc.open.has(id))ui.rc.open.delete(id);else ui.rc.open.add(id);rcRefresh(`#recommend [data-act="rc-toggle"][data-id="${CSS.escape(id)}"]`);break;}
+    case 'rc-show':{const i=b.dataset.i;ui.rc.shown.add(rcKey(id,i));const scope=b.closest('#rcBody')?'#rcBody':'#recommend';rcRefresh(`${scope} [data-act="rc-mark"][data-id="${CSS.escape(id)}"][data-i="${i}"]`);break;}
+    case 'rc-mark':{const i=b.dataset.i,k=rcKey(id,i);const mk=b.dataset.mark;if(ui.rc.mark.get(k)===mk)ui.rc.mark.delete(k);else ui.rc.mark.set(k,mk);const scope=b.closest('#rcBody')?'#rcBody':'#recommend';
+      rcRefresh(`${scope} [data-act="rc-mark"][data-id="${CSS.escape(id)}"][data-i="${i}"][data-mark="${mk}"]`);break;}
+    case 'wrong-solve':openSolve([],{pids:[b.dataset.pid],start:true,title:'틀린 문제 다시 풀기'});break;
+    case 'wrong-solve-all':{const L=wrongQueue(ui.area).due.map(w=>w.q.pid);if(L.length)openSolve([],{pids:L,start:true,title:'틀린 문제 다시 풀기'});break;}
     case 'rec-sort':{const k=b.dataset.sort==='past'?'past':'flow';ui.recSort=k;saveUiPref();renderRecommend();const f=$(`#recSort [data-sort="${k}"]`);f&&f.focus();break;}
     case 'sync-now':ghSyncNow();break;
     case 'open-settings-main':openSettings(!gh.enabled&&backupDue()?'data':'exam');break;
     case 'reset-filters':resetFilters();renderFilters();renderList();break;
+    case 'list-mode':{const k=b.dataset.mode==='kice'?'kice':'card';ui.listMode=k;saveUiPref();renderFilters();renderList();const f=$(`#listMode [data-mode="${k}"]`);f&&f.focus();break;}
     case 'open-settings':openSettings(b.dataset.tab||'exam');break;
     case 'open-import':openImport();break;
     case 'open-backup':openBackup();break;
@@ -2123,12 +3543,15 @@ setInterval(checkDay,30000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkDay();});
 window.addEventListener('focus',checkDay);
 window.addEventListener('pageshow',checkDay);
-window.addEventListener('storage',e=>{if(e.key===STORAGE_KEY&&e.newValue){try{state=normalizeLoaded(migrate(JSON.parse(e.newValue)));renderAll();}catch(_){}}});
+window.addEventListener('storage',e=>{if(e.key===STORAGE_KEY&&e.newValue){try{const o=JSON.parse(e.newValue);const keep=o.bank==='idb';
+  const s=normalizeLoaded(migrate(o));if(keep){s.problems=state.problems;s.exams=state.exams;}state=s;renderAll();
+  if(keep&&bank.mode==='idb')bank.chain.then(()=>idbGet()).then(v=>{if(typeof v==='string'&&v!==bank.json){const b=JSON.parse(v);state.problems=normProblems(b.problems);state.exams=normExams(b.exams);bank.json=bankJsonOf(state);renderAll();}}).catch(()=>{});}catch(_){}}});
 
 /* ================= 시작 ================= */
 state=loadState();
 loadUiPref();
 renderAll();
+bankInit();
 scheduleMidnight();
 if(ghReady()){if(gh.dirty)setGhStatus('dirty');ghPull('startup');}
 </script>
