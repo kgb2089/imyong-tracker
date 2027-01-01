@@ -7,10 +7,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="합격 루틴">
+<meta name="apple-mobile-web-app-title" content="PassLoop">
 <meta name="format-detection" content="telephone=no">
 <meta name="theme-color" content="#ffffff" id="metaTheme">
-<title>합격 루틴</title>
+<title>PassLoop</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -726,7 +726,7 @@ textarea.drop-on{outline:2px dashed var(--accent,#3b82f6);outline-offset:2px}
 <body>
 <header class="top">
   <div class="wrap">
-    <button class="brand" type="button" data-act="go" data-view="today" aria-label="합격 루틴, 오늘 화면으로"><svg class="brand-logo" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"> <defs> <linearGradient id="brandBg" x1="0" y1="0" x2="1" y2="1"> <stop offset="0" stop-color="#3b6df0"/> <stop offset="1" stop-color="#1a3a92"/> </linearGradient> </defs> <rect width="1024" height="1024" fill="url(#brandBg)"/> <g transform="translate(500 470)"> <path d="M -330 -205 C -225 -250 -95 -240 -12 -172 L -12 262 C -95 196 -225 190 -330 232 Z" fill="#ffffff"/> <path d="M 330 -205 C 225 -250 95 -240 12 -172 L 12 262 C 95 196 225 190 330 232 Z" fill="#dfe8ff"/> <g stroke="#9db4f2" stroke-width="18" stroke-linecap="round" fill="none"> <path d="M -262 -128 C -195 -150 -125 -146 -72 -112"/> <path d="M -262 -48 C -195 -70 -125 -66 -72 -32"/> <path d="M -262 32 C -195 10 -125 14 -72 48"/> <path d="M 262 -128 C 195 -150 125 -146 72 -112"/> <path d="M 262 -48 C 195 -70 125 -66 72 -32"/> </g> </g> <circle cx="748" cy="742" r="158" fill="#12b3a0" stroke="#1d4bb8" stroke-width="30"/> <path d="M 672 744 L 728 800 L 830 690" stroke="#ffffff" stroke-width="44" fill="none" stroke-linecap="round" stroke-linejoin="round"/> </svg> <span class="brand-name">합격 루틴</span></button>
+    <button class="brand" type="button" data-act="go" data-view="today" aria-label="PassLoop, 오늘 화면으로"><svg class="brand-logo" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"> <defs> <linearGradient id="brandBg" x1="0" y1="0" x2="1" y2="1"> <stop offset="0" stop-color="#3b6df0"/> <stop offset="1" stop-color="#1a3a92"/> </linearGradient> </defs> <rect width="1024" height="1024" fill="url(#brandBg)"/> <g transform="translate(500 470)"> <path d="M -330 -205 C -225 -250 -95 -240 -12 -172 L -12 262 C -95 196 -225 190 -330 232 Z" fill="#ffffff"/> <path d="M 330 -205 C 225 -250 95 -240 12 -172 L 12 262 C 95 196 225 190 330 232 Z" fill="#dfe8ff"/> <g stroke="#9db4f2" stroke-width="18" stroke-linecap="round" fill="none"> <path d="M -262 -128 C -195 -150 -125 -146 -72 -112"/> <path d="M -262 -48 C -195 -70 -125 -66 -72 -32"/> <path d="M -262 32 C -195 10 -125 14 -72 48"/> <path d="M 262 -128 C 195 -150 125 -146 72 -112"/> <path d="M 262 -48 C 195 -70 125 -66 72 -32"/> </g> </g> <circle cx="748" cy="742" r="158" fill="#12b3a0" stroke="#1d4bb8" stroke-width="30"/> <path d="M 672 744 L 728 800 L 830 690" stroke="#ffffff" stroke-width="44" fill="none" stroke-linecap="round" stroke-linejoin="round"/> </svg> <span class="brand-name">PassLoop</span></button>
     <nav class="vnav" id="vnav" aria-label="화면 이동"></nav>
     <div class="seg ws-switch" id="wsSeg" role="group" aria-label="워크스페이스 전환 (오늘 완료/오늘 권장)"></div>
     <div class="actions">
@@ -3096,7 +3096,7 @@ function openBackup(){
     onMount(m){const L=m.layer;
       const make=()=>{const at=new Date().toISOString();return {at,text:JSON.stringify(buildBackup(at),null,1)};};
       if(canShareFiles)$('#bkShare',L).onclick=async()=>{const {at,text}=make();const file=new File([text],fileName,{type:'application/json'});
-        try{await navigator.share({files:[file],title:'합격 루틴 백업'});markBackup(at);toast('공유 시트로 내보냈습니다. 파일 앱에서 저장 위치를 확인하세요.');}
+        try{await navigator.share({files:[file],title:'PassLoop 백업'});markBackup(at);toast('공유 시트로 내보냈습니다. 파일 앱에서 저장 위치를 확인하세요.');}
         catch(e){if(e&&e.name==='AbortError')toast('내보내기를 취소했습니다.');else{toast('공유 실패: 파일 다운로드를 이용하세요.','error');}}};
       $('#bkDl',L).onclick=()=>{const {at,text}=make();try{downloadText(fileName,text);markBackup(at);toast('백업 파일을 내보냈습니다. 다운로드 폴더를 확인하세요.');}catch(e){toast('다운로드 실패: '+e.message,'error');}};
       $('#bkCopy',L).onclick=async()=>{const {at,text}=make();try{await navigator.clipboard.writeText(text);markBackup(at);toast('백업 JSON을 복사했습니다. 메모·파일 앱에 붙여넣어 보관하세요.');}catch(e){toast('클립보드 접근이 막혀 있습니다. 다운로드를 이용하세요.','error');}};

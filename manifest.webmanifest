@@ -1,6 +1,6 @@
 {
-  "name": "합격 루틴",
-  "short_name": "합격 루틴",
+  "name": "PassLoop",
+  "short_name": "PassLoop",
   "id": "./",
   "start_url": "./",
   "scope": "./",
