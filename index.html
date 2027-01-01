@@ -284,7 +284,7 @@
   .bars .none {color:var(--muted);font-size:.8125rem}
 
   /* 루틴 · 추천 */
-  .daily {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:16px;margin-top:16px}
+  .daily {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px;margin-top:16px}
   .panel {background:var(--paper);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow);padding:20px 22px;min-width:0}
   .panel-head {display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
   .panel-sub {color:var(--muted);font-size:.8125rem;font-weight:650}
@@ -669,6 +669,56 @@
     .mini {min-height:44px;min-width:44px}
     .btn,.deadline .btn {min-height:44px}
   }
+
+  /* 화면 이동(오늘·단원·문제·진도) */
+  button.brand {border:0;background:transparent;padding:4px 6px 4px 0;color:var(--text);cursor:pointer;min-height:44px;font:inherit;font-size:1.03rem;font-weight:800;letter-spacing:-.04em}
+  .vnav {display:flex;gap:2px;padding:4px;border-radius:12px;background:var(--soft);border:1px solid var(--line)}
+  .vnav button {min-height:40px;padding:0 14px;border:0;border-radius:9px;background:transparent;display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:.9375rem;color:var(--muted);cursor:pointer}
+  .vnav button:hover {color:var(--text)}
+  .vnav button[aria-current="page"] {background:var(--paper);color:var(--accent);box-shadow:0 1px 3px #23395a24}
+  .vnav svg {width:18px;height:18px;flex:none}
+  .top .wrap > .ws-switch {margin-left:auto}
+  .vw-title {font-size:1.5rem;letter-spacing:-.04em;margin:0}
+  .prv {display:grid;gap:16px}
+  .prv .plv {padding:0;max-width:none}
+  .prv .bars {max-height:none}
+  .today-card {display:grid;gap:14px}
+  .today-card h2 {display:flex;align-items:baseline;gap:10px;font-size:1.25rem}
+  .today-card h2 small {font-size:.875rem;font-weight:650;color:#d6e4ff}
+  .tc-main {display:grid;grid-template-columns:minmax(150px,.55fr) minmax(0,1.45fr);gap:22px;align-items:end}
+  .tc-plan {min-width:0;padding-left:22px;border-left:1px solid #ffffff31}
+  .tc-sub {font-size:1.15rem;font-weight:800;margin:2px 0 10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+  .tc-sub small {font-size:.8125rem;font-weight:600;color:#d6e4ff}
+  .tc-state {font-size:.75rem;font-weight:800;padding:3px 8px;border-radius:6px;background:#ffffff26;color:#fff}
+  .tc-state.late {background:#ffd9a8;color:#5a3500}
+  .tc-tiles {display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:8px}
+  .tc-tile em {font-style:normal;font-weight:600}
+  .tc-tile {background:#ffffff14;border:1px solid #ffffff26;border-radius:10px;padding:9px 11px;min-width:0}
+  .tc-tile.on {background:#ffffff2e;border-color:#ffffff66}
+  .tc-tile span {display:block;font-size:.75rem;font-weight:750;color:#d6e4ff}
+  .tc-tile b {font-size:1.5rem;font-weight:850;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+  .tc-tile b small {font-size:.8125rem;font-weight:700;color:#d6e4ff;letter-spacing:0;margin-left:2px}
+  .tc-foot {display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+  .today-card .linkish {color:#fff}
+  body.has-pick {padding-bottom:110px}
+  @media(max-width:830px){.tc-main{grid-template-columns:1fr;gap:12px}.tc-plan{padding-left:0;border-left:0;border-top:1px solid #ffffff31;padding-top:12px}}
+  @media(max-width:665px){
+    .top .wrap {flex-direction:row!important;flex-wrap:wrap;align-items:center!important}
+    .top .wrap > .actions {margin-left:auto}
+    .top .wrap > .ws-switch {margin-left:0}
+    .vnav {position:fixed;left:0;right:0;bottom:0;z-index:25;border-radius:0;border:0;border-top:1px solid var(--line);background:var(--paper);padding:4px 6px calc(4px + var(--safe-b));display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+    .vnav button {flex-direction:column;gap:2px;font-size:.6875rem;min-height:52px;padding:4px 0 0;box-shadow:none!important;background:transparent!important}
+    .vnav svg {width:22px;height:22px}
+    .tc-main .metric {display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px}
+    .tc-main .metric-value {font-size:2rem;margin:0}
+    .tc-tile {padding:8px 9px}
+    .tc-tile em {display:none}
+    .tc-tile b {font-size:1.3rem}
+    main {padding-bottom:calc(92px + var(--safe-b))}
+    body.has-pick {padding-bottom:170px}
+    .pick-bar {bottom:calc(74px + var(--safe-b))}
+    .toast-wrap {bottom:calc(76px + var(--safe-b))}
+  }
   @media(prefers-reduced-motion:reduce) {* {transition:none!important;animation:none!important}}
 textarea.drop-on{outline:2px dashed var(--accent,#3b82f6);outline-offset:2px}
 </style>
@@ -676,12 +726,10 @@ textarea.drop-on{outline:2px dashed var(--accent,#3b82f6);outline-offset:2px}
 <body>
 <header class="top">
   <div class="wrap">
-    <div class="brand"><svg class="brand-logo" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"> <defs> <linearGradient id="brandBg" x1="0" y1="0" x2="1" y2="1"> <stop offset="0" stop-color="#3b6df0"/> <stop offset="1" stop-color="#1a3a92"/> </linearGradient> </defs> <rect width="1024" height="1024" fill="url(#brandBg)"/> <g transform="translate(500 470)"> <path d="M -330 -205 C -225 -250 -95 -240 -12 -172 L -12 262 C -95 196 -225 190 -330 232 Z" fill="#ffffff"/> <path d="M 330 -205 C 225 -250 95 -240 12 -172 L 12 262 C 95 196 225 190 330 232 Z" fill="#dfe8ff"/> <g stroke="#9db4f2" stroke-width="18" stroke-linecap="round" fill="none"> <path d="M -262 -128 C -195 -150 -125 -146 -72 -112"/> <path d="M -262 -48 C -195 -70 -125 -66 -72 -32"/> <path d="M -262 32 C -195 10 -125 14 -72 48"/> <path d="M 262 -128 C 195 -150 125 -146 72 -112"/> <path d="M 262 -48 C 195 -70 125 -66 72 -32"/> </g> </g> <circle cx="748" cy="742" r="158" fill="#12b3a0" stroke="#1d4bb8" stroke-width="30"/> <path d="M 672 744 L 728 800 L 830 690" stroke="#ffffff" stroke-width="44" fill="none" stroke-linecap="round" stroke-linejoin="round"/> </svg> <span class="brand-name">합격 루틴</span></div>
+    <button class="brand" type="button" data-act="go" data-view="today" aria-label="합격 루틴, 오늘 화면으로"><svg class="brand-logo" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"> <defs> <linearGradient id="brandBg" x1="0" y1="0" x2="1" y2="1"> <stop offset="0" stop-color="#3b6df0"/> <stop offset="1" stop-color="#1a3a92"/> </linearGradient> </defs> <rect width="1024" height="1024" fill="url(#brandBg)"/> <g transform="translate(500 470)"> <path d="M -330 -205 C -225 -250 -95 -240 -12 -172 L -12 262 C -95 196 -225 190 -330 232 Z" fill="#ffffff"/> <path d="M 330 -205 C 225 -250 95 -240 12 -172 L 12 262 C 95 196 225 190 330 232 Z" fill="#dfe8ff"/> <g stroke="#9db4f2" stroke-width="18" stroke-linecap="round" fill="none"> <path d="M -262 -128 C -195 -150 -125 -146 -72 -112"/> <path d="M -262 -48 C -195 -70 -125 -66 -72 -32"/> <path d="M -262 32 C -195 10 -125 14 -72 48"/> <path d="M 262 -128 C 195 -150 125 -146 72 -112"/> <path d="M 262 -48 C 195 -70 125 -66 72 -32"/> </g> </g> <circle cx="748" cy="742" r="158" fill="#12b3a0" stroke="#1d4bb8" stroke-width="30"/> <path d="M 672 744 L 728 800 L 830 690" stroke="#ffffff" stroke-width="44" fill="none" stroke-linecap="round" stroke-linejoin="round"/> </svg> <span class="brand-name">합격 루틴</span></button>
+    <nav class="vnav" id="vnav" aria-label="화면 이동"></nav>
     <div class="seg ws-switch" id="wsSeg" role="group" aria-label="워크스페이스 전환 (오늘 완료/오늘 권장)"></div>
     <div class="actions">
-      <button class="btn" type="button" data-act="toggle-view" id="viewBtn" aria-pressed="false">문제</button>
-      <button class="btn" type="button" data-act="toggle-plan" id="planBtn" aria-pressed="false">계획</button>
-      <button class="btn" type="button" data-act="open-history">학습 달력</button>
       <button class="btn sync-btn" type="button" id="syncBtn" data-act="sync-now" hidden></button>
       <button class="btn icon" type="button" data-act="cycle-theme" id="themeBtn">◐</button>
       <button class="btn icon settings-btn" type="button" data-act="open-settings-main" id="settingsBtn" aria-label="설정">⚙<i class="dot" hidden></i></button>
@@ -690,37 +738,20 @@ textarea.drop-on{outline:2px dashed var(--accent,#3b82f6);outline-offset:2px}
 </header>
 <main class="wrap">
   <div id="banner"></div>
-  <div class="intro">
-    <div><p>중등임용 · 정보·컴퓨터</p><h1 id="dashTitle">학습 대시보드</h1></div>
-  </div>
-  <div class="dashboard">
-    <section class="deadline" aria-labelledby="deadline-title">
-      <div class="deadline-top"><h2 id="deadline-title">시험까지</h2><button class="btn" type="button" data-act="open-settings">시험 설정</button></div>
-      <div class="metrics" id="metrics"></div>
+  <section id="todayView" class="vw" aria-labelledby="todayTitle">
+    <section class="deadline today-card" id="todayCard" aria-labelledby="todayTitle"></section>
+    <div class="daily">
+    <section class="panel" aria-labelledby="recTitle">
+      <div class="panel-head"><h2 id="recTitle">할 일</h2><div class="seg rec-tabs" id="recTabs" role="group" aria-label="추천 종류"></div><div class="seg rec-sort" id="recSort" role="group" aria-label="추천 정렬 기준"></div><span class="panel-sub" id="recSub"></span></div>
+      <div id="recommend"></div>
     </section>
-    <section class="progress" aria-labelledby="progress-title">
-      <h2 id="progress-title">전체 진도</h2>
-      <div class="progress-body" id="progressBody"></div>
-    </section>
-  </div>
-  <div class="daily">
     <section class="panel" aria-labelledby="rtTitle">
       <div class="panel-head"><h2 id="rtTitle">데일리 루틴</h2><span class="panel-sub" id="rtDate"></span></div>
       <div class="routine-items" id="routine"></div>
-      <div class="cal-bar">
-        <div class="seg" role="group" aria-label="보기 단위"><button type="button" data-act="cal-mode" data-mode="week">주</button><button type="button" data-act="cal-mode" data-mode="month">월</button></div>
-        <div class="cal-nav"><button class="nav-btn" type="button" data-act="cal-prev" aria-label="이전">‹</button><span class="cal-label" id="calLabel" aria-live="polite"></span><button class="nav-btn" type="button" data-act="cal-next" aria-label="다음">›</button></div>
-        <button class="link-btn" type="button" data-act="cal-today">오늘로</button>
-      </div>
-      <div id="week" aria-label="날짜별 루틴·회독 기록"></div>
-      <p class="cal-hint">전공·교육학 합산 기록입니다. 날짜를 누르면 그날의 루틴·한 줄 성과·공부한 단원·메모를 볼 수 있습니다.</p>
     </section>
-    <section class="panel" aria-labelledby="recTitle">
-      <div class="panel-head"><h2 id="recTitle">오늘 볼 추천 단원</h2><div class="seg rec-tabs" id="recTabs" role="group" aria-label="추천 종류"></div><div class="seg rec-sort" id="recSort" role="group" aria-label="추천 정렬 기준"></div><span class="panel-sub" id="recSub"></span></div>
-      <div id="recommend"></div>
-    </section>
-  </div>
-  <section class="units" aria-labelledby="units-title">
+    </div>
+  </section>
+  <section class="units vw" id="unitsView" aria-labelledby="units-title" hidden>
     <div class="units-heading"><h2 id="units-title">학습 단원</h2><span class="unit-count" id="listCount" aria-live="polite"></span><div class="seg list-mode" id="listMode" role="group" aria-label="목록 보기 방식"></div></div>
     <nav class="tabs" id="tabs" aria-label="과목 선택"></nav>
     <div class="filters">
@@ -734,7 +765,18 @@ textarea.drop-on{outline:2px dashed var(--accent,#3b82f6);outline-offset:2px}
     <div class="cards" id="cardList"></div>
   </section>
   <section id="pbView" class="pv" hidden aria-label="문제"></section>
-  <section id="planView" class="plv" hidden aria-label="전체 계획"></section>
+  <section id="progressView" class="vw prv" hidden aria-labelledby="prTitle">
+    <h1 class="vw-title" id="prTitle">진도</h1>
+    <section class="progress" aria-labelledby="progress-title">
+      <h2 id="progress-title">전체 진도</h2>
+      <div class="progress-body" id="progressBody"></div>
+    </section>
+    <div id="planView" class="plv" aria-label="전체 계획"></div>
+    <section class="panel" aria-labelledby="calTitle">
+      <div class="panel-head"><h2 id="calTitle">학습 달력</h2><span class="panel-sub">전공·교육학 합산 · 날짜를 누르면 하루 기록</span></div>
+      <div id="hcal"></div>
+    </section>
+  </section>
 </main>
 <div id="modalRoot"></div>
 <div class="toast-wrap" id="toasts" aria-live="polite" role="status"></div>
@@ -742,7 +784,7 @@ textarea.drop-on{outline:2px dashed var(--accent,#3b82f6);outline-offset:2px}
 <script>
 'use strict';
 /* ================= 상수 ================= */
-const APP_VERSION = '3.1';
+const APP_VERSION = '3.2';
 const STORAGE_KEY = 'imyongInfoTracker';
 const STATE_VERSION = 4;
 const BACKUP_FORMAT = 'imyong-info-tracker-backup';
@@ -854,7 +896,7 @@ let state = null;
 let storageBlocked = '';   // 저장 금지 사유(미지원 버전 등)
 let storageNote = '';
 let currentDay = todayStr();
-const ui = {area:'major',planPick:null,planDrag:null,recTab:null,reviewDone:[],rc:{open:new Set(),shown:new Set(),mark:new Map()},recSort:'flow',listMode:'card',eduTab:'ALL',tab:'ALL',priority:'',status:'',hasPast:false,extOnly:false,q:'',openMemos:new Set(),openHist:new Set(),editNotes:new Set(),cal:{mode:'week',anchor:null}};
+const ui = {area:'major',planPick:null,planDrag:null,recTab:null,reviewDone:[],rc:{open:new Set(),shown:new Set(),mark:new Map()},recSort:'flow',listMode:'card',eduTab:'ALL',tab:'ALL',priority:'',status:'',hasPast:false,extOnly:false,q:'',openMemos:new Set(),openHist:new Set(),editNotes:new Set(),cal:{mode:'week',anchor:null},hc:{month:null,sel:null}};
 
 function emptyState(){
   return {version:STATE_VERSION,app:APP_VERSION,settings:{examDate:'',goal:2,goalEdu:2,theme:'system',routines:clone(DEFAULT_ROUTINES),review:clone(REVIEW_DEFAULT),plan:null},
@@ -1290,10 +1332,10 @@ function syncFilterControls(){$('#q').value=ui.q;$('#fPriority').value=ui.priori
 
 /* ================= 렌더링 ================= */
 function renderAll(){
-  applyTheme();applyWs();renderTop();renderBanner();renderDash();renderRoutine();renderRecommend();renderFilters();renderList();renderPickBar();if(ui.view==='probs')renderProblemsView();if(ui.view==='plan')renderPlanView();
+  applyTheme();applyWs();renderTop();renderBanner();renderDash();renderRoutine();renderRecommend();renderFilters();renderList();renderPickBar();renderNav();if(ui.view==='probs')renderProblemsView();if(ui.view==='progress'){renderPlanView();renderCal();}
 }
 function applyWs(){document.documentElement.dataset.ws=ui.area;
-  $('#dashTitle').textContent=`${AREA_FULL[ui.area]} 대시보드`;$('#progress-title').textContent=`${AREA_LABEL[ui.area]} 진도`;
+  $('#progress-title').textContent=`${AREA_LABEL[ui.area]} 진도`;
   $('#units-title').textContent=ui.area==='edu'?'교육학 단원':'전공 단원';}
 function backupDue(){const lb=state.lastBackup;const hasReal=Object.values(state.cards).some(c=>!c.sample);
   return hasReal&&(!lb||Date.now()-new Date(lb).getTime()>7*86400000);}
@@ -1325,10 +1367,7 @@ function renderDash(){
   else {dday='시험 종료';ddDetail=`${esc(fmtDate(state.settings.examDate))} 시험이 지났습니다`;amt='—';amtDetail='추천을 종료했습니다';}
   if((s.mode==='before'||s.mode==='dday')&&s.R===0) amtDetail='목표 회독 완료';
   const isText=dday==='미설정'||dday==='시험 종료';
-  $('#metrics').innerHTML=`
-    <div class="metric"><p class="metric-label">시험 D-day</p><p class="metric-value${isText?' text':''}" id="ddayVal">${dday}</p><p class="metric-detail">${ddDetail}</p></div>
-    <div class="metric"><p class="metric-label">${AREA_LABEL[s.area]} 오늘 권장 학습량</p><p class="metric-value${amt==='—'?' text':''}" aria-live="polite"><span id="amountVal">${amt}</span>${amt==='—'?'':'<small>회</small>'}</p>
-      <p class="metric-detail">${amtDetail}<br>오늘 실제 완료 <b id="todayDone">${s.todayDone}</b>회 · 목표 ${s.goalLabel}</p></div>`;
+  renderTodayCard(s,{dday,ddDetail,amt,amtDetail});
   const keys=s.area==='edu'?eduChapters().map(x=>x.ch):SUBJECT_ORDER.filter(c=>s.bySub[c]);
   const bars=keys.map(k=>{const b=s.bySub[k];const p=b.T>0?Math.round(100*b.C/b.T):0;const label=s.area==='edu'?chapterLabel(k):subjectLabel(k);
     return `<div class="bar-row" data-sub="${esc(k)}"><div class="bar-label">${esc(label)}<span>${p}% · ${b.C}/${b.T}</span></div><div class="bar" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100" aria-label="${esc(label)} 진도"><i style="width:${p}%"></i></div></div>`;}).join('');
@@ -1337,9 +1376,32 @@ function renderDash(){
     <div><p class="progress-summary"><b id="cVal">${s.C}</b> / <b id="tVal">${s.T}</b>회 인정 완료 · 남은 <b id="rVal">${s.R}</b>회 · 카드 ${s.N}장</p>
       <div class="bars">${bars||`<p class="none">${AREA_LABEL[s.area]} 카드가 없어 진도는 0%입니다.</p>`}</div></div>`;
 }
+function todayReadsOf(ids){const t=todayStr();let n=0;for(const id of ids)n+=rec(id).reads.filter(d=>d===t).length;return n;}
+/** 오늘 카드: D-day · 지금 단계와 과목 · 전공/정보교육론/교육학 오늘 할 양과 완료 · 계획대로/밀림 */
+function renderTodayCard(s,o){const box=$('#todayCard');if(!box)return;const t=todayStr();
+  const sm=s.area==='major'?s:computeStats('major'),se=s.area==='edu'?s:computeStats('edu');
+  const live=s.mode==='before'||s.mode==='dday';const num=v=>live&&v!=null?v:'—';
+  const pt=planToday();let kicker,sub='',state='',tiles;
+  const tile=(label,done,amt,unit,on)=>`<div class="tc-tile${on?' on':''}"><span>${label}</span><b>${done}<small>/ ${amt}${amt==='—'?'':unit}</small></b></div>`;
+  if(live&&s.plan){const p=s.plan;const edIds=planCodeIds('ED');const majIds=areaIds('major').filter(id=>idCode(id)!=='ED');
+    kicker=`${esc(p.name)} · 지금 과목`;
+    if(p.block){const bl=p.phase.blocks;const i=bl.indexOf(p.block);const nx=bl[i+1];
+      sub=`${esc(SUBJECT_NAME[p.block.code]||p.block.code)} <small>${fmtMD(p.block.s)}–${fmtMD(p.block.e)}${nx?` · 다음: ${esc(SUBJECT_NAME[nx.code]||nx.code)}`:''}</small>`;}
+    else sub=p.owe?'밀린 과목 정리':'이번 단계 과목을 모두 지났습니다';
+    state=p.behind?`<span class="tc-state late">${p.behind}장 밀림</span>`:'<span class="tc-state">계획대로</span>';
+    tiles=tile('전공',todayReadsOf(majIds),p.major,'장',s.area==='major')+tile('정보교육론 <em>(매일)</em>',todayReadsOf(edIds),p.ed,'장',s.area==='major')+tile('교육학 <em>(매일)</em>',se.todayDone,p.edu,'장',s.area==='edu');}
+  else{kicker=pt?`${esc(pt.name)} 단계`:'오늘 권장 학습량';
+    if(pt)sub='<small>이 단계의 할 일은 진도 화면에서 확인하세요</small>';
+    else if(live&&planObj()==null)sub='<small>진도 화면에서 전체 계획을 만들면 과목 순서대로 안내합니다</small>';
+    tiles=tile('전공',sm.todayDone,num(sm.amount),'회',s.area==='major')+tile('교육학',se.todayDone,num(se.amount),'회',s.area==='edu');}
+  const [,mo,dd]=t.split('-').map(Number);
+  box.innerHTML=`<div class="deadline-top"><h2 id="todayTitle">오늘 <small>${mo}월 ${dd}일 (${'일월화수목금토'[new Date(t+'T00:00').getDay()]})</small></h2><button class="btn" type="button" data-act="open-settings">시험 설정</button></div>
+    <div class="tc-main"><div class="metric"><p class="metric-label">시험 D-day</p><p class="metric-value${o.dday==='미설정'||o.dday==='시험 종료'?' text':''}" id="ddayVal">${o.dday}</p><p class="metric-detail">${o.ddDetail}</p></div>
+      <div class="tc-plan"><p class="metric-label">${kicker}</p>${sub||state?`<p class="tc-sub">${sub}${state}</p>`:''}<div class="tc-tiles">${tiles}</div></div></div>
+    <p class="metric-detail tc-foot"><span>${AREA_LABEL[s.area]} 오늘 권장 <b id="amountVal">${o.amt}</b>${o.amt==='—'?'':'회'} · 완료 <b id="todayDone">${s.todayDone}</b>회 · 목표 ${s.goalLabel}</span>${s.plan?'':`<span>${o.amtDetail}</span>`}<button type="button" class="linkish" data-act="go" data-view="progress">진도·계획 보기 ›</button></p>`;}
 function planAmtDetail(s){const p=s.plan;
   if(s.area==='edu')return `계획 ${esc(p.name)} · 교육학 남은 카드 ÷ 남은 ${dayNum(p.phase.e)-dayNum(todayStr())+1}일`;
-  return `계획 ${esc(p.name)}${p.block?` · 지금 <b>${esc(SUBJECT_NAME[p.block.code]||p.block.code)}</b>`:''} ${p.major}장 + 정보교육론 ${p.ed}장${p.behind?` · <span class="pl-late">${p.behind}장 밀림</span>`:''} <button type="button" class="linkish" data-act="open-plan">계획 보기</button>`;}
+  return `계획 ${esc(p.name)}${p.block?` · 지금 <b>${esc(SUBJECT_NAME[p.block.code]||p.block.code)}</b>`:''} ${p.major}장 + 정보교육론 ${p.ed}장${p.behind?` · <span class="pl-late">${p.behind}장 밀림</span>`:''}`;}
 function renderRoutine(){
   const t=todayStr();
   $('#rtDate').textContent=fmtDate(t);
@@ -1369,43 +1431,6 @@ function dayIndex(){
 }
 function dots(done,total){const n=Math.max(1,Math.min(total||1,6));return `<span class="dots" aria-label="루틴 ${done}/${total}">${Array.from({length:n},(_,i)=>`<i class="${i<done?'on':''}"></i>`).join('')}</span>`;}
 
-function renderCal(){
-  const t=todayStr();const mode=ui.cal.mode;const anchor=ui.cal.anchor||t;const idx=dayIndex();
-  $$('[data-act="cal-mode"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
-  let start,end,html='';
-  if(mode==='week'){
-    start=mondayOf(anchor);end=addDays(start,6);
-    for(let i=0;i<7;i++){const d=addDays(start,i);html+=weekCell(d,t,idx[d]);}
-    html=`<div class="week">${html}</div>`;
-    $('#calLabel').innerHTML=`${fmtMD(start)} – ${fmtMD(end)}${start<=t&&t<=end?' <span class="cal-now">이번 주</span>':''}`;
-  }else{
-    start=monthStart(anchor);end=monthEnd(anchor);const lead=dowMon(start);
-    html=`<div class="mgrid">${[...DOW_MON].map((w,i)=>`<span class="mh${i===5?' sat':i===6?' sun':''}">${w}</span>`).join('')}`+'<span class="blank"></span>'.repeat(lead);
-    for(let d=start;d<=end;d=addDays(d,1)){const x=idx[d];const fut=d>t;const rc=routineCount(d);
-      html+=`<button type="button" class="mcell${d===t?' today':''}${fut?' future':''}" data-act="open-day" data-date="${d}" ${fut?'disabled':''} aria-label="${esc(fmtDate(d))} 루틴 ${rc.done}/${rc.total} 회독 ${x?x.reads:0}회">
-        <span class="mday">${+d.slice(8)}</span>${fut?'':dots(rc.done,rc.total)}${x&&x.reads?`<span class="mreads">${x.reads}</span>`:''}</button>`;}
-    html+='</div>';
-    const [y,m]=start.split('-').map(Number);
-    $('#calLabel').innerHTML=`${y}년 ${m}월${start<=t&&t<=end?' <span class="cal-now">이번 달</span>':''}`;
-  }
-  $('#week').innerHTML=html;
-  $('[data-act="cal-next"]').disabled=end>=t;
-  $('[data-act="cal-today"]').hidden=!ui.cal.anchor||(start<=t&&t<=end);
-}
-function weekCell(d,t,x){
-  const isToday=d===t,fut=d>t;const i=dowMon(d);const rc=routineCount(d);
-  const cls=['wk',isToday?'today':'',fut?'future':'',!fut&&rc.total>0&&rc.done===rc.total?'full':''].filter(Boolean).join(' ');
-  return `<button type="button" class="${cls}" data-act="open-day" data-date="${d}" ${fut?'disabled':''} ${isToday?'aria-current="date"':''} aria-label="${esc(fmtDate(d))}">
-    <em class="${i===5?'sat':i===6?'sun':''}">${DOW_MON[i]}</em><small>${fmtMD(d)}</small>
-    <b>${fut?'—':rc.done+'/'+rc.total}</b><span class="wk-reads">${fut?'':x&&x.reads?`단원 ${x.reads}`:'·'}</span>${isToday?'<i>오늘</i>':''}</button>`;
-}
-function calMove(dir){
-  const t=todayStr();const a=ui.cal.anchor||t;
-  ui.cal.anchor=ui.cal.mode==='week'?addDays(mondayOf(a),7*dir):addMonths(a,dir);
-  if(ui.cal.mode==='week'?mondayOf(ui.cal.anchor)===mondayOf(t):monthStart(ui.cal.anchor)===monthStart(t))ui.cal.anchor=null;
-  renderCal();
-}
-
 function dayDetailHTML(date){
   const t=todayStr();const fut=date>t;const head=`<div class="dd-head"><h3>${esc(fmtDate(date))}</h3>${date===t?'<span class="badge priority">오늘</span>':''}</div>`;
   if(fut)return `<div class="day-detail">${head}<p class="dd-empty">아직 오지 않은 날입니다.</p></div>`;
@@ -1432,37 +1457,24 @@ function openDay(date){flushRoutineNotes();openModal({title:'하루 기록',size
 
 /* ================= 학습 달력(월간 히트맵, 전공·교육학 합산) ================= */
 function heatLevel(n){return n<=0?0:n===1?1:n<=3?2:n<=5?3:4;}
-function openHistory(){
-  flushRoutineNotes();
-  const t=todayStr();const cm={month:monthStart(ui.cal.anchor||t),sel:t};
-  const m=openModal({title:'학습 달력',size:'wide',body:'<div id="hcal"></div>',
-    onMount(m){m.layer.addEventListener('click',e=>{const b=e.target.closest('[data-hcal]');if(!b||b.disabled)return;
-      const a=b.dataset.hcal;
-      if(a==='prev')cm.month=addMonths(cm.month,-1);else if(a==='next')cm.month=addMonths(cm.month,1);
-      else if(a==='now'){cm.month=monthStart(todayStr());cm.sel=todayStr();}
-      else if(a==='day'){cm.sel=b.dataset.date;}
-      draw(a==='day');});}});
-  function draw(keepFocus){
-    const t=todayStr();const idx=dayIndex();const start=cm.month,end=monthEnd(start);const [y,mo]=start.split('-').map(Number);
-    let studied=0,reads=0,full=0,notes=0;
-    for(let d=start;d<=end;d=addDays(d,1)){const x=idx[d];if(x){if(x.reads||x.notes)studied++;reads+=x.reads;notes+=x.notes;}const rc=routineCount(d);if(!rc.empty&&rc.total>0&&rc.done===rc.total)full++;}
-    let grid=[...DOW_MON].map((w,i)=>`<span class="mh${i===5?' sat':i===6?' sun':''}">${w}</span>`).join('')+'<span class="blank"></span>'.repeat(dowMon(start));
-    for(let d=start;d<=end;d=addDays(d,1)){const x=idx[d];const n=x?x.reads:0;const fut=d>t;const rc=routineCount(d);
-      grid+=`<button type="button" class="hcell h${fut?0:heatLevel(n)}${d===t?' today':''}${d===cm.sel?' sel':''}${fut?' future':''}" data-hcal="day" data-date="${d}" ${fut?'disabled':''} aria-pressed="${d===cm.sel}" aria-label="${esc(fmtDate(d))} 회독 ${n}회 루틴 ${rc.done}/${rc.total}${x&&x.notes?` 메모 ${x.notes}건`:''}">
-        <span class="mday">${+d.slice(8)}</span>${n?`<span class="hreads">${n}</span>`:''}${fut?'':dots(rc.done,rc.total)}${x&&x.notes?'<span class="hnote" aria-hidden="true"></span>':''}</button>`;}
-    const host=$('#hcal',m.layer);if(!host)return;
-    host.innerHTML=`<div class="hcal"><div class="hcal-main">
-      <div class="hcal-top"><button class="btn icon" type="button" data-hcal="prev" aria-label="이전 달">‹</button><h3>${y}년 ${mo}월</h3>
-        <button class="btn icon" type="button" data-hcal="next" aria-label="다음 달" ${end>=t?'disabled':''}>›</button>
-        ${start<=t&&t<=end?'':'<button class="link-btn" type="button" data-hcal="now">이번 달</button>'}</div>
-      <div class="hcal-stats"><span>공부한 날<em><b>${studied}</b>일</em></span><span>회독<em><b>${reads}</b>회</em></span><span>루틴 완료<em><b>${full}</b>일</em></span><span>메모<em><b>${notes}</b>건</em></span></div>
-      <div class="mgrid hgrid">${grid}</div>
-      <div class="legend"><span>회독 적음</span>${[0,1,2,3,4].map(l=>`<i class="hcell h${l}"></i>`).join('')}<span>많음</span><span class="sep">·</span>${dots(2,3)}<span>루틴</span><span class="hnote static"></span><span>메모</span></div>
-      <p class="hint" style="margin-top:6px">전공·교육학 기록을 합쳐 보여 줍니다.</p>
-    </div><div class="hcal-detail">${dayDetailHTML(cm.sel)}</div></div>`;
-    if(keepFocus){const f=$(`[data-hcal="day"][data-date="${cm.sel}"]`,host);f&&f.focus({preventScroll:true});}
-  }
-  draw(false);
+/** 진도 화면의 학습 달력(월간 히트맵 + 고른 날의 하루 기록). 진도 화면이 닫혀 있으면 그리지 않음 */
+function renderCal(keepFocus){const host=$('#hcal');if(!host||ui.view!=='progress')return;
+  const t=todayStr();const start=ui.hc.month||monthStart(t),end=monthEnd(start);const sel=ui.hc.sel||t;const idx=dayIndex();const [y,mo]=start.split('-').map(Number);
+  let studied=0,reads=0,full=0,notes=0;
+  for(let d=start;d<=end;d=addDays(d,1)){const x=idx[d];if(x){if(x.reads||x.notes)studied++;reads+=x.reads;notes+=x.notes;}const rc=routineCount(d);if(!rc.empty&&rc.total>0&&rc.done===rc.total)full++;}
+  let grid=[...DOW_MON].map((w,i)=>`<span class="mh${i===5?' sat':i===6?' sun':''}">${w}</span>`).join('')+'<span class="blank"></span>'.repeat(dowMon(start));
+  for(let d=start;d<=end;d=addDays(d,1)){const x=idx[d];const n=x?x.reads:0;const fut=d>t;const rc=routineCount(d);
+    grid+=`<button type="button" class="hcell h${fut?0:heatLevel(n)}${d===t?' today':''}${d===sel?' sel':''}${fut?' future':''}" data-act="hc" data-hcal="day" data-date="${d}" ${fut?'disabled':''} aria-pressed="${d===sel}" aria-label="${esc(fmtDate(d))} 회독 ${n}회 루틴 ${rc.done}/${rc.total}${x&&x.notes?` 메모 ${x.notes}건`:''}">
+      <span class="mday">${+d.slice(8)}</span>${n?`<span class="hreads">${n}</span>`:''}${fut?'':dots(rc.done,rc.total)}${x&&x.notes?'<span class="hnote" aria-hidden="true"></span>':''}</button>`;}
+  host.innerHTML=`<div class="hcal"><div class="hcal-main">
+    <div class="hcal-top"><button class="btn icon" type="button" data-act="hc" data-hcal="prev" aria-label="이전 달">‹</button><h3>${y}년 ${mo}월</h3>
+      <button class="btn icon" type="button" data-act="hc" data-hcal="next" aria-label="다음 달" ${end>=t?'disabled':''}>›</button>
+      ${start<=t&&t<=end?'':'<button class="link-btn" type="button" data-act="hc" data-hcal="now">이번 달</button>'}</div>
+    <div class="hcal-stats"><span>공부한 날<em><b>${studied}</b>일</em></span><span>회독<em><b>${reads}</b>회</em></span><span>루틴 완료<em><b>${full}</b>일</em></span><span>메모<em><b>${notes}</b>건</em></span></div>
+    <div class="mgrid hgrid">${grid}</div>
+    <div class="legend"><span>회독 적음</span>${[0,1,2,3,4].map(l=>`<i class="hcell h${l}"></i>`).join('')}<span>많음</span><span class="sep">·</span>${dots(2,3)}<span>루틴</span><span class="hnote static"></span><span>메모</span></div>
+  </div><div class="hcal-detail">${dayDetailHTML(sel)}</div></div>`;
+  if(keepFocus){const f=$(`[data-hcal="day"][data-date="${sel}"]`,host);f&&f.focus({preventScroll:true});}
 }
 
 /* ================= 추천 · 탭 · 목록 ================= */
@@ -1843,7 +1855,7 @@ function setLevel(id,lv){if(!rec(id).reads.length){toast('1회 이상 읽은 뒤
   if(commit(d=>{const r=d.records[id];r.level=r.level===lv?'':lv;},{render:false})) afterRecordChange(id);}
 
 function gotoCard(id){
-  if(!state.cards[id])return;const cleared=[];let areaChanged=false;
+  if(!state.cards[id])return;if(ui.view!=='units')setView('units',{keepScroll:true});const cleared=[];let areaChanged=false;
   if(areaOf(id)!==ui.area){ui.area=areaOf(id);ui.tab='ALL';ui.eduTab='ALL';saveUiPref();areaChanged=true;}
   const c=filterChecks(id);
   if(!c.tab){if(ui.area==='edu')ui.eduTab=chapterKey(id);else ui.tab=idCode(id);cleared.push(ui.area==='edu'?'영역 탭':'과목');}
@@ -1889,7 +1901,7 @@ function pbInArea(p,area){if(area==='all')return true;const s=pbSubjects(p);if(!
 /** 전공 카드와 교육학 카드를 함께 묻는 연계 문제 */
 function pbLinked(p){const s=pbSubjects(p);return s.includes('EDU')&&s.some(c=>c!=='EDU');}
 function eduAreaBadges(list){return list.map(n=>`<span class="badge tag">${esc(n+'. '+EDU_AREA_NAME[n])}</span>`).join('');}
-ui.pick=new Set();ui.view='main';
+ui.pick=new Set();ui.view='today';
 ui.pv={tab:'probs',area:'all',sub:'',eduSub:'',fmt:'',status:'',q:'',exSub:'',exEdu:'',exYear:'',sort:'yearDesc'};
 const PV_AREAS=[['all','전체'],['major','전공'],['edu','교육학']];
 function pbAll(){return Array.isArray(state.problems)?state.problems:[];}
@@ -2282,8 +2294,8 @@ async function pbDeleteAsk(pids,label){const set=new Set(pids);const L=pbAll().f
 /* ---- 카드 선택 막대 ---- */
 function renderPickBar(){let bar=$('#pickBar');if(!bar){bar=document.createElement('div');bar.id='pickBar';bar.className='pick-bar';document.body.appendChild(bar);}
   const ids=[...ui.pick].filter(id=>state.cards[id]).sort(cmpId);ui.pick=new Set(ids);
-  document.body.style.paddingBottom=ids.length&&ui.view==='main'?'110px':'';
-  if(!ids.length||ui.view!=='main'){bar.hidden=true;return;}bar.hidden=false;
+  document.body.classList.toggle('has-pick',!!(ids.length&&ui.view==='units'));
+  if(!ids.length||ui.view!=='units'){bar.hidden=true;return;}bar.hidden=false;
   const n=pbFor(ids).length;
   bar.innerHTML=`<span class="pk-n">선택 <b>${ids.length}</b>개</span><span class="pk-names">${ids.map(id=>esc(eff(id).section)).join(' · ')}</span>
     <button type="button" class="btn primary small" data-act="pick-gen">문제 만들기</button><button type="button" class="btn small" data-act="pick-solve" ${n?'':'disabled'}>문제 풀기 ${n}</button><button type="button" class="link-btn" data-act="pick-clear">선택 해제</button>`;}
@@ -2482,12 +2494,15 @@ function openSolBatch(){
 }
 
 /* ---- 문제 화면 ---- */
-function setView(v){ui.view=v;flushMemos();
-  $$('main > .intro, main > .dashboard, main > .daily, main > .units').forEach(el=>el.hidden=v!=='main');
-  $('#pbView').hidden=v!=='probs';$('#planView').hidden=v!=='plan';
-  const b=$('#viewBtn');if(b){b.textContent=v==='probs'?'← 학습 화면':'문제';b.setAttribute('aria-pressed',String(v==='probs'));}
-  const pb=$('#planBtn');if(pb){pb.textContent=v==='plan'?'← 학습 화면':'계획';pb.setAttribute('aria-pressed',String(v==='plan'));}
-  if(v==='probs')renderProblemsView();if(v==='plan')renderPlanView();renderPickBar();window.scrollTo({top:0});}
+const VIEWS=[['today','오늘','M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z'],['units','단원','M4 5h7v14H4zM13 5h7v14h-7z'],['probs','문제','M9.1 9a3 3 0 1 1 4.2 2.7c-.8.4-1.3 1-1.3 1.9v.4M12 17.5v.01M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z'],['progress','진도','M4 20V10M10 20V4M16 20v-7M21 20H3']];
+const VIEW_ALIAS={main:'today',plan:'progress'};
+function renderNav(){const n=$('#vnav');if(!n)return;
+  n.innerHTML=VIEWS.map(([k,l,d])=>`<button type="button" data-act="go" data-view="${k}" ${ui.view===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg><span>${l}</span></button>`).join('');
+  const ws=$('#wsSeg');if(ws)ws.hidden=ui.view==='probs';}
+/** 화면 전환: today(오늘) · units(단원) · probs(문제) · progress(진도). opt.keepScroll: 맨 위로 올리지 않음 */
+function setView(v,opt={}){v=VIEW_ALIAS[v]||v;if(!VIEWS.some(([k])=>k===v))v='today';ui.view=v;flushMemos();flushRoutineNotes();
+  $('#todayView').hidden=v!=='today';$('#unitsView').hidden=v!=='units';$('#pbView').hidden=v!=='probs';$('#progressView').hidden=v!=='progress';
+  renderNav();if(v==='probs')renderProblemsView();if(v==='progress'){renderDash();renderPlanView();renderCal();}renderPickBar();if(!opt.keepScroll)window.scrollTo({top:0});}
 function pvFiltered(){const f=ui.pv;const q=f.q.trim().toLowerCase();const A=f.area;
   const L0=pbAll().filter(p=>{const l=pbLast(p);if(!pbInArea(p,A))return false;
     if(f.sub==='LINK'||f.eduSub==='LINK'){if(!pbLinked(p))return false;}
@@ -3052,7 +3067,7 @@ async function fullReset(){
   if(!ok){toast('전체 초기화를 취소했습니다. 변경 없음.');return;}
   const theme=state.settings.theme;
   commit(d=>{const e=emptyState();e.settings.theme=theme;e.sample.dismissed=true;Object.keys(d).forEach(k=>delete d[k]);Object.assign(d,e);},{msg:'전체 초기화 완료'});
-  ui.openMemos.clear();ui.openHist.clear();ui.editNotes.clear();ui.cal.anchor=null;resetFilters();renderAll();
+  ui.openMemos.clear();ui.openHist.clear();ui.editNotes.clear();ui.hc.month=null;ui.hc.sel=null;resetFilters();renderAll();
 }
 
 /* ================= 백업·복원 ================= */
@@ -3182,7 +3197,7 @@ function openRestore(){
       $('#rsFile',L).addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{ta.value=await f.text();$('#rsName',L).textContent=f.name;validate();}catch(err){$('#rsErr',L).innerHTML=errorListHTML([{where:f.name,msg:'파일을 읽지 못했습니다.'}]);}e.target.value='';});
       $('#rsValidate',L).onclick=validate;
       $('#rsApply',L).onclick=()=>{if(!parsed)return;const nx=parsed.next;
-        if(commit(d=>{Object.keys(d).forEach(k=>delete d[k]);Object.assign(d,clone(nx));},{msg:'복원 완료'})){ui.openMemos.clear();ui.openHist.clear();ui.editNotes.clear();ui.cal.anchor=null;resetFilters();renderAll();closeModal(m);}};
+        if(commit(d=>{Object.keys(d).forEach(k=>delete d[k]);Object.assign(d,clone(nx));},{msg:'복원 완료'})){ui.openMemos.clear();ui.openHist.clear();ui.editNotes.clear();ui.hc.month=null;ui.hc.sel=null;resetFilters();renderAll();closeModal(m);}};
     }});
 }
 
@@ -3443,7 +3458,7 @@ async function ghFirstConnect(){
           :`<div class="box-err"><h3>원격 파일을 읽을 수 없습니다</h3>${esc(bad)}<br>현재 기기 데이터로 덮어쓰는 것만 가능합니다.</div>`}`,
       foot:`<button class="btn" data-close>취소</button>${v?'<button class="btn" id="fcRemote">원격 데이터 불러오기(이 기기에 적용)</button>':''}<button class="btn primary" id="fcLocal">현재 기기 데이터로 원격에 저장</button>`,
       onMount(m){
-        if(v)$('#fcRemote',m.layer).onclick=()=>{done=true;closeModal(m);gh.enabled=true;saveGh();if(applyRemote(v,rm.sha)){resetFilters();ui.cal.anchor=null;renderAll();toast('GitHub 데이터를 이 기기에 적용했습니다.');}res();};
+        if(v)$('#fcRemote',m.layer).onclick=()=>{done=true;closeModal(m);gh.enabled=true;saveGh();if(applyRemote(v,rm.sha)){resetFilters();ui.hc.month=null;ui.hc.sel=null;renderAll();toast('GitHub 데이터를 이 기기에 적용했습니다.');}res();};
         $('#fcLocal',m.layer).onclick=async()=>{done=true;closeModal(m);gh.enabled=true;gh.lastSyncedSha=rm.sha;gh.dirty=true;saveGh();renderTop();await ghPush();if(!gh.dirty)toast('현재 기기 데이터를 GitHub에 저장했습니다.');res();};
       },
       onClose(){if(!done){toast('연결을 취소했습니다.');res();}}});
@@ -3471,12 +3486,12 @@ document.addEventListener('click',e=>{
     case 'edit':openEdit(id);break;
     case 'routine':toggleRoutine(b.dataset.rid);break;
     case 'goto':gotoCard(id);break;
-    case 'cal-mode':ui.cal.mode=b.dataset.mode;ui.cal.anchor=null;renderCal();break;
-    case 'cal-prev':calMove(-1);break;
-    case 'cal-next':calMove(1);break;
-    case 'cal-today':ui.cal.anchor=null;renderCal();break;
+    case 'go':setView(b.dataset.view);break;
+    case 'hc':{const a=b.dataset.hcal,t=todayStr();const m=ui.hc.month||monthStart(t);
+      if(a==='prev')ui.hc.month=addMonths(m,-1);else if(a==='next')ui.hc.month=addMonths(m,1);
+      else if(a==='now'){ui.hc.month=null;ui.hc.sel=null;}else if(a==='day')ui.hc.sel=b.dataset.date;
+      renderCal(a==='day');break;}
     case 'open-day':openDay(b.dataset.date);break;
-    case 'open-history':openHistory();break;
     case 'goto-day-card':while(modalStack.length)closeModal();setTimeout(()=>gotoCard(id),30);break;
     case 'toggle-hist':toggleSection(id,'hist');break;
     case 'toggle-memo':toggleSection(id,'memo');break;
@@ -3484,9 +3499,7 @@ document.addEventListener('click',e=>{
     case 'pick-gen':openGenerate([...ui.pick].sort(cmpId));break;
     case 'pick-solve':openSolve([...ui.pick].sort(cmpId));break;
     case 'pick-clear':ui.pick.clear();renderPickBar();renderList();break;
-    case 'toggle-view':setView(ui.view==='probs'?'main':'probs');break;
-    case 'toggle-plan':setView(ui.view==='plan'?'main':'plan');break;
-    case 'open-plan':setView('plan');break;
+    case 'open-plan':setView('progress');break;
     case 'plan-make':planSave({});break;
     case 'plan-n':planSave({n:planN()+Number(b.dataset.d)});break;
     case 'plan-rebuild':planSave({},'남은 기간을 다시 나눴습니다');break;
@@ -3504,7 +3517,7 @@ document.addEventListener('click',e=>{
     case 'exam-import':openExamImport();break;
     case 'sol-import':openSolBatch();break;
     case 'exam-open':openExam(b.dataset.eid);break;
-    case 'goto-from-pv':setView('main');setTimeout(()=>gotoCard(id),30);break;
+    case 'goto-from-pv':setView('units',{keepScroll:true});setTimeout(()=>gotoCard(id),30);break;
     case 'note-edit':ui.editNotes.add(id+'|'+b.dataset.date);updateCard(id);{const ta=document.querySelector(`textarea[data-memo="${CSS.escape(id)}"][data-memo-date="${b.dataset.date}"]`);ta&&ta.focus();}break;
     case 'note-done':flushMemos(id);ui.editNotes.delete(id+'|'+b.dataset.date);updateCard(id);break;
     case 'note-del':deleteNote(id,b.dataset.date);break;
